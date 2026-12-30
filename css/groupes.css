@@ -1,0 +1,77 @@
+/* Page « Groupes » (web/groupes.html, web/js/groupes.js). Les trois cartes d'entrée sont dans jouer.css.
+   Charte du site (docs/DIRECTION_ARTISTIQUE.md) : panneaux pleins, texte sans lueur ; rien ne défile en largeur (D-22).
+   NOTE 2026-12-26 (2.14.5, D-497) : une carte par groupe ouvert, ses joueurs en Skins et un gros bouton « Rejoindre ».
+   NOTE 2026-12-28 (2.15.1, D-599, PROTOCOL §139) : l'accès se lit sur la carte (porte ouverte, cadenas) et se filtre.
+   DEPRECATED 2026-12 : la liste façon serveurs (en-tête de colonnes, recherche, « Actualiser »). */
+
+/* NOTE 2026-12 (2.13.2, vague 2 point 6) : deux vues sur la même page, posées par groupes.js sur <main data-vue>.
+   « cartes » : les trois entrées ; « rejoindre » : la liste seule, « Retour » en haut à gauche. Sans data-vue (sans
+   JavaScript), tout se lit d'un bloc. Le ruban du groupe ouvert est hors de ces règles : toujours vu. */
+#groupes-main > .market-head { padding-bottom: 64px; }
+#rejoindre { margin-top: 48px; }
+main[data-vue='cartes'] > #rejoindre { display: none; }
+main[data-vue='rejoindre'] > .market-head { display: none; }
+main[data-vue='rejoindre'] > #rejoindre { margin-block: 24px 64px; min-height: 60vh; }
+#rejoindre:focus, #rejoindre-title:focus, #join-title:focus { outline: none; }
+#rejoindre-title:focus-visible { outline: 2px solid var(--neon-cyan); outline-offset: 4px; }
+.grp-back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 0 12px -8px; }
+.grp-back[hidden] { display: none; }
+.grp-back .opt-ico { width: 22px; height: 22px; }
+
+/* Rejoindre depuis un ordinateur : le QR code de ce groupe, son nom et ses deux gestes à côté. */
+#groupes-join { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 16px; border-color: var(--neon-cyan); scroll-margin-top: 90px; }
+#join-qr canvas { display: block; }
+.join-box__side { display: grid; gap: 12px; flex: 1 1 240px; min-width: 0; }
+.join-box__side > .block__title { margin: 0; overflow-wrap: anywhere; }
+#join-code { margin: 0; font: 800 28px/1 var(--font-display); letter-spacing: 0.2em; }
+#join-share { width: 100%; max-width: 420px; min-width: 0; }
+.join-box__acts { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Groupe privé : ses quatre lettres d'abord ; le QR code n'a de sens qu'une fois le code connu. */
+#join-qr:empty { display: none; }
+.join-ask { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.join-ask[hidden] { display: none; }
+.join-ask label { font: 700 1rem/1.3 var(--font-text); }
+.join-ask .input { width: 7.5em; max-width: 100%; min-height: 56px; font: 800 1.5rem/1 var(--font-display); letter-spacing: 0.2em; text-transform: uppercase; }
+.join-ask .input::placeholder { font: 600 1rem/1 var(--font-text); letter-spacing: 0; text-transform: none; }
+.join-ask .btn { min-height: 56px; }
+.join-ask .notice { flex-basis: 100%; margin: 0; }
+
+/* Tous, Publics, Privés : un seul allumé, le nombre à côté du mot ; même largeur, pour que rien ne bouge au toucher. */
+.srv-filtre { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; max-width: 560px; margin-top: 20px; padding: 6px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.srv-filtre[hidden] { display: none; }
+.srv-filtre button { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 8px; min-width: 0; min-height: 52px; padding: 6px 8px; border: 2px solid transparent; border-radius: var(--radius-sm); background: transparent; color: var(--text); font: 700 1rem/1.2 var(--font-text); cursor: pointer; }
+.srv-filtre button:hover { background: var(--surface-2); }
+.srv-filtre button[aria-pressed='true'] { border-color: var(--neon-cyan); background: var(--surface-2); font-weight: 800; }
+.srv-filtre img { width: 32px; height: 32px; }
+.srv-filtre__n { color: var(--muted); }
+@media (max-width: 430px) { .srv-filtre button { flex-direction: column; } }
+
+/* Une carte par groupe, autant par rangée que la place en laisse. */
+.srv-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; margin: 20px 0 0; padding: 0; list-style: none; }
+.srv-empty { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 16px 0; font: 700 1.125rem/1.3 var(--font-text); }
+.srv-row { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.srv-row--gone { opacity: 0.6; }
+.srv-row__id { display: grid; gap: 4px; min-width: 0; }
+.srv-row__name { margin: 0; min-width: 0; overflow-wrap: anywhere; font: 800 1.25rem/1.25 var(--font-display); color: var(--text); }
+.srv-row__sub { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0; min-width: 0; color: var(--muted); font: 600 1rem/1.4 var(--font-text); }
+.srv-row__sub .opt-ico { width: 22px; height: 22px; }
+.srv-row__host { display: inline-flex; align-items: center; gap: 4px; min-width: 0; overflow-wrap: anywhere; }
+.srv-row__full { color: var(--warning); }
+/* Accès du groupe, en tête de carte : le dessin et le mot, à la même place sur toutes. */
+.srv-row__access { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; }
+.srv-row__access img { width: 32px; height: 32px; flex: none; }
+.srv-row__access--public { color: var(--success); }
+.srv-row__access--code { color: var(--warning); }
+.srv-row .seats { gap: 4px; }
+.srv-row .seat--skin img { display: block; width: 44px; height: 44px; }
+.srv-row__count { font: 800 1rem/1 var(--font-text); }
+.srv-row__state { display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0; overflow-wrap: anywhere; font: 600 1rem/1.35 var(--font-text); }
+.srv-row__state img { width: 28px; height: 28px; flex: none; }
+/* Le bouton au pied de la carte : aligné d'une carte à l'autre, large sous le pouce. */
+.srv-row > .btn { width: 100%; min-height: 56px; margin-top: auto; padding-inline: 14px; }
+
+/* « J'ai un code » : petit, sous la liste, pour un code reçu. */
+.srv-code { margin-top: 24px; }
+.srv-code > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; color: var(--text); font: 700 1rem/1.3 var(--font-text); }
+.srv-code > summary .opt-ico { width: 24px; height: 24px; }
+.srv-code__form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; max-width: 560px; margin-top: 8px; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }

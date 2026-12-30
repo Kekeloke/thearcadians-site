@@ -1,0 +1,40 @@
+/* Arcadian : bouton « Scanner le QR code » et image de la caméra (scanner.js, D-536, PROTOCOL §117). Classes scan- seulement :
+   controller.css et l'écran du groupe n'en portent aucune. L'image descend jusqu'au bas, les gestes jamais (--bas). */
+.scan-open { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 60px; padding: 8px 16px; border: 2px solid var(--neon-cyan, var(--cyan)); color: var(--text); text-transform: none; letter-spacing: normal; touch-action: manipulation; }
+.scan-open svg { flex: none; color: var(--neon-cyan, var(--cyan)); }
+.scan-open__word { font: 800 19px/1.2 var(--font-ui, var(--font-text)); }
+.scan-open[hidden], .pad-join[data-scan] > .scan-open { display: none; }
+
+.scan { position: fixed; inset: 0; z-index: 70; overflow: hidden; background: #08071a; color: #fff; touch-action: none; animation: scan-in 0.18s ease-out; }
+.scan__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.scan:not([data-state='vise']) :is(.scan__video, .scan__frame) { visibility: hidden; }
+
+/* Cadre de visée : quatre angles, le reste assombri par son ombre ; il guide, la lecture se fait sur toute l'image. */
+.scan__frame { --side: min(72vw, 46vh, 420px); position: absolute; top: calc(50% + 24px); left: 50%; width: var(--side); height: var(--side); border-radius: 28px; box-shadow: 0 0 0 200vmax rgb(8 7 26 / 0.55); transform: translate(-50%, -50%); }
+.scan__frame::before { content: ''; position: absolute; inset: 0; border: 5px solid var(--neon-cyan, #00f5ff); border-radius: 28px; animation: scan-breathe 1.8s ease-in-out infinite;
+  mask: linear-gradient(#000 0 0) 0 0 / 56px 56px no-repeat, linear-gradient(#000 0 0) 100% 0 / 56px 56px no-repeat, linear-gradient(#000 0 0) 0 100% / 56px 56px no-repeat, linear-gradient(#000 0 0) 100% 100% / 56px 56px no-repeat; }
+
+.scan__say { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 84px); left: 50%; box-sizing: border-box; width: max-content; max-width: calc(100% - 32px); margin: 0; padding: 10px 20px; border-radius: 999px; background: #141233; color: #fff; font: 700 18px/1.3 var(--font-text); text-align: center; transform: translateX(-50%); }
+.scan__say:empty { display: none; }
+.scan__say[data-wrong] { background: var(--warning, #ffd166); color: #141233; }
+
+.scan__close { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 16px); right: calc(env(safe-area-inset-right, 0px) + 16px); z-index: 1; display: grid; place-items: center; width: 52px; height: 52px; padding: 0; border: 2px solid #8c86c4; border-radius: 50%; background: #141233; color: #fff; cursor: pointer; touch-action: manipulation; }
+.scan__close:focus-visible { outline: 3px solid var(--neon-cyan, #00f5ff); outline-offset: 3px; }
+
+.scan__panel { display: none; }
+.scan[data-state='arret'] .scan__panel { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; box-sizing: border-box; padding: 80px 24px var(--bas, 64px); }
+.scan__why { max-width: 420px; margin: 0; color: #fff; font: 700 20px/1.4 var(--font-text); text-align: center; text-wrap: balance; }
+.scan__acts { display: flex; flex-direction: column; gap: 12px; width: min(100%, 340px); }
+.scan__acts .btn { min-height: 56px; text-transform: none; letter-spacing: normal; }
+
+/* Couché : la phrase passe à gauche du cadre, qui prend la hauteur. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .scan__frame { --side: min(66vh, 40vw); top: calc(50% - 12px); }
+  .scan__say { top: 50%; left: calc(env(safe-area-inset-left, 0px) + 16px); max-width: calc(50% - min(33vh, 20vw) - 32px); border-radius: 18px; transform: translateY(-50%); }
+  .scan[data-state='arret'] .scan__panel { gap: 16px; padding: 16px 84px var(--bas, 48px); }
+  .scan__acts { flex-direction: row; width: min(100%, 460px); }
+  .scan__acts .btn { flex: 1 1 0; }
+}
+@keyframes scan-in { from { opacity: 0; } }
+@keyframes scan-breathe { 50% { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .scan, .scan__frame::before { animation: none; } }

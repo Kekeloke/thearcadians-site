@@ -1,0 +1,19 @@
+/* Arcadian : annonce de l'or reçu d'un joueur du groupe (D-494, PROTOCOL §106 ; don.js pose les classes).
+   En haut, sous le bandeau, jamais sur le joystick ni les boutons ; aucun doigt ne s'y arrête, même en pleine partie.
+   NOTE 2026-12-26 (2.14.6, D-534) : max-content, car posée à gauche: 50% elle ne prenait que la moitié du téléphone et coupait les pseudos. */
+.don { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 60px); left: 50%; z-index: 14; display: flex; align-items: center; gap: 12px; box-sizing: border-box; width: max-content; max-width: calc(100% - 24px); padding: 8px 20px 8px 12px; border: 3px solid var(--yellow); border-radius: 999px; background: var(--bg); color: var(--text); font: 700 17px/1.2 var(--font-text); pointer-events: none; transform: translateX(-50%); animation: don-in 0.35s var(--ease, ease-out); }
+.don svg { display: block; width: 100%; height: 100%; }
+.don__coin { flex: none; width: 40px; height: 40px; }
+.don__skin { flex: none; width: 44px; height: 44px; object-fit: contain; }
+.don__text { display: grid; min-width: 0; }
+.don__text strong { color: var(--yellow); font: 800 22px/1.15 var(--font-text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.don__by { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.don__fall { position: absolute; top: -30px; left: 12%; width: 22px; height: 22px; opacity: 0; animation: don-fall 1s ease-in 0.15s 2 both; }
+.don__fall:nth-child(2) { left: 32%; animation-delay: 0.35s; }
+.don__fall:nth-child(3) { left: 52%; animation-delay: 0.05s; }
+.don__fall:nth-child(4) { left: 70%; animation-delay: 0.45s; }
+.don__fall:nth-child(5) { left: 86%; animation-delay: 0.25s; }
+@keyframes don-in { from { opacity: 0; transform: translate(-50%, -24px); } }
+@keyframes don-fall { 0% { opacity: 0; transform: translateY(-14px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateY(72px); } }
+@media (orientation: landscape) and (max-height: 560px) { .don { top: calc(env(safe-area-inset-top, 0px) + 50px); padding: 4px 18px 4px 10px; } }
+@media (prefers-reduced-motion: reduce) { .don { animation: none; } .don__fall { display: none; } }

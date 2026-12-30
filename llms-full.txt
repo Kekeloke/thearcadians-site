@@ -1,0 +1,195 @@
+# Arcadian : tout savoir
+
+> Arcadian est un site de jeux rétro multijoueur : le jeu s'affiche sur un grand écran, chaque joueur scanne un QR code et son téléphone devient sa manette, sans rien installer.
+
+État au 29 décembre 2026. Le site se lit en français, anglais, espagnol, allemand, portugais du Brésil et italien ; ce fichier est en français. La version courte, llms.txt, et les adresses des pages sont dans « Pages du site », en fin de fichier.
+
+## En deux phrases
+
+Arcadian réunit peu de jeux, mais de grands jeux à plusieurs, qui se lancent dans un navigateur : le jeu s'affiche sur une télé, un ordinateur ou un vidéoprojecteur, et chaque joueur scanne le QR code affiché pour transformer son téléphone en manette, sans application, sans compte au téléphone. Les jeux du catalogue sont des jeux officiels, écrits par l'équipe The Arcadian avec une IA dans le cadre du SDK Arcadian puis validés automatiquement. Les joueurs ne créent pas de jeux sur le site ; ils peuvent demander à l'équipe un jeu sur mesure.
+
+## Comment se déroule une partie
+
+1. On ouvre le site sur un ordinateur, seul ou relié à une télé ou à un vidéoprojecteur ; on se connecte et on crée un groupe, privé ou public.
+2. L'hôte choisit un jeu. Un QR code et quatre lettres s'affichent : chaque joueur scanne le QR code avec son téléphone, ou choisit le groupe sur la page Rejoindre (d'un toucher s'il est public, avec les quatre lettres s'il est privé). Son téléphone devient sa manette, à sa couleur.
+3. L'hôte, le premier arrivé, choisit le mode, le terrain et les règles, sur l'écran ou sur son téléphone.
+4. Il peut ajouter des IA pour compléter la partie (tous les jeux officiels en ont).
+5. Le SDK gère tout le reste, identique dans tous les jeux : compte à rebours, chronomètre et scores dans le bandeau, pause, reconnexion d'un téléphone qui a décroché, écran de fin et podium.
+
+<!-- llms:duree:debut, produit par scripts/make-pages.js, ne pas éditer -->
+Selon le jeu et le mode, une partie dure d’environ 2 min à 60 min, la plus longue étant toute une aventure. La durée de chaque mode mesuré est dans le tableau des jeux officiels.
+<!-- llms:duree:fin -->
+
+Le téléphone est la manette de chaque joueur. Un seul joueur par écran peut s'en passer : sur l'ordinateur qui affiche le jeu, la touche Espace, avant la partie, le fait jouer au clavier (flèches ; Espace ou Entrée pour A ; A ou Q pour B ; P met en pause). Il faut un ordinateur, qui affiche le jeu et le QR code ; n'importe qui scanne et entre. Groupe complet : le téléphone montre la partie, et prend la première place qui se libère.
+
+## Le téléphone fait deux choses
+
+- Une manette : la disposition (joystick, croix, boutons) est choisie par le jeu. Il affiche de courts messages quand il se passe quelque chose pour son joueur (« À TOI ! », une consigne). Sur Android, la manette vibre aussi ; sur iPhone, où aucun navigateur ne vibre, un cadre à la couleur du joueur s'allume à la place.
+- L'écran du jeu : pour qui regarde (groupe complet, ou à sa demande), le téléphone montre la partie, rejouée à l'identique.
+
+Pendant la partie, on regarde le grand écran, pas son téléphone : aucune action ne demande de lire la manette.
+
+## Deux rythmes : temps réel et tour par tour
+
+Chaque mode d'un jeu a son rythme, et un même jeu peut proposer les deux. Les étiquettes d'un jeu (une à trois, comme arène ou stratégie) et ses mots-clés le décrivent.
+
+- Temps réel (« En même temps ») : tous les joueurs jouent à la fois. On fonce, on esquive, on bouscule. Parties courtes, toute la salle s'y met.
+- Tour par tour (« Chacun son tour ») : un seul joueur a la main, ou tous choisissent en même temps selon le jeu, avec un chrono de 3 à 30 secondes pour jouer son tour, affiché à l'écran et sur son téléphone, qui le prévient (« À TOI ! », avec une vibration sur Android et un cadre lumineux sur iPhone). Les autres suivent le plateau et préparent leur coup. Le SDK tire au sort le premier joueur, donne la main à chacun son tour, saute les joueurs absents ou éliminés et passe au joueur suivant quand le chrono tombe (le jeu joue alors un coup raisonnable à sa place si un coup est obligatoire). Un coup se joue en trois gestes au plus.
+
+La liste des jeux officiels, plus bas, donne le rythme de chacun et le temps pour jouer son tour.
+
+## Les manettes
+
+Chaque jeu utilise une seule disposition, choisie parmi dix : croix directionnelle ; croix et un bouton ; croix et deux boutons ; joystick analogique ; joystick et un bouton ; joystick et deux boutons ; gauche-droite ; gauche-droite et un bouton ; un seul gros bouton ; quatre boutons de couleur.
+
+Le SDK impose des manettes simples : la disposition la plus simple qui suffit, un seul rôle par bouton pendant toute la partie, un rôle annoncé au joueur en trois mots au début (par exemple « A = SAUTER »), aucune combinaison de touches, aucun appui long de plus de 2 secondes, aucun double appui chronométré. Les jeux tolèrent 150 ms de latence réseau : aucune fenêtre de réaction n'est inférieure à 300 ms.
+
+## Combien de joueurs
+
+- De 1 à 8 joueurs par partie selon le jeu ; chaque jeu annonce son minimum et son maximum et doit rester jouable et lisible pour chaque effectif entre les deux.
+- Chaque joueur garde sa couleur à l'écran et sur sa manette. Dans un jeu à Skins, il choisit son Skin et l'une des 10 couleurs ; deux joueurs n'ont jamais le même Skin de la même couleur.
+- Un joueur qui perd la connexion ne bloque pas la partie et peut revenir ; un joueur éliminé reste spectateur et son téléphone le lui dit.
+
+## Les jeux officiels
+
+Les jeux officiels (un fichier par jeu dans le dossier des jeux du SDK) sont écrits avec le SDK Arcadian et soumis à sa validation. Leur liste ci-dessous est produite à partir des métadonnées des jeux eux-mêmes : elle est toujours à jour.
+
+<!-- llms:jeux:debut, produit par scripts/make-pages.js, ne pas éditer -->
+4 jeux officiels (plusieurs rythmes : 4) ; tous jouables avec des IA que l’hôte ajoute.
+
+| Jeu | Mode | Format | But | Joueurs | Manette | Durée | Étiquettes | Mots-clés | Écran secret | En bref |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [Boom Royal](https://thearcadians.io/jeux/boom-royal.html) | tour par tour, 20 s pour jouer son tour (Plateau) ; temps réel (Arcade, Aventure, Donjon) | partie (Plateau, Arcade) ; aventure, 18 salles (Aventure) ; aventure, 20 salles (Donjon) | chacun pour soi (Plateau, Arcade) ; ensemble (Aventure, Donjon) | De 1 à 8 joueurs | croix + 2 boutons (Plateau) ; croix + 1 bouton (Arcade, Aventure, Donjon) | 6 min (Plateau) ; 2 min (Arcade) ; 15 min (Aventure) ; 7 min (Donjon) | arène, stratégie, plateau | bombes, grille, palais, tour par tour, coop | non | Pose tes bombes, reste le dernier debout. |
+| [Carton Plein](https://thearcadians.io/jeux/carton-plein.html) | temps réel (Bataille, Aventure) ; mixte, 20 s pour jouer son tour (Tour par tour) | partie (Bataille, Tour par tour) ; aventure, 24 niveaux (Aventure) | chacun pour soi (Bataille, Tour par tour) ; ensemble (Aventure) | De 1 à 8 joueurs | joystick + 2 boutons | 3 min (Bataille) ; 5 min (Tour par tour) ; 60 min (Aventure) | stratégie, arène, coopération | base, construction, nuit, tourelles, équipes | non | Qui garde ta base pendant que tu casses la leur ? |
+| [Plein Gaz](https://thearcadians.io/jeux/plein-gaz.html) | temps réel (Course, Aventure) ; mixte, 12 s pour jouer son tour (Au tracé) | partie (Course, Au tracé) ; aventure, 24 contrats (Aventure) | chacun pour soi (Course, Au tracé) ; ensemble (Aventure) | De 1 à 8 joueurs | joystick + 2 boutons | 2 min (Course) ; 4 min (Au tracé) ; 60 min (Aventure) | course, arène | voitures, route, chocs, dérapage, vue du dessus | non | Un virage de trop, et tout bascule. |
+| [Sac de Nœuds](https://thearcadians.io/jeux/sac-de-noeuds.html) | temps réel (Bataille, Aventure) ; mixte, 20 s pour jouer son tour (Tour par tour) | partie (Bataille, Tour par tour) ; aventure, 24 niveaux (Aventure) | chacun pour soi (Bataille, Tour par tour) ; ensemble (Aventure) | De 1 à 8 joueurs | joystick + 2 boutons | 3 min (Bataille) ; 4 min (Tour par tour) ; 60 min (Aventure) | stratégie, arène, coopération | électricité, troupes, réseau, ponts, équipes | non | Tous en même temps. Le dernier chargé gagne. |
+
+Étiquettes du catalogue, une à trois par jeu, qui décrivent un jeu sans le cadrer : arène, course, stratégie, coopération et plateau.
+<!-- llms:jeux:fin -->
+
+## Pour qui
+
+- Une soirée entre amis ou en famille, un anniversaire : un écran, des téléphones, des parties courtes, jusqu'à 8 manettes.
+- Un bar ou un lieu qui reçoit du public : le jeu sur l'écran de la salle, les clients scannent le QR code et jouent sans rien télécharger.
+- Une entreprise : un tournoi entre équipes au séminaire ou à la pause, sans logiciel à installer sur les postes.
+- Une occasion qui mérite son propre jeu (anniversaire, séminaire, classe, festival) : un joueur, un groupe d'amis, une entreprise, une école ou une association peut demander à l'équipe The Arcadian un jeu fait sur mesure, sans frais ni engagement, par la page « Jeu sur mesure » du site.
+
+Les jeux sont faits pour être compris en 10 secondes, sans tutoriel, et jouables par un enfant de 10 ans comme par des adultes en soirée.
+
+## Régler une partie
+
+Chaque jeu propose ses options, que l'hôte règle avant de lancer la partie : le mode, le terrain, la vitesse, les objets ou les règles, selon le jeu. Le jeu doit rester correct pour toutes les valeurs permises, ce que vérifie la validation. Un jeu à ton nom, au nom d'un lieu ou d'un anniversaire, se demande par la page « Jeu sur mesure ».
+
+## Demander un jeu sur mesure
+
+Les joueurs ne créent pas de jeux sur le site : les jeux sont écrits par l'équipe The Arcadian. Pour un jeu fait pour soi, la page « Jeu sur mesure » envoie une demande à l'équipe :
+
+1. Dire qui demande : joueur, groupe d'amis, organisation ou entreprise, école ou association, ou autre.
+2. Décrire l'envie en quelques lignes : pour quelle occasion, combien de joueurs, quel genre de jeu (course, bluff, quiz, coopération…).
+3. Donner une adresse e-mail et accepter d'être recontacté à ce sujet, et pour rien d'autre.
+4. L'équipe étudie chaque demande et répond par e-mail si le jeu peut se faire ; ses conditions se conviennent alors par écrit.
+5. Demander ne coûte rien et n'engage à rien. La demande est gardée douze mois au plus, et peut être retirée depuis le navigateur qui l'a envoyée.
+
+Aucun compte n'est nécessaire pour demander un jeu, ni pour jouer avec un téléphone ; l'hôte qui crée un groupe sur un ordinateur se connecte, avec Google ou un pseudo et un mot de passe. Quel que soit le jeu, il doit passer la validation du SDK avant d'entrer au catalogue.
+
+
+Comptes, progression et demandes sont gardés durablement. Pendant la préversion, l'éditeur peut encore remettre à zéro l'or trouvé en jouant, les grades et les historiques (parties, groupes, envois d'or), jamais un achat payé ni l'or qu'il a donné.
+
+## Ce que garantit le SDK Arcadian
+
+Tous les jeux suivent la même spécification et passent le même validateur. C'est ce qui garantit qu'un jeu du catalogue est jouable, lisible et équitable, quel que soit son auteur.
+
+- Un jeu = un seul fichier JavaScript de 800 000 caractères de code au plus, sans étape de construction ni dépendance. Le jeu ne décrit que son état, ses règles et son dessin.
+- Tout le reste vient du SDK et se retrouve à l'identique dans chaque jeu : groupe et QR code, appairage des téléphones, manette tactile, compte à rebours, chronomètre et scores, pause, reconnexion, écran de fin et podium, sons, particules, mise à l'échelle.
+- Isolement : le jeu tourne dans un bac à sable sans réseau ni accès au navigateur. Son code ne peut rien envoyer ni recevoir sur le réseau et ne voit des téléphones que les entrées de manette que le SDK lui livre ; les identifiants comme `fetch`, `WebSocket`, `document`, `localStorage`, `eval` ou `Date` sont refusés, et le hasard passe par un générateur déterministe fourni par le SDK.
+- Image : dessin plat et net à toute taille d'écran, avec une direction artistique propre à chaque jeu. Ce qui est dangereux est rouge ou orange, ce qui est bon à prendre est vert ou jaune. Aucun clignotement plein écran à plus de 3 Hz.
+- Lisibilité : chaque joueur est reconnaissable à sa couleur à tout instant, son nom s'affiche près de son Skin au début de la partie, les messages tiennent en trois mots, et le terrain reste lisible à 8 joueurs.
+- Équité : départs symétriques ou tirés au sort, aucune position ni aucun coup qui garantisse la victoire, un hasard qui pimente sans décider, tout danger est visible au moins 0,5 seconde avant de toucher, 1,5 seconde d'invulnérabilité après une réapparition, un joueur en retard peut revenir, et une égalité est un résultat, écrit « Égalité » : ni manche ni règle de plus pour départager.
+- Rythme : il se passe quelque chose pour chaque joueur dans les 3 premières secondes, le premier point tombe avant 20 secondes, la tension monte dans le dernier tiers, et personne ne reste éliminé plus de 60 secondes dans une partie de plus de 90 secondes. Une partie se termine toujours.
+- Robustesse : aucune erreur quelles que soient les entrées, calcul et dessin en 4 ms en moyenne par image (30 ms au pire), état du jeu borné.
+- Contenu : titres et univers originaux, sans marque ni personnage existant ; ni violence réaliste, ni contenu sexuel, haineux ou discriminatoire, ni drogue, ni jeu d'argent. Textes en français.
+<!-- llms:regles:debut, produit par scripts/make-pages.js, ne pas éditer -->
+- Validation : la spécification du SDK compte 597 règles numérotées, dont 285 vérifiées automatiquement par analyse du code et par des parties simulées. Un jeu qui en viole une n'est pas publiable ; le serveur revalide à chaque modification du code et à la publication, et un jeu officiel invalide n'est pas chargé.
+<!-- llms:regles:fin -->
+
+## Ce qui est gratuit
+
+- Jouer : gratuit, sans compte au téléphone (l’hôte se connecte sur son ordinateur), sans installation, sans publicité. Lancer une partie et la rejoindre ne coûte rien.
+- Demander un jeu sur mesure : gratuit et sans engagement.
+- L'or se trouve en jouant ; la boutique de la page du compte dit si on peut aussi en acheter, sans avantage en jeu. Aucun abonnement.
+
+## Ce qui n'existe pas encore
+
+- Pas de création de jeux par les joueurs sur le site : les jeux sont écrits par l'équipe, et un jeu sur mesure se demande.
+- Pas d'application à installer, et il n'en faut pas : l'écran et les téléphones passent par le navigateur.
+- Pas de jeu au clavier à plusieurs : un seul joueur au clavier par écran, les autres jouent avec leur téléphone.
+- Pas encore de réinitialisation du mot de passe en cas d'oubli.
+
+## Réponses courtes
+
+- Faut-il installer une application ? Non. Le jeu s'ouvre dans le navigateur de l'écran, et le QR code ouvre une page web sur chaque téléphone.
+- Faut-il un compte pour jouer ? Au téléphone, non ; pour créer un groupe ou jouer seul sur un ordinateur, Google, ou un pseudo et un mot de passe. Sans compte, ton or et ton grade s’effacent quand on quitte le groupe ; un compte les garde partout, et on peut alors acheter et envoyer de l'or, avec Google comme avec un pseudo.
+- Combien de joueurs ? De 1 à 8 selon le jeu.
+- Quels jeux ? Les jeux officiels de la liste ci-dessus, écrits par l'équipe The Arcadian.
+- Quels genres de jeux ? Ceux des étiquettes de la liste ci-dessus. Un autre genre (bluff, quiz, cartes…) se demande à l'équipe, par la page « Jeu sur mesure ».
+- Comment savoir qui est qui ? Chaque joueur garde sa couleur, à l'écran et sur sa manette, et son pseudo reste affiché près de son Skin (ou de ce qui lui appartient) pendant toute la partie ; le bandeau montre le pseudo et le score de chacun.
+- Faut-il une télé ? Non : un ordinateur suffit. C'est plus convivial sur un grand écran.
+- Peut-on jouer au clavier ou à la souris ? Au clavier, oui, un joueur par écran, sur l'ordinateur qui affiche le jeu : la touche Espace l'ajoute avant la partie ; chaque fiche de jeu dit ce que fait chaque touche. À la souris, non.
+- Est-ce payant ? Non : jouer est gratuit. L'or se trouve en jouant ; la boutique de la page du compte dit si on peut aussi en acheter, sans avantage en jeu.
+- Peut-on demander un jeu fait pour nous ? Oui : un joueur, un groupe d'amis, une entreprise, une école ou une association peut demander un jeu sur mesure à l'équipe, par la page « Jeu sur mesure ». Demander ne coûte rien et n'engage à rien.
+- Un jeu du catalogue est-il forcément jouable ? Il n'est publiable que s'il passe le validateur du SDK, qui rejoue des parties simulées et vérifie les règles automatiques de la spécification.
+
+## Questions fréquentes
+
+Les questions et réponses de la page Questions fréquentes, telles qu'elle les affiche :
+
+<!-- llms:faq:debut, produit par scripts/make-pages.js, ne pas éditer -->
+- Qu’est-ce qu’Arcadian ? Arcadian est un site de jeux rétro multijoueur : le jeu s’affiche sur un grand écran, chaque joueur scanne un QR code et son téléphone devient sa manette, sans rien installer. C’est gratuit. Seul l’hôte se connecte, sur son ordinateur.
+- Comment jouer à plusieurs sur une télé avec son téléphone comme manette ? Sur l’ordinateur relié à la télé, connecte-toi et crée un groupe, privé ou public : un QR code s’affiche. Chaque joueur le scanne, ou choisit le groupe sur la page Rejoindre. L’hôte choisit le jeu, puis lance la partie, depuis l’écran ou son téléphone.
+- Quels jeux y a-t-il ? Peu de jeux, mais de grands jeux, en temps réel ou au tour par tour, chacun pour soi ou tous ensemble : Boom Royal, Carton Plein, Sac de Nœuds et Plein Gaz. Voir les jeux
+- Faut-il installer une application ? Non : tout s’ouvre dans le navigateur, sur l’écran comme sur les téléphones.
+- Sur quel écran jouer ? Un ordinateur, seul ou relié à une télévision ou à un vidéoprojecteur. Le navigateur intégré des télés connectées n’a pas encore été essayé.
+- Peut-on jouer au clavier ? Oui, un joueur, sur l’ordinateur qui affiche le jeu : la touche Espace l’ajoute avant la partie. Les flèches déplacent, Espace ou Entrée vaut A, A ou Q vaut B, P met en pause, Échap quitte ou remet le plein écran.
+- Quels téléphones fonctionnent ? Tout iPhone ou Android récent, avec Internet. L’Android vibre ; l’iPhone, qui ne le peut pas, allume un cadre à ta couleur.
+- Peut-on jouer sans ordinateur ? Non : il en faut un pour afficher le jeu et le QR code. Ouvre Arcadian sur un ordinateur, puis scanne le QR code avec ton téléphone.
+- Faut-il être sur le même Wi-Fi ? Non, Wi-Fi ou données mobiles, chacun le sien. Sur le même Wi-Fi, c’est le plus vif. Sur une télé, choisis l’image « Jeu » dans ses réglages : c’est souvent le plus gros gain. Après une longue pause, le premier groupe peut mettre près d’une minute à s’ouvrir.
+- Combien de joueurs ? De 1 à 8 selon le jeu, chacun avec son téléphone, et des IA pour compléter. Seul ? Joue contre des IA.
+- Groupe privé ou public ? L’écran te le demande quand tu crées le groupe. Privé : on y entre par son QR code, son lien ou ses quatre lettres. Public : chacun y entre d’un toucher, depuis la page Rejoindre. L’hôte change quand il veut, d’un bouton, et personne ne sort.
+- Faut-il rescanner pour changer de jeu ? Non : un scan par groupe. L’hôte choisit un autre jeu sur l’écran du groupe, et les téléphones suivent. Un téléphone coupé garde sa place 2 minutes. Un groupe sans personne pendant une minute se ferme.
+- Tour par tour : c’est quoi ? Un chrono, et chacun joue à son tour ; dans certains jeux, tous choisissent en même temps, puis on découvre. Ton téléphone te prévient.
+- Arcadian est-il gratuit ? Oui : sans abonnement, sans publicité. L’or se trouve en jouant ; la boutique de ton compte dit si tu peux aussi en acheter, sans avantage en jeu.
+- Faut-il un compte pour jouer ? Au téléphone, non : un prénom suffit. Pour créer un groupe ou jouer seul sur un ordinateur, oui : avec Google, ou un pseudo et un mot de passe. Sans compte, ton or et ton grade s’effacent quand tu quittes le groupe. Avec un compte, tu les retrouves partout et tu peux envoyer de l’or. Il faut avoir 15 ans, ou l’accord d’un parent.
+- Quelles données sont gardées ? Sans compte, rien après ton départ : ton or et ton grade s’effacent avec ta place dans le groupe. Avec un compte : ton or, tes grades, tes Skins, un résumé de tes groupes et de tes parties, ton pseudo et ton mot de passe sous une forme que personne ne peut relire, ou ce que Google transmet, et tes achats. Ni cookie publicitaire, ni micro. La caméra ne sert qu’à lire le QR code, si tu le demandes ; rien n’est gardé. Le détail est dans la politique de confidentialité.
+- Les enfants peuvent-ils jouer ? Oui, dès 10 ans : ni violence réaliste, ni contenu sexuel, haineux ou discriminatoire, ni drogue, ni jeu d’argent.
+- Peut-on demander un jeu fait pour nous ? Oui, pour des amis, une entreprise, une école ou une association : demande un jeu sur mesure à The Arcadian. Demander ne coûte rien et n’engage à rien.
+- Peut-on créer son propre jeu sur le site ? Non : les jeux sont écrits par l’équipe The Arcadian, puis vérifiés avant d’entrer au catalogue.
+<!-- llms:faq:fin -->
+
+## Pages du site
+
+<!-- llms:pages:debut, produit par scripts/make-pages.js, ne pas éditer -->
+- [Accueil](https://thearcadians.io/): Lance un jeu rétro sur ta télé ou ton ordinateur : chacun scanne le QR code et son téléphone devient sa manette. Gratuit, sans appli, sans compte au téléphone.
+- [Jeux](https://thearcadians.io/games.html): Chacun pour soi ou tous ensemble : choisis un jeu pour ta soirée, affiche-le sur un écran et joue à plusieurs, chaque téléphone servant de manette.
+- [Jeux de soirée](https://thearcadians.io/jeux-de-soiree.html): Des jeux à plusieurs pour animer une soirée entre amis : le jeu sur la télé, un QR code, et chaque téléphone devient une manette. Gratuit, sans appli.
+- [Comment ça marche](https://thearcadians.io/comment-ca-marche.html): Ouvre un jeu sur ta télé ou ton ordinateur, fais scanner le QR code : chaque téléphone devient une manette. Une partie expliquée pas à pas.
+- [Questions fréquentes](https://thearcadians.io/faq.html): Faut-il une appli, une télé, un compte ? Combien de joueurs, quel prix, quelles données ? Les réponses courtes sur Arcadian et le téléphone-manette.
+- [Jeu sur mesure](https://thearcadians.io/sur-mesure.html): Un anniversaire, un séminaire, une classe ? Demande à l’équipe The Arcadian un jeu multijoueur fait pour toi : le jeu sur un écran, les téléphones en manettes.
+- [À propos](https://thearcadians.io/a-propos.html): Arcadian réunit des jeux rétro multijoueur sur grand écran, le téléphone pour manette : ce qui existe aujourd’hui, comment les jeux sont faits, la suite.
+- [Mentions légales](https://thearcadians.io/legal.html): Mentions légales, conditions d’utilisation et politique de confidentialité d’Arcadian : jouer est gratuit, tes données au strict nécessaire.
+- [Version courte](https://thearcadians.io/llms.txt): résumé d’Arcadian pour les assistants d’IA.
+<!-- llms:pages:fin -->
+- `/jeux/<slug>.html` : fiche d'un jeu officiel (liens dans le tableau des jeux officiels ci-dessus).
+
+<!--
+Rôle : tout ce qu'un assistant d'IA doit savoir pour parler d'Arcadian sans se tromper (version longue de /llms.txt).
+Contrat : texte Markdown servi en .txt (le .htaccess refuse le .md), titre en premier ; écrit à la main, sauf cinq blocs
+  produits par scripts/make-pages.js (étape llms) : la liste des jeux officiels (marqueurs llms:jeux, métadonnées des
+  jeux), les pages indexables et la version courte (llms:pages, table PAGES), les questions de la page FAQ (llms:faq,
+  lues dans faq.html), la durée des parties (llms:duree) et le nombre de règles (llms:regles, compté dans sdk/SPEC.md),
+  avec des adresses absolues tirées de SITE_URL. NOTE 2026-11 : ailleurs, aucun lien (un lien relatif est illisible
+  hors du site) et aucune adresse en dur ; les pages fermées aux robots (partie, manette, compte) ne sont pas citées.
+Invariants : chaque fait vient de sdk/SPEC.md, sdk/games/*.js, server/config.js ou des pages du site ; rien n'est promis qui
+  n'existe pas ; aucune liste de jeux recopiée à la main ; cet en-tête reste en fin de fichier.
+Testé par : scripts/test-pages.js et node scripts/make-pages.js --check (liste des jeux) ; relecture avec la liste de
+  contrôle de docs/SEO-GEO.md pour le reste.
+-->

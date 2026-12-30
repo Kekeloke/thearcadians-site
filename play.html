@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://bomberman-online-7p0q.onrender.com; connect-src 'self' https://bomberman-online-7p0q.onrender.com wss://bomberman-online-7p0q.onrender.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script src="/js/frame-guard.js?v=4eeec69b12"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- seo:debut -->
+  <title>Jouer | Arcadian</title>
+  <meta name="description" content="Écran d’un groupe Arcadian : chacun scanne le QR code avec son téléphone pour rejoindre le groupe, ou joue au clavier de cet ordinateur.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.svg?v=270f20ca94" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/icon-48.png?v=c5b12c76ff" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/icons/icon-32.png?v=56a7f9e428" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icons/icon-16.png?v=917b1bc6c7" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png?v=ce469f2b71" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest?v=e4c29efaa3">
+  <meta name="theme-color" content="#0a0a12">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-title" content="The Arcadians">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Arcadian">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Jouer">
+  <meta property="og:description" content="Écran d’un groupe Arcadian : chacun scanne le QR code avec son téléphone pour rejoindre le groupe, ou joue au clavier de cet ordinateur.">
+  <meta property="og:image" content="https://thearcadians.io/assets/og/site-2026-12-27.png?v=2d8c41aa0e">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arcadian : jeux rétro multijoueur sur grand écran, les téléphones servent de manettes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jouer">
+  <meta name="twitter:description" content="Écran d’un groupe Arcadian : chacun scanne le QR code avec son téléphone pour rejoindre le groupe, ou joue au clavier de cet ordinateur.">
+  <meta name="twitter:image" content="https://thearcadians.io/assets/og/site-2026-12-27.png?v=2d8c41aa0e">
+  <meta name="twitter:image:alt" content="Arcadian : jeux rétro multijoueur sur grand écran, les téléphones servent de manettes">
+  <!-- seo:fin -->
+  <script src="/sdk/langues/langue.js?v=90ecf99221"></script>
+  <!-- data-cache : le signe d'ouverture reste montré (D-499), seul son mot attend sa langue. -->
+  <script src="/sdk/langues/charge.js?v=f9ac8543b9" data-paquets="commun" data-cache=".ouverture p"></script>
+  <script src="/sdk/langues/compte.js?v=2505117e0d"></script>
+  <!-- NOTE 2026-12 : hors du bloc seo (refait par make-pages) ; retire l'icône d'Arcadian pour un jeu qui a la sienne.
+       async (D-499) : une icône ne retient pas le premier dessin de la page. -->
+  <script src="/js/game-icon.js?v=eeaecd6b14" async></script>
+  <!-- NOTE 2026-12-26 (D-499, groupe ouvert sur un fond vide) : le premier dessin ne dépend d'aucun fichier. Style en ligne,
+       signe animé dans la page, et les feuilles de l'écran dans le corps, après lui : dans l'en-tête, la plus lente
+       laissait la page vide jusqu'à son arrivée. -->
+  <style>
+    html, body { margin: 0; background: #141233; }
+    .ouverture, .secours { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px;
+      box-sizing: border-box; padding: 16px 16px 64px; background: #141233; color: #f4f2ff; text-align: center; font: 700 22px/1.3 'Plus Jakarta Sans', system-ui, sans-serif; }
+    .ouverture { z-index: 1; }
+    /* Le Skin vient en fond : perdu en route, il n'en reste rien, et les trois points, dessinés ici, disent encore que ça vit. */
+    .ouverture__skin { width: 128px; height: 128px; background: url('/assets/skins/bobine-0.png') center / contain no-repeat; }
+    .secours .ouverture__skin { background-image: url('/assets/skins/bobine-0-triste.png'); }
+    .ouverture__points { display: flex; gap: 14px; }
+    .ouverture__points i { width: 16px; height: 16px; border-radius: 50%; background: #ff5fa8; animation: ouverture 0.9s ease-in-out infinite; }
+    .ouverture__points i:nth-child(2) { background: #35d6ff; animation-delay: 0.15s; }
+    .ouverture__points i:nth-child(3) { background: #7be495; animation-delay: 0.3s; }
+    .ouverture p, .secours p { margin: 0; }
+    .ouverture__gestes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .ouverture__gestes[hidden] { display: none; }
+    .ouverture__gestes > * { box-sizing: border-box; min-width: 136px; min-height: 52px; padding: 12px 20px; border: 2px solid #f4f2ff; border-radius: 14px; background: transparent;
+      color: #f4f2ff; font: inherit; font-size: 18px; text-decoration: none; cursor: pointer; }
+    .ouverture__gestes > button { background: #f4f2ff; color: #141233; }
+    .ouverture__gestes > :focus-visible { outline: 4px solid #35d6ff; outline-offset: 3px; }
+    @keyframes ouverture { 50% { transform: translateY(-14px); } }
+    /* Moins de mouvement demandé : le signe respire sur place, il dit encore que la page vit. */
+    @media (prefers-reduced-motion: reduce) { .ouverture__points i { animation: ouverture-calme 1.6s linear infinite; } }
+    @keyframes ouverture-calme { 50% { opacity: 0.45; } }
+  </style>
+  <noscript><style>.ouverture { display: none; }</style></noscript>
+  <meta name="arcadian-empreintes" content="/sdk/langues/langue.js?v=90ecf99221 /sdk/kernel/skins.js?v=f014c08601 /sdk/kernel/kernel.js?v=adba2d9546 /sdk/kernel/sandbox.js?v=77d3a3f8b6 /sdk/games/balle-traqueuse.js?v=d46e5146e5 /sdk/games/boom-royal.js?v=6f7e32ad00 /sdk/games/canon-party.js?v=ab35601916 /sdk/games/carton-plein.js?v=abe46a53f3 /sdk/games/cavale-express.js?v=51fca11621 /sdk/games/chantier-piege.js?v=b8ec2d2ea0 /sdk/games/chars-en-furie.js?v=b4fd41d5dd /sdk/games/coffres-maudits.js?v=4e816d6a00 /sdk/games/colonnes-neon.js?v=55c80410ca /sdk/games/degaine.js?v=f31033d147 /sdk/games/envol-royal.js?v=d7bd2d1a0b /sdk/games/equipage-panique.js?v=899e8a0414 /sdk/games/escalier-express.js?v=3c9db6934a /sdk/games/evasion-neon.js?v=24351aa925 /sdk/games/fabrique-a-memes.js?v=91af1d23f8 /sdk/games/foot-ressort.js?v=adf6694a9e /sdk/games/foule-folle.js?v=868f836d07 /sdk/games/gloutons-du-dedale.js?v=06d98bf483 /sdk/games/gouffre-glouton.js?v=27e796823c /sdk/games/gros-bobards.js?v=b2b3ca59dc /sdk/games/ile-en-panique.js?v=66c1224399 /sdk/games/lave-montante.js?v=5db3af5d2c /sdk/games/le-colosse.js?v=0e53248a83 /sdk/games/menteur-neon.js?v=b55e71008e /sdk/games/micro-folies.js?v=bf6df85ceb /sdk/games/minorite-neon.js?v=84fe02da54 /sdk/games/mot-sur-le-front.js?v=4b7494b5f9 /sdk/games/neon-boum.js?v=784fa7b7f9 /sdk/games/paires-eclair.js?v=ed1420f05f /sdk/games/patate-chaude.js?v=568341f940 /sdk/games/petanque-cosmique.js?v=39818279d3 /sdk/games/pioche-piegee.js?v=fe6db5e961 /sdk/games/plein-gaz.js?v=5a5e9727d4 /sdk/games/pluie-de-meteores.js?v=471736dc3d /sdk/games/pong-party.js?v=3a3a8c777e /sdk/games/quiz-fusee.js?v=2873a2539e /sdk/games/reflexe-couleur.js?v=f913661793 /sdk/games/sac-de-noeuds.js?v=6332a62859 /sdk/games/serpents-neon.js?v=d4bb40eb84 /sdk/games/sprint-pouce.js?v=28c16d4343 /sdk/games/stop-ou-fonce.js?v=fe2b661e35 /sdk/games/sumo-neon.js?v=e0c3574ee4 /sdk/games/tempo-neon.js?v=e8103ef309 /sdk/games/territoire-neon.js?v=0efa29b08e /sdk/games/tir-a-la-corde.js?v=bd61b7e813 /sdk/games/toits-branlants.js?v=aa2f8848e4 /sdk/games/tours-de-garde.js?v=da37e9767e /sdk/games/traitre-a-bord.js?v=f2b1220d98">
+</head>
+<body class="host-page">
+  <main id="host" class="host" data-view="loading"><div class="ouverture" id="ouverture" role="status"><span class="ouverture__skin" aria-hidden="true"></span><span class="ouverture__points" aria-hidden="true"><i></i><i></i><i></i></span><p>Ouverture…</p></div></main>
+  <noscript><p class="host-noscript">L’écran de jeu a besoin de JavaScript pour fonctionner.</p></noscript>
+  <script>
+    /*
+     * Filet de l'écran (D-499) : jamais un écran sans rien à lire. Dans la page et non dans shell.js, pour voir aussi un script
+     *   qui n'arrive pas ou qui s'arrête en route. Toutes les secondes, il cherche un texte ou une image vraiment montrés
+     *   (ni caché, ni coupé par un cadre de hauteur nulle, ni hors de l'écran ; la croix, le bandeau et la pastille du son ne
+     *   disent rien). Rien depuis 3 s : la toile se remesure. Rien depuis 8 s : la page repart seule une fois, si elle ne
+     *   s'est encore jamais montrée ; sinon « Réessayer » et « Retour ».
+     * Un gel de la page ou un onglet caché ne comptent pas : seul le temps où elle aurait pu dessiner est compté.
+     */
+    window.ArcadianFilet = (function () {
+      var CLE = 'arcadian.ouverture', REMESURE = 3000, VIDE = 8000, host = document.getElementById('host')
+      var vu = false, vide = 0, dernier = Date.now(), secours = null, parti = false, mesure = false
+      function lire() { try { return window.sessionStorage.getItem(CLE) } catch (e) { return 'refusé' } }
+      function noter(v) { try { if (v) window.sessionStorage.setItem(CLE, v); else window.sessionStorage.removeItem(CLE) } catch (e) { /* sans mémoire, jamais de départ seul */ } }
+      function montre(n) {
+        if (typeof n.checkVisibility === 'function' && !n.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return false
+        var r = n.getBoundingClientRect(), g = Math.max(0, r.left), h = Math.max(0, r.top), d = Math.min(window.innerWidth, r.right), b = Math.min(window.innerHeight, r.bottom)
+        for (var p = n.parentElement; p && p !== document.body; p = p.parentElement) {
+          var o = getComputedStyle(p)
+          if (o.overflowX === 'visible' && o.overflowY === 'visible') continue
+          var q = p.getBoundingClientRect()
+          g = Math.max(g, q.left); h = Math.max(h, q.top); d = Math.min(d, q.right); b = Math.min(b, q.bottom)
+        }
+        return d - g >= 6 && b - h >= 6
+      }
+      function lisible() {
+        if (host.getAttribute('data-view') === 'game' && host.querySelector('.host-play iframe')) return true
+        var L = host.querySelectorAll('h1,h2,h3,p,strong,button,a,li,span,img,canvas,iframe')
+        for (var i = 0; i < L.length; i++) {
+          var n = L[i]
+          if (!/^(IMG|CANVAS|IFRAME)$/.test(n.tagName) && !n.textContent.trim()) continue
+          if (n.closest('.host-x, .host-exit, .host-top, .host-mini, .host-sound-pill')) continue
+          if (montre(n)) return true
+        }
+        return false
+      }
+      function gestes() {
+        var d = document.createElement('div'), b = document.createElement('button'), a = document.createElement('a')
+        d.className = 'ouverture__gestes'
+        b.type = 'button'; b.textContent = 'Réessayer'; b.onclick = function () { noter(''); window.location.reload() }
+        a.href = '/groupes.html'; a.textContent = 'Retour'
+        d.append(b, a)
+        return d
+      }
+      // ferme : l'écran ne s'est pas monté ; ce qu'il a eu le temps de dessiner ne fait plus disparaître les deux boutons.
+      function montrer(ferme) {
+        if (ferme) parti = true
+        if (secours) return
+        secours = document.createElement('section')
+        secours.className = 'secours'
+        secours.setAttribute('role', 'alert')
+        secours.innerHTML = '<span class="ouverture__skin" aria-hidden="true"></span><p>L’écran ne répond pas.</p>'
+        secours.append(gestes())
+        document.body.append(secours)
+        secours.querySelector('button').focus({ preventScroll: true })
+      }
+      function crier() {
+        // Relevé comme toute erreur de page : l'écran la compte par version (PROTOCOL §22.8), sinon personne ne le saurait.
+        setTimeout(function () { throw new Error('écran vide, vue ' + host.getAttribute('data-view')) })
+      }
+      function tour() {
+        var t = Date.now(), pas = Math.min(1500, Math.max(0, t - dernier))
+        dernier = t
+        // Page sans taille (onglet jamais montré, suites sans mise en page) : rien ne se mesure, donc ni vue ni vide.
+        if (parti || document.visibilityState === 'hidden' || !window.innerWidth || !document.documentElement.offsetWidth) return
+        var debut = document.getElementById('ouverture')
+        if (!debut && lisible()) {
+          vide = 0; mesure = false
+          if (!vu) { vu = true; noter('') }
+          if (secours) { secours.remove(); secours = null }
+          return
+        }
+        vide += pas
+        if (debut) {
+          // Les scripts sont encore en route : repartir seul les redemanderait. On offre le geste, sans rien interrompre.
+          if (vide >= VIDE && !debut.querySelector('.ouverture__gestes')) debut.append(gestes())
+          return
+        }
+        if (vide >= REMESURE && !mesure) { mesure = true; window.dispatchEvent(new Event('resize')) }
+        if (vide < VIDE || secours) return
+        crier()
+        if (vu || lire()) return montrer()
+        noter('1')
+        parti = true
+        setTimeout(function () { window.location.reload() }, 400)
+      }
+      setInterval(tour, 1000)
+      return { montrer: montrer }
+    })()
+  </script>
+  <!-- NOTE 2026-12-19 (2.13.1) : retro.css reste chargée pour les 44 petits jeux pixel ; shell.css la recouvre partout
+       ailleurs (section « Habillage Arcadian », data-look posé par shell.js) : création et accueil du groupe, choix du
+       jeu, chargement, erreur, visionneur gardent la charte du site. -->
+  <link rel="stylesheet" href="/sdk/controller/bas.css?v=73bdc5fd1d">
+  <link rel="stylesheet" href="/css/retro.css?v=280e1e5260">
+  <link rel="stylesheet" href="/sdk/host/shell.css?v=8642ad33b1">
+  <!-- NOTE 2026-12 (2.13.2, vague 2 point 8, PROTOCOL §58) : sous chaque QR, l’adresse et « Copier le lien »
+       (ArcadianJoinLink), pour l’envoyer par message à qui ne peut pas scanner. -->
+  <link rel="stylesheet" href="/sdk/host/lien-qr.css?v=45bdeab01c">
+  <!-- NOTE 2026-12 (2.13.2, vague 2 point 3) : « Menu » de l’écran (ancien « Écran »), actions puis réglages. -->
+  <link rel="stylesheet" href="/sdk/host/menu.css?v=dd8fe2063f">
+  <!-- NOTE 2026-12 (2.12.1, avenant carrousel §3) : cartes de l'étape Persos, une par joueur ; sans elles, shell.js
+       laisse l'étape vide. -->
+  <link rel="stylesheet" href="/sdk/host/cast-cards.css?v=0d2b316281">
+  <!-- NOTE 2026-12 (2.13.2, demande du propriétaire du 2026-12-21, PROTOCOL §23.3) : étape Équipes, une grande carte
+       par joueur, regroupées en colonnes d'équipe ; précise les règles host-camps de shell.css. -->
+  <link rel="stylesheet" href="/sdk/host/equipes.css?v=dd98cd60f9">
+  <!-- NOTE 2026-12 (2.13.2, VAGUE-2 §23, PROTOCOL §60) : barre de chargement à vraies étapes (renderLoad de shell.js). -->
+  <link rel="stylesheet" href="/sdk/host/chargement.css?v=656b5992fd">
+  <!-- 2.13.3 (E12, SPEC §52, PROTOCOL §67) : fenêtre des chances d'une caisse. -->
+  <link rel="stylesheet" href="/sdk/host/odds.css?v=443564e6e8">
+  <link rel="stylesheet" href="/sdk/host/gains.css?v=522f5e67fc">
+  <!-- NOTE 2026-12-23 (2.13.3, E46) : porte de la création, pari et carte de l'hôte connecté. -->
+  <link rel="stylesheet" href="/sdk/host/compte.css?v=ff403b6ac2">
+  <!-- 2.14.0 (D-409, SPEC §63, PROTOCOL §90) : panneaux ouverts depuis le téléphone du même compte ; après shell.css, dont
+       les enfants de la toile prennent leur rang. -->
+  <link rel="stylesheet" href="/sdk/controller/panels.css?v=3a54aa050a">
+  <link rel="stylesheet" href="/sdk/host/deux-ecrans.css?v=ccd1656524">
+  <link rel="stylesheet" href="/sdk/host/une-page.css?v=32fdf178de">
+  <!-- NOTE 2026-12 (2.13.3, E3, E6, E10, E19, SPEC §53, PROTOCOL §69) : peu de texte et gros ; après toutes les autres
+       feuilles de l'écran, dont elle relève les tailles. -->
+  <link rel="stylesheet" href="/sdk/host/textes.css?v=77ae069bf1">
+  <!-- 2.13.3 (E48, PROTOCOL §69) : l'accueil en scène, places en ronds sous un arc qui se remplit. -->
+  <link rel="stylesheet" href="/sdk/host/accueil.css?v=9c9c32dae6">
+  <!-- 2.13.3 (E19, SPEC §55, PROTOCOL §73) : la croix de tout écran hôte et sa fenêtre « Quitter ». -->
+  <link rel="stylesheet" href="/sdk/host/sortie.css?v=c333373879">
+  <!-- Commandes tactiles du siège local (PROTOCOL §9.4) : seules les classes pad-* de cette feuille servent ici. -->
+  <link rel="stylesheet" href="/sdk/controller/controller.css?v=bdf0b30e93">
+  <link rel="stylesheet" href="/sdk/langues/bouton.css?v=86bd3b2e5b">
+  <script src="/js/config.js?v=7cc6063d26"></script>
+  <script src="/sdk/kernel/catalogue.js?v=be66164b38"></script>
+  <script src="/js/api.js?v=fbe1563a00"></script>
+  <script src="/sdk/net/relay-client.js?v=7d123cac8d"></script>
+  <!-- 2.13.3 : réglages de l'hôte gardés avec son compte (PROTOCOL §70) ; sans lui, la mémoire de l'écran seule. -->
+  <script src="/sdk/net/host-prefs.js?v=2ba9e23a9b"></script>
+  <script src="/sdk/kernel/skins.js?v=f014c08601"></script>
+  <script src="/sdk/kernel/kernel.js?v=adba2d9546"></script>
+  <script src="/sdk/kernel/frame.js?v=deb4dbf0b5"></script>
+  <script src="/sdk/host/qr.js?v=46e3c44f31"></script>
+  <script src="/sdk/host/lien-qr.js?v=5d39e20b00"></script>
+  <!-- Facultatifs pour l'écran hôte : sans eux, ni miroir, ni siège local (DEPRECATED 2026-12, §92.3), ni lien direct (PROTOCOL
+       §14), le reste fonctionne. -->
+  <script src="/sdk/host/mirror-feed.js?v=c593435907"></script>
+  <script src="/sdk/controller/pad.js?v=738e1110fa"></script>
+  <script src="/sdk/net/direct-link.js?v=98b76bf5b2"></script>
+  <script src="/sdk/host/net-watch.js?v=df4c29867e"></script>
+  <script src="/sdk/host/cast-cards.js?v=ecbe394155"></script>
+  <script src="/sdk/host/odds.js?v=7d5d6ccc5f"></script>
+  <script src="/sdk/host/gains.js?v=4cf8d33cfa"></script>
+  <script src="/sdk/kernel/panels.js?v=7982f34091"></script>
+  <script src="/sdk/host/une-page.js?v=9c4c6e12fe"></script>
+  <script src="/sdk/host/deux-ecrans.js?v=1bb13cc276"></script>
+  <script src="/sdk/host/chargement.js?v=7d734f2972"></script>
+  <!-- 2.13.3 (E46, PROTOCOL §84) : compte de l’ordinateur, sa place dans le groupe ; sans lui, l’écran d’avant. -->
+  <script src="/sdk/host/host-account.js?v=a0bd77b28c"></script>
+  <!-- 2.16.0 (D-614, PROTOCOL §142) : menu de langue, au bandeau et au Menu ; sans lui, l’écran d’avant. -->
+  <script src="/sdk/langues/bouton.js?v=3f56402a26"></script>
+  <script src="/sdk/host/shell.js?v=d58681c658"></script>
+  <script>
+    (function () {
+      var host = document.getElementById('host');
+      // Sans le script de l'écran hôte (réseau coupé, fichier manquant), ou s'il s'arrête en route, on le dit au lieu de laisser
+      // une page vide ; l'erreur part quand même à la console.
+      try {
+        if (window.ArcadianHost) return void window.ArcadianHost.mount(host, new URLSearchParams(window.location.search));
+      } catch (err) { setTimeout(function () { throw err; }); }
+      window.ArcadianFilet.montrer(true);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://bomberman-online-7p0q.onrender.com; connect-src 'self' https://bomberman-online-7p0q.onrender.com wss://bomberman-online-7p0q.onrender.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script src="/js/frame-guard.js?v=4eeec69b12"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- NOTE 2026-12 (2.13.2, VAGUE-2 §19, PROTOCOL §64) : demande du propriétaire du 2026-12-21 : les réglages d'un
+       événement sortent de la fiche du jeu (formulaire en liste de texte, « pas beau ») pour cette page, où ils se
+       choisissent comme sur l'écran hôte, par les pièces du §32.9 (cartes, tuiles illustrées, curseurs à flèches qui
+       bouclent), catégorie par catégorie, et seulement ceux du mode choisi. Même route qu'avant : POST /events. -->
+  <!-- seo:debut -->
+  <title>Organiser un événement | Arcadian</title>
+  <meta name="description" content="Règle un jeu Arcadian pour ton événement, bar, anniversaire ou soirée d’équipe, et récupère un lien de partie à ouvrir le jour J sur le grand écran.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg?v=270f20ca94" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/icon-48.png?v=c5b12c76ff" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/icons/icon-32.png?v=56a7f9e428" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icons/icon-16.png?v=917b1bc6c7" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png?v=ce469f2b71" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest?v=e4c29efaa3">
+  <meta name="theme-color" content="#141233">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-title" content="The Arcadians">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Arcadian">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Organiser un événement">
+  <meta property="og:description" content="Règle un jeu Arcadian pour ton événement, bar, anniversaire ou soirée d’équipe, et récupère un lien de partie à ouvrir le jour J sur le grand écran.">
+  <meta property="og:image" content="https://thearcadians.io/assets/og/site-2026-12-27.png?v=2d8c41aa0e">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arcadian : jeux rétro multijoueur sur grand écran, les téléphones servent de manettes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Organiser un événement">
+  <meta name="twitter:description" content="Règle un jeu Arcadian pour ton événement, bar, anniversaire ou soirée d’équipe, et récupère un lien de partie à ouvrir le jour J sur le grand écran.">
+  <meta name="twitter:image" content="https://thearcadians.io/assets/og/site-2026-12-27.png?v=2d8c41aa0e">
+  <meta name="twitter:image:alt" content="Arcadian : jeux rétro multijoueur sur grand écran, les téléphones servent de manettes">
+  <!-- seo:fin -->
+  <script src="/sdk/langues/langue.js?v=90ecf99221"></script>
+  <script src="/sdk/langues/charge.js?v=f9ac8543b9" data-paquets="commun,site"></script>
+  <script src="/sdk/langues/compte.js?v=2505117e0d"></script>
+  <link rel="stylesheet" href="/sdk/controller/bas.css?v=73bdc5fd1d">
+  <link rel="stylesheet" href="/css/base.css?v=92c6abfb19">
+  <link rel="stylesheet" href="/sdk/langues/bouton.css?v=86bd3b2e5b">
+  <link rel="stylesheet" href="/css/market.css?v=d759b92f45">
+  <link rel="stylesheet" href="/css/evenement.css?v=8b14407eaa">
+  <link rel="stylesheet" href="/sdk/host/lien-qr.css?v=45bdeab01c">
+</head>
+<body>
+  <header data-chrome="nav">
+    <!-- chrome:debut -->
+    <div class="nav"><div class="container nav__in">
+      <a class="nav__logo" href="/" aria-label="Arcadian, accueil"><img class="nav__enseigne" src="/assets/brand/logo.svg" alt="" width="200" height="32"></a>
+      <nav aria-label="Navigation principale" style="display:flex;flex-wrap:wrap;gap:4px"><a class="btn btn--ghost btn--sm" href="/games.html">Jeux</a><a class="btn btn--ghost btn--sm" href="/groupes.html">Groupes</a><a class="btn btn--ghost btn--sm" href="/comment-ca-marche.html">Comment ça marche</a><a class="btn btn--ghost btn--sm" href="/faq.html">FAQ</a></nav>
+    </div></div>
+    <!-- chrome:fin -->
+  </header>
+
+  <main class="container evt" id="evenement" aria-busy="true">
+    <noscript><p class="notice">Active JavaScript pour régler ton événement, ou retourne au <a href="/games.html">catalogue</a>.</p></noscript>
+  </main>
+
+  <footer data-chrome="footer">
+    <!-- chrome:debut -->
+    <div class="footer"><div class="container" style="display:grid;gap:24px">
+      <p><a class="nav__logo" href="/" aria-label="Arcadian, accueil"><img class="nav__enseigne" src="/assets/brand/logo.svg" alt="" width="200" height="32"></a></p>
+      <p>Des jeux multijoueur entre amis. Le jeu sur un écran, ton téléphone pour manette, rien à installer.</p>
+      <nav aria-label="Pied de page" style="display:flex;flex-wrap:wrap;gap:24px 48px">
+        <div><h2 class="eyebrow">Jouer</h2><ul style="list-style:none;margin:0;padding:0;display:grid;gap:10px"><li><a href="/games.html">Tous les jeux</a></li><li><a href="/jeux-de-soiree.html">Jeux de soirée</a></li><li><a href="/comment-ca-marche.html">Comment ça marche</a></li><li><a href="/groupes.html#rejoindre">Rejoindre un groupe</a></li></ul></div>
+        <div><h2 class="eyebrow">Jeux officiels</h2><ul style="list-style:none;margin:0;padding:0;display:grid;gap:10px"><li><a href="/jeux/boom-royal.html">Boom Royal</a></li><li><a href="/jeux/carton-plein.html">Carton Plein</a></li><li><a href="/jeux/plein-gaz.html">Plein Gaz</a></li><li><a href="/jeux/sac-de-noeuds.html">Sac de Nœuds</a></li></ul></div>
+        <div><h2 class="eyebrow">Sur mesure</h2><ul style="list-style:none;margin:0;padding:0;display:grid;gap:10px"><li><a href="/sur-mesure.html">Demander un jeu sur mesure</a></li></ul></div>
+        <div><h2 class="eyebrow">Informations</h2><ul style="list-style:none;margin:0;padding:0;display:grid;gap:10px"><li><a href="/faq.html">Questions fréquentes</a></li><li><a href="/a-propos.html">À propos</a></li><li><a href="/legal.html#mentions">Mentions légales</a></li><li><a href="/legal.html#conditions">Conditions d’utilisation</a></li><li><a href="/legal.html#confidentialite">Confidentialité</a></li></ul></div>
+      </nav>
+    </div></div>
+    <!-- chrome:fin -->
+  </footer>
+
+  <script src="/js/config.js?v=7cc6063d26"></script>
+  <script src="/sdk/kernel/catalogue.js?v=be66164b38"></script>
+  <script src="/js/api.js?v=fbe1563a00"></script>
+  <script src="/sdk/langues/bouton.js?v=3f56402a26"></script>
+  <script src="/js/chrome.js?v=9f023355b2"></script>
+  <script src="/js/screen-hint.js?v=089d8f4b1a"></script>
+  <!-- NOTE 2026-12 (2.13.2, PROTOCOL §62.2, §64.5) : le noyau lit les options (optionFor, whenShown, shownValues,
+       playedValue, crans) et peint l'aperçu de la taille du terrain, comme à l'écran hôte ; plus de copie dans evenement.js. -->
+  <script src="/sdk/kernel/skins.js?v=f014c08601"></script>
+  <script src="/sdk/kernel/kernel.js?v=adba2d9546"></script>
+  <script src="/sdk/host/qr.js?v=46e3c44f31"></script>
+  <script src="/sdk/host/lien-qr.js?v=5d39e20b00"></script>
+  <script src="/js/taxonomy.js?v=037d726ead"></script>
+  <script src="/js/game-card.js?v=74aa08322c"></script>
+  <script src="/js/evenement.js?v=c8b27606a3"></script>
+</body>
+</html>

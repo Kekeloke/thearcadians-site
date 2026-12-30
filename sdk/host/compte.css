@@ -1,0 +1,8 @@
+/* Rôle : l'hôte est un joueur connecté, sur un ordinateur (2.13.3, E46, SPEC §60) : porte de la création (shell.js, gated),
+   sa carte sans croix de renvoi (son pari à l'écran est dans textes.css). Chargée après shell.css, avant textes.css qui a le dernier mot sur les tailles. */
+
+/* La porte : une phrase, un bouton. Ce n'est pas une erreur : ni rose, ni lueur. */
+#host .host-error--porte .host-error__card { border-color: color-mix(in srgb, var(--text) 18%, transparent); box-shadow: none; }
+#host .host-error--porte .host-error__title { margin-bottom: 40px; color: var(--text); text-shadow: none; text-wrap: balance; }
+#host .host-error--porte .host-error__text:empty { display: none; }
+#host .host-error--porte :is(.host-gate__go, .host-gate__login) { min-height: 64px; padding-inline: 32px; font-size: clamp(20px, 2.2vh, 30px); }

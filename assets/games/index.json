@@ -1,0 +1,6144 @@
+{
+  "balle-traqueuse": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "balle-traqueuse",
+      "title": "Balle Traqueuse",
+      "tagline": "Renvoie la balle qui te traque vers celui que tu vises",
+      "controls": "stick+a",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "balle",
+        "parade",
+        "duel",
+        "fantomes"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "tension"
+    },
+    "mark": "37336-f731fc41"
+  },
+  "boom-royal": {
+    "shots": 4,
+    "w": 640,
+    "h": 360,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 640,
+      "h": 360
+    },
+    "card": {
+      "slug": "boom-royal",
+      "title": "Boom Royal",
+      "tagline": "Pose tes bombes, reste le dernier debout",
+      "controls": "dpad+ab",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 1200,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "strategie",
+        "plateau"
+      ],
+      "tags": [
+        "bombes",
+        "grille",
+        "palais",
+        "tour-par-tour",
+        "coop"
+      ],
+      "mode": "turns",
+      "turnSeconds": 20,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune",
+      "variants": [
+        {
+          "id": "plateau",
+          "label": "Plateau",
+          "mode": "turns",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          }
+        },
+        {
+          "id": "arcade",
+          "label": "Arcade",
+          "mode": "realtime",
+          "format": "match",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          }
+        },
+        {
+          "id": "aventure",
+          "label": "Aventure",
+          "mode": "realtime",
+          "format": "adventure",
+          "goal": "coop",
+          "players": {
+            "min": 1,
+            "max": 8
+          },
+          "tagline": "Six mondes, ensemble"
+        },
+        {
+          "id": "minijeux",
+          "label": "Donjon",
+          "mode": "realtime",
+          "format": "adventure",
+          "goal": "coop",
+          "players": {
+            "min": 1,
+            "max": 8
+          },
+          "tagline": "Cinq épreuves, 20 salles"
+        }
+      ],
+      "save": true,
+      "grades": {
+        "max": 10
+      },
+      "render": "flat",
+      "theme": {
+        "font": {
+          "title": "fredoka",
+          "text": "nunito"
+        },
+        "colors": {
+          "bg": "#151a33",
+          "panel": "#262d55",
+          "ink": "#f4f1ff",
+          "muted": "#8a8fa8",
+          "accent": "#f6cb53",
+          "accent2": "#f57d39",
+          "good": "#4fd27a",
+          "bad": "#ff4d5e"
+        },
+        "radius": 14,
+        "border": 2,
+        "players": [
+          "#1dd7a8",
+          "#e79fc7",
+          "#007fff",
+          "#fff164",
+          "#e63d33",
+          "#b6a3ff",
+          "#cc47ac",
+          "#afe9ff",
+          "#f08d0e",
+          "#8ebc6c"
+        ],
+        "sides": [
+          "#a9def5",
+          "#e2584f"
+        ],
+        "picto": {
+          "stock": "#ffb52e",
+          "range": "#f57d39",
+          "speed": "#4fd27a",
+          "fuse": "#d9a86a",
+          "life": "#ff2a44",
+          "push": "#58bfff",
+          "gold": "#f6cb53"
+        },
+        "token": {
+          "life": "#ff2a44"
+        }
+      }
+    },
+    "art": {
+      "cover": "boom-royal/art/cover.png",
+      "mode:plateau": "boom-royal/art/mode-plateau.png",
+      "mode:arcade": "boom-royal/art/mode-arcade.png",
+      "mode:aventure": "boom-royal/art/mode-aventure.png",
+      "mode:minijeux": "boom-royal/art/mode-minijeux.png",
+      "tip:0": "boom-royal/art/tip-0.png",
+      "tip:1": "boom-royal/art/tip-1.png",
+      "tip:2": "boom-royal/art/tip-2.png",
+      "tip:3": "boom-royal/art/tip-3.png",
+      "tip:4": "boom-royal/art/tip-4.png",
+      "tip:5": "boom-royal/art/tip-5.png",
+      "emote:0": "boom-royal/art/emote-0.png",
+      "emote:1": "boom-royal/art/emote-1.png",
+      "emote:2": "boom-royal/art/emote-2.png",
+      "emote:3": "boom-royal/art/emote-3.png",
+      "item:petard": "boom-royal/art/item-petard.png",
+      "item:portee": "boom-royal/art/item-portee.png",
+      "item:vitesse": "boom-royal/art/item-vitesse.png",
+      "item:meche-rapide": "boom-royal/art/item-meche-rapide.png",
+      "item:vie": "boom-royal/art/item-vie.png",
+      "item:moins-petard": "boom-royal/art/item-moins-petard.png",
+      "item:moins-portee": "boom-royal/art/item-moins-portee.png",
+      "item:moins-vitesse": "boom-royal/art/item-moins-vitesse.png",
+      "item:meche-lente": "boom-royal/art/item-meche-lente.png",
+      "item:decret": "boom-royal/art/item-decret.png",
+      "item:poussee": "boom-royal/art/item-poussee.png",
+      "item:coffre": "boom-royal/art/item-coffre.png",
+      "item:glace": "boom-royal/art/item-glace.png",
+      "item:passages": "boom-royal/art/item-passages.png",
+      "item:barres": "boom-royal/art/item-barres.png",
+      "item:dalles": "boom-royal/art/item-dalles.png",
+      "item:tapis": "boom-royal/art/item-tapis.png",
+      "item:inverse": "boom-royal/art/item-inverse.png",
+      "item:herbe": "boom-royal/art/item-herbe.png",
+      "item:super": "boom-royal/art/item-super.png",
+      "item:piece": "boom-royal/art/item-piece.png",
+      "terrain:cour": "boom-royal/art/terrain-cour.png",
+      "terrain:donjon": "boom-royal/art/terrain-donjon.png",
+      "terrain:epreuve": "boom-royal/art/terrain-epreuve.png",
+      "preset:classique": "boom-royal/art/preset-classique.png",
+      "preset:debutants": "boom-royal/art/preset-debutants.png",
+      "preset:chaos": "boom-royal/art/preset-chaos.png",
+      "preset:duel": "boom-royal/art/preset-duel.png",
+      "preset:glace": "boom-royal/art/preset-glace.png",
+      "preset:grande": "boom-royal/art/preset-grande.png",
+      "preset:eclair": "boom-royal/art/preset-eclair.png",
+      "preset:tactique": "boom-royal/art/preset-tactique.png",
+      "preset:pieges": "boom-royal/art/preset-pieges.png",
+      "preset:armes": "boom-royal/art/preset-armes.png",
+      "preset:corse": "boom-royal/art/preset-corse.png",
+      "preset:enfer": "boom-royal/art/preset-enfer.png",
+      "preset:revanche": "boom-royal/art/preset-revanche.png",
+      "preset:endurants": "boom-royal/art/preset-endurants.png",
+      "preset:souffle": "boom-royal/art/preset-souffle.png",
+      "preset:fusees": "boom-royal/art/preset-fusees.png",
+      "preset:lampion": "boom-royal/art/preset-lampion.png",
+      "preset:carillon": "boom-royal/art/preset-carillon.png",
+      "preset:poudriere": "boom-royal/art/preset-poudriere.png",
+      "preset:arcade.eclair": "boom-royal/art/preset-arcade_eclair.png",
+      "preset:aventure.debutants": "boom-royal/art/preset-aventure_debutants.png",
+      "preset:minijeux.debutants": "boom-royal/art/preset-minijeux_debutants.png",
+      "opt:cour": "boom-royal/art/opt-cour.png",
+      "opt:cour=plaine": "boom-royal/art/opt-cour_plaine.png",
+      "opt:cour=classique": "boom-royal/art/opt-cour_classique.png",
+      "opt:cour=maison": "boom-royal/art/opt-cour_maison.png",
+      "opt:cour=labyrinthe": "boom-royal/art/opt-cour_labyrinthe.png",
+      "opt:cour=ilots": "boom-royal/art/opt-cour_ilots.png",
+      "opt:sols": "boom-royal/art/opt-sols.png",
+      "opt:sols=surprise": "boom-royal/art/opt-sols_surprise.png",
+      "opt:sols=glace:tpeu": "boom-royal/art/opt-sols_glace-tpeu.png",
+      "opt:sols=glace:peu": "boom-royal/art/opt-sols_glace-peu.png",
+      "opt:sols=glace:moyen": "boom-royal/art/opt-sols_glace-moyen.png",
+      "opt:sols=glace:beaucoup": "boom-royal/art/opt-sols_glace-beaucoup.png",
+      "opt:sols=glace:partout": "boom-royal/art/opt-sols_glace-partout.png",
+      "opt:sols=passages:cotes": "boom-royal/art/opt-sols_passages-cotes.png",
+      "opt:sols=passages:hautbas": "boom-royal/art/opt-sols_passages-hautbas.png",
+      "opt:sols=passages:croix": "boom-royal/art/opt-sols_passages-croix.png",
+      "opt:sols=passages:coins": "boom-royal/art/opt-sols_passages-coins.png",
+      "opt:sols=passages:tout": "boom-royal/art/opt-sols_passages-tout.png",
+      "opt:sols=barres:centre": "boom-royal/art/opt-sols_barres-centre.png",
+      "opt:sols=barres:anneaux": "boom-royal/art/opt-sols_barres-anneaux.png",
+      "opt:sols=barres:travers": "boom-royal/art/opt-sols_barres-travers.png",
+      "opt:sols=barres:long": "boom-royal/art/opt-sols_barres-long.png",
+      "opt:sols=barres:croix": "boom-royal/art/opt-sols_barres-croix.png",
+      "opt:sols=dalles:tpeu": "boom-royal/art/opt-sols_dalles-tpeu.png",
+      "opt:sols=dalles:peu": "boom-royal/art/opt-sols_dalles-peu.png",
+      "opt:sols=dalles:moyen": "boom-royal/art/opt-sols_dalles-moyen.png",
+      "opt:sols=dalles:beaucoup": "boom-royal/art/opt-sols_dalles-beaucoup.png",
+      "opt:sols=dalles:partout": "boom-royal/art/opt-sols_dalles-partout.png",
+      "opt:sols=tapis:centre": "boom-royal/art/opt-sols_tapis-centre.png",
+      "opt:sols=tapis:bords": "boom-royal/art/opt-sols_tapis-bords.png",
+      "opt:sols=tapis:rond": "boom-royal/art/opt-sols_tapis-rond.png",
+      "opt:sols=tapis:contre": "boom-royal/art/opt-sols_tapis-contre.png",
+      "opt:sols=tapis:couloirs": "boom-royal/art/opt-sols_tapis-couloirs.png",
+      "opt:sols=herbe:taches": "boom-royal/art/opt-sols_herbe-taches.png",
+      "opt:sols=herbe:bandes": "boom-royal/art/opt-sols_herbe-bandes.png",
+      "opt:sols=herbe:prairie": "boom-royal/art/opt-sols_herbe-prairie.png",
+      "opt:sols=herbe:bordure": "boom-royal/art/opt-sols_herbe-bordure.png",
+      "opt:sols=herbe:partout": "boom-royal/art/opt-sols_herbe-partout.png",
+      "opt:sols=monstres:mechon": "boom-royal/art/opt-sols_monstres-mechon.png",
+      "opt:sols=monstres:spectre": "boom-royal/art/opt-sols_monstres-spectre.png",
+      "opt:sols=monstres:gobe": "boom-royal/art/opt-sols_monstres-gobe.png",
+      "opt:sols=monstres:carapace": "boom-royal/art/opt-sols_monstres-carapace.png",
+      "opt:sols=monstres:eclair": "boom-royal/art/opt-sols_monstres-eclair.png",
+      "opt:sols=monstres:melange": "boom-royal/art/opt-sols_monstres-melange.png",
+      "opt:sols=surprise:un": "boom-royal/art/opt-sols_surprise-un.png",
+      "opt:sols=surprise:deux": "boom-royal/art/opt-sols_surprise-deux.png",
+      "opt:sols=surprise:trois": "boom-royal/art/opt-sols_surprise-trois.png",
+      "opt:sols=surprise:quatre": "boom-royal/art/opt-sols_surprise-quatre.png",
+      "opt:sols=surprise:cinq": "boom-royal/art/opt-sols_surprise-cinq.png",
+      "opt:types=normales:trespeu": "boom-royal/art/opt-types_normales-trespeu.png",
+      "opt:types=normales:peu": "boom-royal/art/opt-types_normales-peu.png",
+      "opt:types=normales:moyen": "boom-royal/art/opt-types_normales-moyen.png",
+      "opt:types=normales:beaucoup": "boom-royal/art/opt-types_normales-beaucoup.png",
+      "opt:types=normales:partout": "boom-royal/art/opt-types_normales-partout.png",
+      "opt:types=coffres:groupe": "boom-royal/art/opt-types_coffres-groupe.png",
+      "opt:types=coffres:quelques": "boom-royal/art/opt-types_coffres-quelques.png",
+      "opt:types=coffres:moyen": "boom-royal/art/opt-types_coffres-moyen.png",
+      "opt:types=coffres:beaucoup": "boom-royal/art/opt-types_coffres-beaucoup.png",
+      "opt:types=coffres:partout": "boom-royal/art/opt-types_coffres-partout.png",
+      "opt:types=super:centre": "boom-royal/art/opt-types_super-centre.png",
+      "opt:types=super:quelques": "boom-royal/art/opt-types_super-quelques.png",
+      "opt:types=super:moyen": "boom-royal/art/opt-types_super-moyen.png",
+      "opt:types=super:beaucoup": "boom-royal/art/opt-types_super-beaucoup.png",
+      "opt:types=super:partout": "boom-royal/art/opt-types_super-partout.png",
+      "opt:fouille": "boom-royal/art/opt-fouille.png",
+      "opt:fouille=auto": "boom-royal/art/opt-fouille_auto.png",
+      "opt:fouille=hasard": "boom-royal/art/opt-fouille_hasard.png",
+      "opt:fouille=jamais": "boom-royal/art/opt-fouille_jamais.png",
+      "opt:fouille=rare": "boom-royal/art/opt-fouille_rare.png",
+      "opt:fouille=moitie": "boom-royal/art/opt-fouille_moitie.png",
+      "opt:fouille=souvent": "boom-royal/art/opt-fouille_souvent.png",
+      "opt:fouille=toujours": "boom-royal/art/opt-fouille_toujours.png",
+      "opt:malus=aucun": "boom-royal/art/opt-malus_aucun.png",
+      "opt:malus=tpeu": "boom-royal/art/opt-malus_tpeu.png",
+      "opt:malus=peu": "boom-royal/art/opt-malus_peu.png",
+      "opt:malus=beaucoup": "boom-royal/art/opt-malus_beaucoup.png",
+      "opt:malus=toujours": "boom-royal/art/opt-malus_toujours.png",
+      "opt:speciaux": "boom-royal/art/opt-speciaux.png",
+      "opt:speciaux=inverse": "boom-royal/art/opt-speciaux_inverse.png",
+      "opt:speciaux=decret": "boom-royal/art/opt-speciaux_decret.png",
+      "opt:theme": "boom-royal/art/opt-theme.png",
+      "opt:theme=bois": "boom-royal/art/opt-theme_bois.png",
+      "opt:theme=brique": "boom-royal/art/opt-theme_brique.png",
+      "opt:theme=sable": "boom-royal/art/opt-theme_sable.png",
+      "opt:theme=marais": "boom-royal/art/opt-theme_marais.png",
+      "opt:theme=amethyste": "boom-royal/art/opt-theme_amethyste.png",
+      "opt:theme=lagon": "boom-royal/art/opt-theme_lagon.png",
+      "opt:donjon": "boom-royal/art/opt-donjon.png",
+      "opt:donjon=jardins": "boom-royal/art/opt-donjon_jardins.png",
+      "opt:donjon=caves": "boom-royal/art/opt-donjon_caves.png",
+      "opt:donjon=forge": "boom-royal/art/opt-donjon_forge.png",
+      "opt:donjon=marais": "boom-royal/art/opt-donjon_marais.png",
+      "opt:donjon=cryptes": "boom-royal/art/opt-donjon_cryptes.png",
+      "opt:donjon=horloge": "boom-royal/art/opt-donjon_horloge.png",
+      "opt:salle": "boom-royal/art/opt-salle.png",
+      "opt:minijeu": "boom-royal/art/opt-minijeu.png",
+      "opt:minijeu=puits": "boom-royal/art/opt-minijeu_puits.png",
+      "opt:minijeu=fusees": "boom-royal/art/opt-minijeu_fusees.png",
+      "opt:minijeu=lampion": "boom-royal/art/opt-minijeu_lampion.png",
+      "opt:minijeu=carillon": "boom-royal/art/opt-minijeu_carillon.png",
+      "opt:minijeu=poudriere": "boom-royal/art/opt-minijeu_poudriere.png",
+      "opt:niveau": "boom-royal/art/opt-niveau.png",
+      "opt:sols=glace": "boom-royal/art/opt-sols_glace.png",
+      "opt:sols=passages": "boom-royal/art/opt-sols_passages.png",
+      "opt:sols=barres": "boom-royal/art/opt-sols_barres.png",
+      "opt:sols=dalles": "boom-royal/art/opt-sols_dalles.png",
+      "opt:sols=tapis": "boom-royal/art/opt-sols_tapis.png",
+      "opt:sols=herbe": "boom-royal/art/opt-sols_herbe.png",
+      "mon:petit": "boom-royal/art/mon-petit.png",
+      "mon:ruse": "boom-royal/art/mon-ruse.png",
+      "mon:dur": "boom-royal/art/mon-dur.png",
+      "mon:fort": "boom-royal/art/mon-fort.png",
+      "opt:sols=monstres": "boom-royal/art/opt-sols_monstres.png",
+      "opt:types=normales": "boom-royal/art/opt-types_normales.png",
+      "opt:types=coffres": "boom-royal/art/opt-types_coffres.png",
+      "opt:types=super": "boom-royal/art/opt-types_super.png",
+      "opt:souffle=traverse": "boom-royal/art/opt-souffle_traverse.png",
+      "opt:souffle=arrete": "boom-royal/art/opt-souffle_arrete.png",
+      "opt:cumul": "boom-royal/art/opt-cumul.png",
+      "opt:cumul=explosion": "boom-royal/art/opt-cumul_explosion.png",
+      "opt:cumul=bombe": "boom-royal/art/opt-cumul_bombe.png",
+      "opt:butin=aucun": "boom-royal/art/opt-butin_aucun.png",
+      "opt:butin=quart": "boom-royal/art/opt-butin_quart.png",
+      "opt:butin=moitie": "boom-royal/art/opt-butin_moitie.png",
+      "opt:butin=trois": "boom-royal/art/opt-butin_trois.png",
+      "opt:butin=tout": "boom-royal/art/opt-butin_tout.png",
+      "opt:retour=non": "boom-royal/art/opt-retour_non.png",
+      "opt:retour=t5": "boom-royal/art/opt-retour_t5.png",
+      "opt:retour=t10": "boom-royal/art/opt-retour_t10.png",
+      "opt:retour=t20": "boom-royal/art/opt-retour_t20.png",
+      "opt:retour=kill": "boom-royal/art/opt-retour_kill.png",
+      "opt:fin": "boom-royal/art/opt-fin.png",
+      "opt:fin=tot": "boom-royal/art/opt-fin_tot.png",
+      "opt:fin=normal": "boom-royal/art/opt-fin_normal.png",
+      "opt:fin=tard": "boom-royal/art/opt-fin_tard.png",
+      "opt:fin=jamais": "boom-royal/art/opt-fin_jamais.png",
+      "opt:chrono": "boom-royal/art/opt-chrono.png",
+      "opt:chrono=4": "boom-royal/art/opt-chrono_4.png",
+      "opt:chrono=8": "boom-royal/art/opt-chrono_8.png",
+      "opt:chrono=12": "boom-royal/art/opt-chrono_12.png",
+      "opt:chrono=16": "boom-royal/art/opt-chrono_16.png",
+      "opt:chrono=20": "boom-royal/art/opt-chrono_20.png",
+      "opt:chrono=24": "boom-royal/art/opt-chrono_24.png",
+      "opt:chrono=28": "boom-royal/art/opt-chrono_28.png",
+      "opt:traverser": "boom-royal/art/opt-traverser.png",
+      "opt:traverser=oui": "boom-royal/art/opt-traverser_oui.png",
+      "opt:traverser=non": "boom-royal/art/opt-traverser_non.png",
+      "opt:traverser=rebond": "boom-royal/art/opt-traverser_rebond.png",
+      "opt:traverser=pousse": "boom-royal/art/opt-traverser_pousse.png",
+      "opt:difficulte": "boom-royal/art/opt-difficulte.png",
+      "opt:difficulte=promenade": "boom-royal/art/opt-difficulte_promenade.png",
+      "opt:difficulte=classique": "boom-royal/art/opt-difficulte_classique.png",
+      "opt:difficulte=corse": "boom-royal/art/opt-difficulte_corse.png",
+      "opt:difficulte=enfer": "boom-royal/art/opt-difficulte_enfer.png",
+      "opt:vies": "boom-royal/art/opt-vies.png",
+      "opt:vies=1": "boom-royal/art/opt-vies_1.png",
+      "opt:vies=2": "boom-royal/art/opt-vies_2.png",
+      "opt:vies=3": "boom-royal/art/opt-vies_3.png",
+      "opt:vies=4": "boom-royal/art/opt-vies_4.png",
+      "opt:vies=5": "boom-royal/art/opt-vies_5.png",
+      "opt:meche": "boom-royal/art/opt-meche.png",
+      "opt:meche=tres-courte": "boom-royal/art/opt-meche_tres-courte.png",
+      "opt:meche=courte": "boom-royal/art/opt-meche_courte.png",
+      "opt:meche=normale": "boom-royal/art/opt-meche_normale.png",
+      "opt:meche=longue": "boom-royal/art/opt-meche_longue.png",
+      "opt:meche=tres-longue": "boom-royal/art/opt-meche_tres-longue.png",
+      "opt:meche=0": "boom-royal/art/opt-meche_0.png",
+      "opt:meche=1": "boom-royal/art/opt-meche_1.png",
+      "opt:meche=2": "boom-royal/art/opt-meche_2.png",
+      "opt:meche=3": "boom-royal/art/opt-meche_3.png",
+      "opt:meche=4": "boom-royal/art/opt-meche_4.png",
+      "opt:meche=5": "boom-royal/art/opt-meche_5.png",
+      "opt:meche=6": "boom-royal/art/opt-meche_6.png",
+      "opt:bombes=1": "boom-royal/art/opt-bombes_1.png",
+      "opt:bombes=2": "boom-royal/art/opt-bombes_2.png",
+      "opt:bombes=3": "boom-royal/art/opt-bombes_3.png",
+      "opt:bombes=4": "boom-royal/art/opt-bombes_4.png",
+      "opt:bombes=5": "boom-royal/art/opt-bombes_5.png",
+      "opt:portee=1": "boom-royal/art/opt-portee_1.png",
+      "opt:portee=2": "boom-royal/art/opt-portee_2.png",
+      "opt:portee=3": "boom-royal/art/opt-portee_3.png",
+      "opt:portee=4": "boom-royal/art/opt-portee_4.png",
+      "opt:portee=5": "boom-royal/art/opt-portee_5.png",
+      "opt:vitesse=1": "boom-royal/art/opt-vitesse_1.png",
+      "opt:vitesse=2": "boom-royal/art/opt-vitesse_2.png",
+      "opt:vitesse=3": "boom-royal/art/opt-vitesse_3.png",
+      "opt:vitesse=4": "boom-royal/art/opt-vitesse_4.png",
+      "opt:vitesse=5": "boom-royal/art/opt-vitesse_5.png",
+      "opt:pas": "boom-royal/art/opt-pas.png",
+      "opt:pas=1": "boom-royal/art/opt-pas_1.png",
+      "opt:pas=2": "boom-royal/art/opt-pas_2.png",
+      "opt:pas=3": "boom-royal/art/opt-pas_3.png",
+      "opt:pas=4": "boom-royal/art/opt-pas_4.png",
+      "opt:pas=5": "boom-royal/art/opt-pas_5.png",
+      "opt:poussee=0": "boom-royal/art/opt-poussee_0.png",
+      "opt:poussee=1": "boom-royal/art/opt-poussee_1.png",
+      "opt:poussee=2": "boom-royal/art/opt-poussee_2.png",
+      "opt:poussee=3": "boom-royal/art/opt-poussee_3.png",
+      "opt:poussee=inf": "boom-royal/art/opt-poussee_inf.png",
+      "opt:rapidite": "boom-royal/art/opt-rapidite.png",
+      "opt:rapidite=1": "boom-royal/art/opt-rapidite_1.png",
+      "opt:rapidite=2": "boom-royal/art/opt-rapidite_2.png",
+      "opt:rapidite=3": "boom-royal/art/opt-rapidite_3.png",
+      "opt:rapidite=4": "boom-royal/art/opt-rapidite_4.png",
+      "opt:rapidite=5": "boom-royal/art/opt-rapidite_5.png",
+      "opt:bonus=0": "boom-royal/art/opt-bonus_0.png",
+      "opt:bonus=1": "boom-royal/art/opt-bonus_1.png",
+      "opt:bonus=2": "boom-royal/art/opt-bonus_2.png",
+      "opt:bonus=3": "boom-royal/art/opt-bonus_3.png",
+      "opt:bombes": "boom-royal/art/opt-bombes.png",
+      "opt:portee": "boom-royal/art/opt-portee.png",
+      "opt:poussee": "boom-royal/art/opt-poussee.png",
+      "opt:bonus": "boom-royal/art/opt-bonus.png"
+    },
+    "hints": {
+      "cour": {
+        "plaine": "Aucun bloc, seulement les caisses",
+        "classique": "Des piliers réguliers partout",
+        "maison": "Une maison au centre, à ouvrir",
+        "labyrinthe": "Des couloirs étroits, jamais d’impasse",
+        "ilots": "De gros blocs, de larges avenues"
+      },
+      "sols": {
+        "glace": "On glisse jusqu’au premier obstacle",
+        "passages": "Un portail mène en face",
+        "barres": "Une touchée, toutes brûlent",
+        "dalles": "La fouler lance une bombe ailleurs",
+        "tapis": "Emportent joueurs et bombes",
+        "herbe": "On y avance moitié moins vite",
+        "monstres": "Des nids lâchent des monstres",
+        "surprise": "Parmi les éléments non cochés"
+      },
+      "types": {
+        "normales": "Un coup, un objet parfois",
+        "coffres": "Deux coups, puis le nombre écrit",
+        "super": "Trois coups, trois fois la surprise"
+      },
+      "fouille": {
+        "auto": "Plus de joueurs, plus d’objets",
+        "hasard": "Presque toutes pleines, tirées au sort",
+        "jamais": "Rien dans les caisses normales",
+        "rare": "Une caisse sur quatre",
+        "souvent": "Trois caisses sur quatre"
+      },
+      "malus": {
+        "aucun": "Aucun objet qui te gêne",
+        "tpeu": "Un objet sur vingt",
+        "peu": "Un objet sur huit",
+        "beaucoup": "Près d’un objet sur trois",
+        "toujours": "Sauf coffres et super caisses"
+      },
+      "speciaux": {
+        "inverse": "Les flèches des autres s’inversent",
+        "decret": "Des bombes tombent chez les autres"
+      },
+      "donjon": {
+        "jardins": "Des passages d’un bord à l’autre",
+        "caves": "Des pierres tombent du plafond",
+        "forge": "Tapis roulants, deux salles sur trois",
+        "marais": "Allume les lanternes dans la brume",
+        "cryptes": "Des dalles piégées presque partout",
+        "horloge": "Passages et barres de fer"
+      },
+      "minijeu": {
+        "puits": "Casse les bouchons, puis plonge",
+        "fusees": "Allume les fusées, puis plonge",
+        "lampion": "Escorte le lampion jusqu’au trou",
+        "carillon": "Sonne les cloches dans l’ordre",
+        "poudriere": "Fais tout sauter, peu de bombes"
+      },
+      "cumul": {
+        "explosion": "Une seule vie perdue",
+        "bombe": "Une vie par bombe"
+      },
+      "butin": {
+        "aucun": "Ses bonus disparaissent avec lui",
+        "quart": "Un bonus ramassé sur quatre tombe",
+        "moitie": "La moitié des bonus ramassés tombe",
+        "trois": "Trois bonus ramassés sur quatre tombent",
+        "tout": "Tous les bonus ramassés tombent"
+      },
+      "retour": {
+        "non": "Il ne tire ni ne revient",
+        "kill": "Sa bombe doit éliminer quelqu’un"
+      },
+      "fin": {
+        "tot": "Un quart plus tôt",
+        "tard": "Un quart plus tard",
+        "jamais": "Aucune pierre, 1 h au plus"
+      },
+      "traverser": {
+        "oui": "On passe à travers",
+        "non": "Chacun barre la route",
+        "rebond": "Les deux reculent d’une case",
+        "pousse": "À Poussée égale, qui avance gagne"
+      },
+      "difficulte": {
+        "promenade": "Monstres lents, boss fragiles",
+        "classique": "Monstres un peu lents",
+        "corse": "Monstres rapides, boss solides",
+        "enfer": "Monstres vifs, boss très solides"
+      },
+      "souffle": {
+        "traverse": "Casse la caisse et continue",
+        "arrete": "S’arrête à la première caisse"
+      },
+      "meche": {
+        "0": "Explose à la fin du tour"
+      },
+      "pas": {
+        "1": "Dès cinq joueurs, mèche plus longue"
+      },
+      "poussee": {
+        "0": "Personne ne pousse sans bonus",
+        "inf": "Jusqu’au premier obstacle"
+      }
+    },
+    "items": {
+      "base": [
+        {
+          "art": "item:petard",
+          "name": "+1 Bombe",
+          "says": "Une bombe de plus à la fois",
+          "kind": "bonus",
+          "picto": "stock"
+        },
+        {
+          "art": "item:portee",
+          "name": "+1 Portée",
+          "says": "Ton feu va plus loin",
+          "kind": "bonus",
+          "picto": "range"
+        },
+        {
+          "art": "item:vitesse",
+          "name": "+1 Mouvement",
+          "says": "Une case de plus à ton tour",
+          "kind": "bonus",
+          "picto": "speed"
+        },
+        {
+          "art": "item:meche-rapide",
+          "name": "Mèche courte",
+          "says": "Tes bombes partent plus tôt",
+          "kind": "bonus",
+          "picto": "fuse"
+        },
+        {
+          "art": "item:meche-lente",
+          "name": "Mèche longue",
+          "says": "Tes bombes partent plus tard",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:vie",
+          "name": "+1 Vie",
+          "says": "Une vie de plus",
+          "kind": "bonus",
+          "picto": "life"
+        },
+        {
+          "art": "item:poussee",
+          "name": "+1 Poussée",
+          "says": "Pousse d’une case de plus",
+          "kind": "bonus",
+          "picto": "push"
+        },
+        {
+          "art": "item:moins-petard",
+          "name": "-1 Bombe",
+          "says": "Une bombe de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-portee",
+          "name": "-1 Portée",
+          "says": "Ton feu va moins loin un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-vitesse",
+          "name": "-1 Mouvement",
+          "says": "Une case de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:decret",
+          "name": "Bombes du ciel",
+          "says": "Des bombes tombent chez les autres",
+          "kind": "sort"
+        },
+        {
+          "art": "item:inverse",
+          "name": "Touches inversées",
+          "says": "Les flèches des autres s’inversent",
+          "kind": "sort"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "Deux coups : tu reçois le nombre écrit",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:glace",
+          "name": "Glace",
+          "says": "On glisse jusqu’à l’obstacle",
+          "kind": "sol"
+        },
+        {
+          "art": "item:passages",
+          "name": "Passages",
+          "says": "Un portail mène en face",
+          "kind": "sol"
+        },
+        {
+          "art": "item:barres",
+          "name": "Barres de fer",
+          "says": "Une touchée, toutes brûlent",
+          "kind": "sol"
+        },
+        {
+          "art": "item:dalles",
+          "name": "Dalles piégées",
+          "says": "Foulée, une bombe tombe ailleurs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tapis",
+          "name": "Tapis roulants",
+          "says": "À chaque tour, tout avance d’une case",
+          "kind": "sol"
+        },
+        {
+          "art": "item:herbe",
+          "name": "Herbe",
+          "says": "Y entrer coûte 2 mouvements",
+          "kind": "sol"
+        },
+        {
+          "art": "item:super",
+          "name": "Super caisse",
+          "says": "Trois coups : une surprise, trois fois",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d’or",
+          "says": "Dans les caisses, sur les monstres",
+          "kind": "tresor"
+        }
+      ],
+      "plateau": [
+        {
+          "art": "item:petard",
+          "name": "+1 Bombe",
+          "says": "Une bombe de plus à la fois",
+          "kind": "bonus",
+          "picto": "stock"
+        },
+        {
+          "art": "item:portee",
+          "name": "+1 Portée",
+          "says": "Ton feu va plus loin",
+          "kind": "bonus",
+          "picto": "range"
+        },
+        {
+          "art": "item:vitesse",
+          "name": "+1 Mouvement",
+          "says": "Une case de plus à ton tour",
+          "kind": "bonus",
+          "picto": "speed"
+        },
+        {
+          "art": "item:meche-rapide",
+          "name": "Mèche courte",
+          "says": "Tes bombes partent plus tôt",
+          "kind": "bonus",
+          "picto": "fuse"
+        },
+        {
+          "art": "item:meche-lente",
+          "name": "Mèche longue",
+          "says": "Tes bombes partent plus tard",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:vie",
+          "name": "+1 Vie",
+          "says": "Une vie de plus",
+          "kind": "bonus",
+          "picto": "life"
+        },
+        {
+          "art": "item:poussee",
+          "name": "+1 Poussée",
+          "says": "Pousse d’une case de plus",
+          "kind": "bonus",
+          "picto": "push"
+        },
+        {
+          "art": "item:moins-petard",
+          "name": "-1 Bombe",
+          "says": "Une bombe de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-portee",
+          "name": "-1 Portée",
+          "says": "Ton feu va moins loin un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-vitesse",
+          "name": "-1 Mouvement",
+          "says": "Une case de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:decret",
+          "name": "Bombes du ciel",
+          "says": "Des bombes tombent chez les autres",
+          "kind": "sort"
+        },
+        {
+          "art": "item:inverse",
+          "name": "Touches inversées",
+          "says": "Les flèches des autres s’inversent",
+          "kind": "sort"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "Deux coups : tu reçois le nombre écrit",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:glace",
+          "name": "Glace",
+          "says": "On glisse jusqu’à l’obstacle",
+          "kind": "sol"
+        },
+        {
+          "art": "item:passages",
+          "name": "Passages",
+          "says": "Un portail mène en face",
+          "kind": "sol"
+        },
+        {
+          "art": "item:barres",
+          "name": "Barres de fer",
+          "says": "Une touchée, toutes brûlent",
+          "kind": "sol"
+        },
+        {
+          "art": "item:dalles",
+          "name": "Dalles piégées",
+          "says": "Foulée, une bombe tombe ailleurs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tapis",
+          "name": "Tapis roulants",
+          "says": "À chaque tour, tout avance d’une case",
+          "kind": "sol"
+        },
+        {
+          "art": "item:herbe",
+          "name": "Herbe",
+          "says": "Y entrer coûte 2 mouvements",
+          "kind": "sol"
+        },
+        {
+          "art": "item:super",
+          "name": "Super caisse",
+          "says": "Trois coups : une surprise, trois fois",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d’or",
+          "says": "Dans les caisses, sur les monstres",
+          "kind": "tresor"
+        }
+      ],
+      "arcade": [
+        {
+          "art": "item:petard",
+          "name": "+1 Bombe",
+          "says": "Une bombe de plus à la fois",
+          "kind": "bonus",
+          "picto": "stock"
+        },
+        {
+          "art": "item:portee",
+          "name": "+1 Portée",
+          "says": "Ton feu va plus loin",
+          "kind": "bonus",
+          "picto": "range"
+        },
+        {
+          "art": "item:vitesse",
+          "name": "+1 Vitesse",
+          "says": "Tu cours plus vite",
+          "kind": "bonus",
+          "picto": "speed"
+        },
+        {
+          "art": "item:meche-rapide",
+          "name": "Mèche courte",
+          "says": "Tes bombes partent plus tôt",
+          "kind": "bonus",
+          "picto": "fuse"
+        },
+        {
+          "art": "item:meche-lente",
+          "name": "Mèche longue",
+          "says": "Tes bombes partent plus tard",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:vie",
+          "name": "+1 Vie",
+          "says": "Une vie de plus",
+          "kind": "bonus",
+          "picto": "life"
+        },
+        {
+          "art": "item:poussee",
+          "name": "Poussée",
+          "says": "Pousse 1 ou 2 cases de plus",
+          "kind": "bonus",
+          "picto": "push"
+        },
+        {
+          "art": "item:moins-petard",
+          "name": "-1 Bombe",
+          "says": "Une bombe de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-portee",
+          "name": "-1 Portée",
+          "says": "Ton feu va moins loin un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-vitesse",
+          "name": "-1 Vitesse",
+          "says": "Tu cours moins vite un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:decret",
+          "name": "Bombes du ciel",
+          "says": "Des bombes tombent chez les autres",
+          "kind": "sort"
+        },
+        {
+          "art": "item:inverse",
+          "name": "Touches inversées",
+          "says": "Les flèches des autres s’inversent",
+          "kind": "sort"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "Deux coups : tu reçois le nombre écrit",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:glace",
+          "name": "Glace",
+          "says": "On glisse jusqu’à l’obstacle",
+          "kind": "sol"
+        },
+        {
+          "art": "item:passages",
+          "name": "Passages",
+          "says": "Un portail mène en face",
+          "kind": "sol"
+        },
+        {
+          "art": "item:barres",
+          "name": "Barres de fer",
+          "says": "Une touchée, toutes brûlent",
+          "kind": "sol"
+        },
+        {
+          "art": "item:dalles",
+          "name": "Dalles piégées",
+          "says": "Foulée, une bombe tombe ailleurs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tapis",
+          "name": "Tapis roulants",
+          "says": "Ils emportent joueurs et bombes",
+          "kind": "sol"
+        },
+        {
+          "art": "item:herbe",
+          "name": "Herbe",
+          "says": "On y avance deux fois moins vite",
+          "kind": "sol"
+        },
+        {
+          "art": "item:super",
+          "name": "Super caisse",
+          "says": "Trois coups : une surprise, trois fois",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d’or",
+          "says": "Dans les caisses, sur les monstres",
+          "kind": "tresor"
+        }
+      ],
+      "aventure": [
+        {
+          "art": "item:petard",
+          "name": "+1 Bombe",
+          "says": "Une bombe de plus à la fois",
+          "kind": "bonus",
+          "picto": "stock"
+        },
+        {
+          "art": "item:portee",
+          "name": "+1 Portée",
+          "says": "Ton feu va plus loin",
+          "kind": "bonus",
+          "picto": "range"
+        },
+        {
+          "art": "item:vitesse",
+          "name": "+1 Vitesse",
+          "says": "Tu cours plus vite",
+          "kind": "bonus",
+          "picto": "speed"
+        },
+        {
+          "art": "item:meche-rapide",
+          "name": "Mèche courte",
+          "says": "Tes bombes partent plus tôt",
+          "kind": "bonus",
+          "picto": "fuse"
+        },
+        {
+          "art": "item:meche-lente",
+          "name": "Mèche longue",
+          "says": "Tes bombes partent plus tard",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:vie",
+          "name": "+1 Vie",
+          "says": "Une vie de plus",
+          "kind": "bonus",
+          "picto": "life"
+        },
+        {
+          "art": "item:poussee",
+          "name": "Poussée",
+          "says": "Pousse 1 ou 2 cases de plus",
+          "kind": "bonus",
+          "picto": "push"
+        },
+        {
+          "art": "item:moins-petard",
+          "name": "-1 Bombe",
+          "says": "Une bombe de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-portee",
+          "name": "-1 Portée",
+          "says": "Ton feu va moins loin un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-vitesse",
+          "name": "-1 Vitesse",
+          "says": "Tu cours moins vite un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:decret",
+          "name": "Pierres en avance",
+          "says": "Les pierres tombent plus tôt",
+          "kind": "sort"
+        },
+        {
+          "art": "item:glace",
+          "name": "Glace",
+          "says": "On glisse jusqu’à l’obstacle",
+          "kind": "sol"
+        },
+        {
+          "art": "item:passages",
+          "name": "Passages",
+          "says": "Un portail mène en face",
+          "kind": "sol"
+        },
+        {
+          "art": "item:barres",
+          "name": "Barres de fer",
+          "says": "Une touchée, toutes brûlent",
+          "kind": "sol"
+        },
+        {
+          "art": "item:dalles",
+          "name": "Dalles piégées",
+          "says": "Foulée, une bombe tombe ailleurs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tapis",
+          "name": "Tapis roulants",
+          "says": "Ils emportent joueurs et bombes",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d’or",
+          "says": "Prise par une IA, elle va à un joueur",
+          "kind": "tresor"
+        }
+      ],
+      "minijeux": [
+        {
+          "art": "item:petard",
+          "name": "+1 Bombe",
+          "says": "Une bombe de plus à la fois",
+          "kind": "bonus",
+          "picto": "stock"
+        },
+        {
+          "art": "item:portee",
+          "name": "+1 Portée",
+          "says": "Ton feu va plus loin",
+          "kind": "bonus",
+          "picto": "range"
+        },
+        {
+          "art": "item:vitesse",
+          "name": "+1 Vitesse",
+          "says": "Tu cours plus vite",
+          "kind": "bonus",
+          "picto": "speed"
+        },
+        {
+          "art": "item:meche-rapide",
+          "name": "Mèche courte",
+          "says": "Tes bombes partent plus tôt",
+          "kind": "bonus",
+          "picto": "fuse"
+        },
+        {
+          "art": "item:meche-lente",
+          "name": "Mèche longue",
+          "says": "Tes bombes partent plus tard",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:vie",
+          "name": "+1 Vie",
+          "says": "Une vie de plus",
+          "kind": "bonus",
+          "picto": "life"
+        },
+        {
+          "art": "item:poussee",
+          "name": "Poussée",
+          "says": "Pousse 1 ou 2 cases de plus",
+          "kind": "bonus",
+          "picto": "push"
+        },
+        {
+          "art": "item:moins-petard",
+          "name": "-1 Bombe",
+          "says": "Une bombe de moins un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-portee",
+          "name": "-1 Portée",
+          "says": "Ton feu va moins loin un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:moins-vitesse",
+          "name": "-1 Vitesse",
+          "says": "Tu cours moins vite un moment",
+          "kind": "malus"
+        },
+        {
+          "art": "item:decret",
+          "name": "Pierres en avance",
+          "says": "Les pierres tombent plus tôt",
+          "kind": "sort"
+        },
+        {
+          "art": "item:glace",
+          "name": "Glace",
+          "says": "On glisse jusqu’à l’obstacle",
+          "kind": "sol"
+        },
+        {
+          "art": "item:passages",
+          "name": "Passages",
+          "says": "Un portail mène en face",
+          "kind": "sol"
+        },
+        {
+          "art": "item:barres",
+          "name": "Barres de fer",
+          "says": "Une touchée, toutes brûlent",
+          "kind": "sol"
+        },
+        {
+          "art": "item:dalles",
+          "name": "Dalles piégées",
+          "says": "Foulée, une bombe tombe ailleurs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tapis",
+          "name": "Tapis roulants",
+          "says": "Ils emportent joueurs et bombes",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d’or",
+          "says": "Prise par une IA, elle va à un joueur",
+          "kind": "tresor"
+        }
+      ]
+    },
+    "terrain": {
+      "plateau": {
+        "layout": "cour",
+        "parts": [
+          "sols",
+          "types",
+          "theme",
+          "fouille",
+          "malus",
+          "speciaux"
+        ],
+        "size": {
+          "w": "largeur",
+          "h": "hauteur",
+          "base": 5,
+          "step": 2,
+          "min": [
+            7,
+            5
+          ],
+          "max": [
+            21,
+            15
+          ],
+          "auto": [
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              4,
+              9,
+              9
+            ],
+            [
+              8,
+              11,
+              11
+            ]
+          ],
+          "pillars": "odd",
+          "floors": {},
+          "floorsN": {},
+          "drawn": [
+            "plaine",
+            "maison",
+            "labyrinthe",
+            "ilots"
+          ]
+        }
+      },
+      "arcade": {
+        "layout": "cour",
+        "parts": [
+          "sols",
+          "types",
+          "theme",
+          "fouille",
+          "malus",
+          "speciaux"
+        ],
+        "size": {
+          "w": "largeur",
+          "h": "hauteur",
+          "base": 5,
+          "step": 2,
+          "min": [
+            7,
+            5
+          ],
+          "max": [
+            21,
+            15
+          ],
+          "auto": [
+            [
+              4,
+              13,
+              11
+            ],
+            [
+              5,
+              15,
+              11
+            ],
+            [
+              7,
+              17,
+              11
+            ],
+            [
+              8,
+              11,
+              11
+            ]
+          ],
+          "pillars": "odd",
+          "floors": {},
+          "floorsN": {},
+          "drawn": [
+            "plaine",
+            "maison",
+            "labyrinthe",
+            "ilots"
+          ]
+        }
+      }
+    },
+    "gold": [
+      {
+        "id": "caisse",
+        "name": "Caisse",
+        "p": 0.1,
+        "art": "opt:types=normales",
+        "group": "Caisses"
+      },
+      {
+        "id": "coffre",
+        "name": "Coffre",
+        "p": 0.24,
+        "art": "opt:types=coffres",
+        "group": "Caisses"
+      },
+      {
+        "id": "super",
+        "name": "Super caisse",
+        "p": 0.4,
+        "art": "opt:types=super",
+        "group": "Caisses"
+      },
+      {
+        "id": "petit",
+        "name": "Petits",
+        "p": 0.1,
+        "art": "mon:petit",
+        "group": "Monstres"
+      },
+      {
+        "id": "ruse",
+        "name": "Rusés",
+        "p": 0.12,
+        "art": "mon:ruse",
+        "group": "Monstres"
+      },
+      {
+        "id": "dur",
+        "name": "Durs",
+        "p": 0.15,
+        "art": "mon:dur",
+        "group": "Monstres"
+      },
+      {
+        "id": "fort",
+        "name": "Forts",
+        "p": 0.18,
+        "art": "mon:fort",
+        "group": "Monstres"
+      },
+      {
+        "id": "boss",
+        "name": "Boss",
+        "p": 0.2,
+        "art": "opt:difficulte=enfer",
+        "group": "Monstres"
+      }
+    ],
+    "mark": "1221612-8354a994"
+  },
+  "canon-party": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "canon-party",
+      "title": "Canon Party",
+      "tagline": "Joue avec le vent et touche les canons voisins : chaque touche vaut un point",
+      "controls": "dpad+a",
+      "players": {
+        "min": 2,
+        "max": 6
+      },
+      "duration": 150,
+      "genre": "strategie",
+      "genres": [
+        "strategie",
+        "arene"
+      ],
+      "tags": [
+        "artillerie",
+        "canons",
+        "vent",
+        "terrain"
+      ],
+      "mode": "turns",
+      "turnSeconds": 10,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "28798-7c418315"
+  },
+  "carton-plein": {
+    "shots": 4,
+    "w": 640,
+    "h": 360,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 640,
+      "h": 360
+    },
+    "card": {
+      "slug": "carton-plein",
+      "title": "Carton Plein",
+      "tagline": "Qui garde ta base pendant que tu casses la leur ?",
+      "controls": "stick+ab",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 140,
+      "genre": "strategie",
+      "genres": [
+        "strategie",
+        "arene",
+        "cooperation"
+      ],
+      "tags": [
+        "base",
+        "construction",
+        "nuit",
+        "tourelles",
+        "equipes"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune",
+      "variants": [
+        {
+          "id": "battle",
+          "label": "Bataille",
+          "mode": "realtime",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          }
+        },
+        {
+          "id": "tours",
+          "label": "Tour par tour",
+          "mode": "mixed",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          },
+          "tagline": "Trois actions chacun, jouées en même temps"
+        },
+        {
+          "id": "aventure",
+          "label": "Aventure",
+          "mode": "realtime",
+          "format": "adventure",
+          "goal": "coop",
+          "players": {
+            "min": 1,
+            "max": 8
+          },
+          "tagline": "Les automates veulent votre fortin"
+        }
+      ],
+      "save": true,
+      "grades": {
+        "max": 10
+      },
+      "account": {
+        "record": "Meilleur niveau"
+      },
+      "render": "flat",
+      "theme": {
+        "font": {
+          "title": "signal",
+          "text": "systeme"
+        },
+        "colors": {
+          "bg": "#0b0f14",
+          "panel": "#141b23",
+          "ink": "#e9eff3",
+          "muted": "#93a4b1",
+          "accent": "#ffb445",
+          "accent2": "#a9b6bf",
+          "good": "#5fe08e",
+          "bad": "#ff4438"
+        },
+        "radius": 1,
+        "border": 1,
+        "trait": false,
+        "players": [
+          "#1dd7a8",
+          "#e79fc7",
+          "#007fff",
+          "#fff164",
+          "#e63d33",
+          "#b6a3ff",
+          "#cc47ac",
+          "#afe9ff",
+          "#f08d0e",
+          "#8ebc6c"
+        ],
+        "sides": [
+          "#ffc857",
+          "#5fd0ff"
+        ],
+        "picto": {
+          "speed": "#5fe08e",
+          "life": "#ff4438"
+        }
+      }
+    },
+    "art": {
+      "cover": "carton-plein/art/cover.png",
+      "signe:batir": "carton-plein/art/signe-batir.png",
+      "signe:attaque": "carton-plein/art/signe-attaque.png",
+      "signe:use": "carton-plein/art/signe-use.png",
+      "signe:noir": "carton-plein/art/signe-noir.png",
+      "signe:monstre": "carton-plein/art/signe-monstre.png",
+      "signe:derniere": "carton-plein/art/signe-derniere.png",
+      "signe:sauve": "carton-plein/art/signe-sauve.png",
+      "signe:cible": "carton-plein/art/signe-cible.png",
+      "signe:essais": "carton-plein/art/signe-essais.png",
+      "signe:drapeau": "carton-plein/art/signe-drapeau.png",
+      "mode:tours": "carton-plein/art/mode-tours.png",
+      "opt:chrono": "carton-plein/art/opt-chrono.png",
+      "opt:mouvements": "carton-plein/art/opt-mouvements.png",
+      "opt:mouvements=1": "carton-plein/art/opt-mouvements_1.png",
+      "opt:mouvements=2": "carton-plein/art/opt-mouvements_2.png",
+      "opt:mouvements=3": "carton-plein/art/opt-mouvements_3.png",
+      "opt:mouvements=4": "carton-plein/art/opt-mouvements_4.png",
+      "opt:mouvements=5": "carton-plein/art/opt-mouvements_5.png",
+      "mode:battle": "carton-plein/art/mode-battle.png",
+      "mode:aventure": "carton-plein/art/mode-aventure.png",
+      "opt:niveau": "carton-plein/art/opt-niveau.png",
+      "opt:difficulte": "carton-plein/art/opt-difficulte.png",
+      "opt:difficulte=tranquille": "carton-plein/art/opt-difficulte_tranquille.png",
+      "opt:difficulte=vive": "carton-plein/art/opt-difficulte_vive.png",
+      "opt:difficulte=rude": "carton-plein/art/opt-difficulte_rude.png",
+      "opt:difficulte=terrible": "carton-plein/art/opt-difficulte_terrible.png",
+      "item:cle": "carton-plein/art/item-cle.png",
+      "item:froisse": "carton-plein/art/item-froisse.png",
+      "item:encre": "carton-plein/art/item-encre.png",
+      "item:brume": "carton-plein/art/item-brume.png",
+      "item:colle": "carton-plein/art/item-colle.png",
+      "item:raccourci": "carton-plein/art/item-raccourci.png",
+      "item:mur": "carton-plein/art/item-mur.png",
+      "item:tourelle": "carton-plein/art/item-tourelle.png",
+      "item:mine": "carton-plein/art/item-mine.png",
+      "item:piege": "carton-plein/art/item-piege.png",
+      "item:belier": "carton-plein/art/item-belier.png",
+      "item:rempart": "carton-plein/art/item-rempart.png",
+      "item:ombre": "carton-plein/art/item-ombre.png",
+      "item:rocher": "carton-plein/art/item-rocher.png",
+      "item:coffre": "carton-plein/art/item-coffre.png",
+      "item:carton": "carton-plein/art/item-carton.png",
+      "item:lueur": "carton-plein/art/item-lueur.png",
+      "item:coeur": "carton-plein/art/item-coeur.png",
+      "item:garde": "carton-plein/art/item-garde.png",
+      "item:socle": "carton-plein/art/item-socle.png",
+      "item:nuit": "carton-plein/art/item-nuit.png",
+      "opt:lieu": "carton-plein/art/opt-lieu.png",
+      "opt:lieu=prairie": "carton-plein/art/opt-lieu_prairie.png",
+      "opt:lieu=gues": "carton-plein/art/opt-lieu_gues.png",
+      "opt:lieu=ile": "carton-plein/art/opt-lieu_ile.png",
+      "opt:lieu=ravins": "carton-plein/art/opt-lieu_ravins.png",
+      "opt:lieu=monts": "carton-plein/art/opt-lieu_monts.png",
+      "opt:largeur": "carton-plein/art/opt-largeur.png",
+      "opt:largeur=4": "carton-plein/art/opt-largeur_4.png",
+      "opt:largeur=5": "carton-plein/art/opt-largeur_5.png",
+      "opt:largeur=6": "carton-plein/art/opt-largeur_6.png",
+      "opt:hauteur": "carton-plein/art/opt-hauteur.png",
+      "opt:hauteur=0": "carton-plein/art/opt-hauteur_0.png",
+      "opt:hauteur=1": "carton-plein/art/opt-hauteur_1.png",
+      "opt:hauteur=2": "carton-plein/art/opt-hauteur_2.png",
+      "opt:rochers": "carton-plein/art/opt-rochers.png",
+      "opt:rochers=aucune": "carton-plein/art/opt-rochers_aucune.png",
+      "opt:rochers=peu": "carton-plein/art/opt-rochers_peu.png",
+      "opt:rochers=normal": "carton-plein/art/opt-rochers_normal.png",
+      "opt:rochers=beaucoup": "carton-plein/art/opt-rochers_beaucoup.png",
+      "opt:rochers=partout": "carton-plein/art/opt-rochers_partout.png",
+      "opt:fin": "carton-plein/art/opt-fin.png",
+      "opt:fin=tot": "carton-plein/art/opt-fin_tot.png",
+      "opt:fin=normale": "carton-plein/art/opt-fin_normale.png",
+      "opt:fin=tard": "carton-plein/art/opt-fin_tard.png",
+      "opt:atouts": "carton-plein/art/opt-atouts.png",
+      "opt:atouts=aucun": "carton-plein/art/opt-atouts_aucun.png",
+      "opt:atouts=rares": "carton-plein/art/opt-atouts_rares.png",
+      "opt:atouts=normal": "carton-plein/art/opt-atouts_normal.png",
+      "opt:atouts=foison": "carton-plein/art/opt-atouts_foison.png",
+      "opt:perte": "carton-plein/art/opt-perte.png",
+      "opt:perte=rien": "carton-plein/art/opt-perte_rien.png",
+      "opt:perte=quart": "carton-plein/art/opt-perte_quart.png",
+      "opt:sorts": "carton-plein/art/opt-sorts.png",
+      "opt:sorts=cle": "carton-plein/art/opt-sorts_cle.png",
+      "opt:sorts=froisse": "carton-plein/art/opt-sorts_froisse.png",
+      "opt:sorts=encre": "carton-plein/art/opt-sorts_encre.png",
+      "opt:sorts=brume": "carton-plein/art/opt-sorts_brume.png",
+      "opt:sorts=colle": "carton-plein/art/opt-sorts_colle.png",
+      "opt:sorts=raccourci": "carton-plein/art/opt-sorts_raccourci.png",
+      "opt:perte=moitie": "carton-plein/art/opt-perte_moitie.png",
+      "opt:perte=troisquarts": "carton-plein/art/opt-perte_troisquarts.png",
+      "opt:perte=tout": "carton-plein/art/opt-perte_tout.png",
+      "opt:attente": "carton-plein/art/opt-attente.png",
+      "opt:attente=court": "carton-plein/art/opt-attente_court.png",
+      "opt:attente=moyen": "carton-plein/art/opt-attente_moyen.png",
+      "opt:attente=long": "carton-plein/art/opt-attente_long.png",
+      "opt:coeur": "carton-plein/art/opt-coeur.png",
+      "opt:coeur=2": "carton-plein/art/opt-coeur_2.png",
+      "opt:coeur=3": "carton-plein/art/opt-coeur_3.png",
+      "opt:coeur=4": "carton-plein/art/opt-coeur_4.png",
+      "opt:coeur=5": "carton-plein/art/opt-coeur_5.png",
+      "opt:vitesse": "carton-plein/art/opt-vitesse.png",
+      "opt:vitesse=1": "carton-plein/art/opt-vitesse_1.png",
+      "opt:vitesse=2": "carton-plein/art/opt-vitesse_2.png",
+      "opt:vitesse=3": "carton-plein/art/opt-vitesse_3.png",
+      "opt:vitesse=4": "carton-plein/art/opt-vitesse_4.png",
+      "opt:vitesse=5": "carton-plein/art/opt-vitesse_5.png",
+      "opt:gardes": "carton-plein/art/opt-gardes.png",
+      "opt:gardes=0": "carton-plein/art/opt-gardes_0.png",
+      "opt:gardes=2": "carton-plein/art/opt-gardes_2.png",
+      "opt:gardes=4": "carton-plein/art/opt-gardes_4.png",
+      "opt:chrono=4": "carton-plein/art/opt-chrono_4.png",
+      "opt:chrono=8": "carton-plein/art/opt-chrono_8.png",
+      "opt:chrono=12": "carton-plein/art/opt-chrono_12.png",
+      "opt:chrono=16": "carton-plein/art/opt-chrono_16.png",
+      "opt:chrono=20": "carton-plein/art/opt-chrono_20.png",
+      "opt:chrono=24": "carton-plein/art/opt-chrono_24.png",
+      "opt:chrono=28": "carton-plein/art/opt-chrono_28.png",
+      "opt:niveau=1": "carton-plein/art/opt-niveau_1.png",
+      "opt:niveau=2": "carton-plein/art/opt-niveau_2.png",
+      "opt:niveau=3": "carton-plein/art/opt-niveau_3.png",
+      "opt:niveau=4": "carton-plein/art/opt-niveau_4.png",
+      "opt:niveau=5": "carton-plein/art/opt-niveau_5.png",
+      "opt:niveau=6": "carton-plein/art/opt-niveau_6.png",
+      "opt:niveau=7": "carton-plein/art/opt-niveau_7.png",
+      "opt:niveau=8": "carton-plein/art/opt-niveau_8.png",
+      "opt:niveau=9": "carton-plein/art/opt-niveau_9.png",
+      "opt:niveau=10": "carton-plein/art/opt-niveau_10.png",
+      "opt:niveau=11": "carton-plein/art/opt-niveau_11.png",
+      "opt:niveau=12": "carton-plein/art/opt-niveau_12.png",
+      "opt:niveau=13": "carton-plein/art/opt-niveau_13.png",
+      "opt:niveau=14": "carton-plein/art/opt-niveau_14.png",
+      "opt:niveau=15": "carton-plein/art/opt-niveau_15.png",
+      "opt:niveau=16": "carton-plein/art/opt-niveau_16.png",
+      "opt:niveau=17": "carton-plein/art/opt-niveau_17.png",
+      "opt:niveau=18": "carton-plein/art/opt-niveau_18.png",
+      "opt:niveau=19": "carton-plein/art/opt-niveau_19.png",
+      "opt:niveau=20": "carton-plein/art/opt-niveau_20.png",
+      "opt:niveau=21": "carton-plein/art/opt-niveau_21.png",
+      "opt:niveau=22": "carton-plein/art/opt-niveau_22.png",
+      "opt:niveau=23": "carton-plein/art/opt-niveau_23.png",
+      "opt:niveau=24": "carton-plein/art/opt-niveau_24.png",
+      "item:trottin": "carton-plein/art/item-trottin.png",
+      "item:rongemur": "carton-plein/art/item-rongemur.png",
+      "item:plumet": "carton-plein/art/item-plumet.png",
+      "item:chipeur": "carton-plein/art/item-chipeur.png",
+      "item:pavois": "carton-plein/art/item-pavois.png",
+      "item:eteignoir": "carton-plein/art/item-eteignoir.png",
+      "item:fouisse": "carton-plein/art/item-fouisse.png",
+      "item:fronde": "carton-plein/art/item-fronde.png",
+      "item:boss": "carton-plein/art/item-boss.png",
+      "signe:tertre": "carton-plein/art/signe-tertre.png",
+      "signe:rives": "carton-plein/art/signe-rives.png",
+      "signe:lune": "carton-plein/art/signe-lune.png",
+      "signe:creux": "carton-plein/art/signe-creux.png",
+      "item:repare": "carton-plein/art/item-repare.png",
+      "item:onde": "carton-plein/art/item-onde.png",
+      "signe:vie": "carton-plein/art/signe-vie.png",
+      "signe:coeurs": "carton-plein/art/signe-coeurs.png",
+      "signe:avec": "carton-plein/art/signe-avec.png",
+      "signe:restent": "carton-plein/art/signe-restent.png",
+      "item:force": "carton-plein/art/item-force.png",
+      "signe:ferme": "carton-plein/art/signe-ferme.png",
+      "signe:abri": "carton-plein/art/signe-abri.png",
+      "signe:reparer": "carton-plein/art/signe-reparer.png",
+      "item:piece": "carton-plein/art/item-piece.png",
+      "item:etage": "carton-plein/art/item-etage.png",
+      "item:nappe": "carton-plein/art/item-nappe.png",
+      "signe:sansmetier": "carton-plein/art/signe-sansmetier.png",
+      "signe:pret": "carton-plein/art/signe-pret.png",
+      "signe:lanterne": "carton-plein/art/signe-lanterne.png",
+      "signe:toutnoir": "carton-plein/art/signe-toutnoir.png",
+      "opt:rapidite": "carton-plein/art/opt-rapidite.png",
+      "opt:rapidite=1": "carton-plein/art/opt-rapidite_1.png",
+      "opt:rapidite=2": "carton-plein/art/opt-rapidite_2.png",
+      "opt:rapidite=3": "carton-plein/art/opt-rapidite_3.png",
+      "opt:rapidite=4": "carton-plein/art/opt-rapidite_4.png",
+      "opt:rapidite=5": "carton-plein/art/opt-rapidite_5.png"
+    },
+    "hints": {
+      "difficulte": {
+        "tranquille": "30 % de force en moins",
+        "vive": "La force prévue",
+        "rude": "30 % de force en plus",
+        "terrible": "60 % de force en plus"
+      },
+      "lieu": {
+        "prairie": "Rien n'arrête personne",
+        "gues": "Une rivière, et quelques passages",
+        "ile": "De l'eau autour du centre",
+        "ravins": "Des couloirs étroits et décalés",
+        "monts": "Quatre gros blocs, deux avenues"
+      },
+      "rochers": {
+        "aucune": "Seule ton usine donne de l'acier",
+        "peu": "Acier rare, petites bases",
+        "normal": "De quoi bâtir sans attendre",
+        "beaucoup": "De l'acier près de chacun",
+        "partout": "Des chemins à ouvrir à coups"
+      },
+      "fin": {
+        "tot": "La nuit tombe plus tôt",
+        "normale": "Le temps de bâtir et d'attaquer",
+        "tard": "La nuit tombe plus tard"
+      },
+      "atouts": {
+        "aucun": "Pas de coffre, aucun module",
+        "rares": "Deux fois moins de coffres",
+        "normal": "Un coffre de temps en temps",
+        "foison": "Deux fois plus de coffres"
+      },
+      "sorts": {
+        "cle": "Une tourelle rivale, pour un temps",
+        "froisse": "-2 coups au bâti rival proche",
+        "encre": "-2 vie aux rivaux du cercle",
+        "brume": "Dedans, aucune tourelle ne vise",
+        "colle": "Ralentit les rivaux du cercle",
+        "raccourci": "Au fortin, avec tes gardes"
+      },
+      "perte": {
+        "rien": "On garde tout, même son module",
+        "quart": "Un quart de ce qu'il porte",
+        "moitie": "La moitié de ce qu'il porte",
+        "troisquarts": "Trois quarts de ce qu'il porte",
+        "tout": "Tout son acier, toutes ses cellules"
+      }
+    },
+    "items": {
+      "base": [
+        {
+          "art": "item:carton",
+          "name": "Acier",
+          "says": "Pour bâtir et réparer. 9 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:lueur",
+          "name": "Cellule",
+          "says": "Métier : 2. Étage : 2, puis 3. 6 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:coeur",
+          "name": "Fortin",
+          "says": "8 coups par cœur. Sans cœur, plus de retour.",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mur",
+          "name": "Mur",
+          "says": "1 d'acier. Ton équipe passe, pas les rivaux",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tourelle",
+          "name": "Tourelle",
+          "says": "3 d'acier, sur ton mur. 3 au plus",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mine",
+          "name": "Usine",
+          "says": "3 d'acier, sur son coin. Elle en fabrique",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piege",
+          "name": "Piège",
+          "says": "2 d'acier. -2 vie aux rivaux. 2 au plus",
+          "kind": "sol"
+        },
+        {
+          "art": "item:garde",
+          "name": "Gardes",
+          "says": "Contre ton fortin, appelle-les",
+          "kind": "sol"
+        },
+        {
+          "art": "item:rocher",
+          "name": "Caisse",
+          "says": "2 coups : +2 d'acier",
+          "kind": "sol"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "3 coups : le module tombe, prends-le",
+          "kind": "sol"
+        },
+        {
+          "art": "item:socle",
+          "name": "Rond de métier",
+          "says": "2 cellules. Un seul, pour toute la partie",
+          "kind": "sol"
+        },
+        {
+          "art": "item:nuit",
+          "name": "Nuit",
+          "says": "Dans le noir, ta vie baisse",
+          "kind": "sol"
+        },
+        {
+          "art": "item:belier",
+          "name": "Sapeur",
+          "says": "Casse murs et cœurs 2 fois plus vite",
+          "kind": "role",
+          "group": "Métiers"
+        },
+        {
+          "art": "item:rempart",
+          "name": "Défenseur",
+          "says": "Répare tout, tire plus loin",
+          "kind": "role"
+        },
+        {
+          "art": "item:ombre",
+          "name": "Éclaireur",
+          "says": "20 % plus vite, ses tourelles ralentissent",
+          "kind": "role"
+        },
+        {
+          "art": "item:cle",
+          "name": "Piratage",
+          "says": "Tourelle rivale à toi 8 s",
+          "kind": "sort",
+          "group": "Modules"
+        },
+        {
+          "art": "item:froisse",
+          "name": "Explosif",
+          "says": "-2 coups au bâti rival proche",
+          "kind": "sort"
+        },
+        {
+          "art": "item:encre",
+          "name": "Pluie acide",
+          "says": "-2 vie aux rivaux du cercle",
+          "kind": "sort"
+        },
+        {
+          "art": "item:brume",
+          "name": "Fumigène",
+          "says": "Dedans, tourelles aveugles 5 s",
+          "kind": "sort"
+        },
+        {
+          "art": "item:colle",
+          "name": "Résine",
+          "says": "Rivaux ralentis 2,5 s",
+          "kind": "sort"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Repli",
+          "says": "Au fortin. Un coup l'annule",
+          "kind": "sort"
+        },
+        {
+          "art": "item:etage",
+          "name": "Étage",
+          "says": "Avec un métier : 2 cellules, puis 3",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Dans caisses et coffres",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:force",
+          "name": "Vie nuit",
+          "says": "Pris : +1 cœur, +1 vie la nuit. Perdu : -1 vie",
+          "kind": "tresor"
+        }
+      ],
+      "battle": [
+        {
+          "art": "item:carton",
+          "name": "Acier",
+          "says": "Pour bâtir et réparer. 9 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:lueur",
+          "name": "Cellule",
+          "says": "Métier : 2. Étage : 2, puis 3. 6 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:coeur",
+          "name": "Fortin",
+          "says": "8 coups par cœur. Sans cœur, plus de retour.",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mur",
+          "name": "Mur",
+          "says": "1 d'acier. Ton équipe passe, pas les rivaux",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tourelle",
+          "name": "Tourelle",
+          "says": "3 d'acier, sur ton mur. 3 au plus",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mine",
+          "name": "Usine",
+          "says": "3 d'acier, sur son coin. Elle en fabrique",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piege",
+          "name": "Piège",
+          "says": "2 d'acier. -2 vie aux rivaux. 2 au plus",
+          "kind": "sol"
+        },
+        {
+          "art": "item:garde",
+          "name": "Gardes",
+          "says": "Contre ton fortin, appelle-les",
+          "kind": "sol"
+        },
+        {
+          "art": "item:rocher",
+          "name": "Caisse",
+          "says": "2 coups : +2 d'acier",
+          "kind": "sol"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "3 coups : le module tombe, prends-le",
+          "kind": "sol"
+        },
+        {
+          "art": "item:socle",
+          "name": "Rond de métier",
+          "says": "2 cellules. Un seul, pour toute la partie",
+          "kind": "sol"
+        },
+        {
+          "art": "item:nuit",
+          "name": "Nuit",
+          "says": "Dans le noir, ta vie baisse",
+          "kind": "sol"
+        },
+        {
+          "art": "item:belier",
+          "name": "Sapeur",
+          "says": "Casse murs et cœurs 2 fois plus vite",
+          "kind": "role",
+          "group": "Métiers"
+        },
+        {
+          "art": "item:rempart",
+          "name": "Défenseur",
+          "says": "Répare tout, tire plus loin",
+          "kind": "role"
+        },
+        {
+          "art": "item:ombre",
+          "name": "Éclaireur",
+          "says": "20 % plus vite, ses tourelles ralentissent",
+          "kind": "role"
+        },
+        {
+          "art": "item:cle",
+          "name": "Piratage",
+          "says": "Tourelle rivale à toi 8 s",
+          "kind": "sort",
+          "group": "Modules"
+        },
+        {
+          "art": "item:froisse",
+          "name": "Explosif",
+          "says": "-2 coups au bâti rival proche",
+          "kind": "sort"
+        },
+        {
+          "art": "item:encre",
+          "name": "Pluie acide",
+          "says": "-2 vie aux rivaux du cercle",
+          "kind": "sort"
+        },
+        {
+          "art": "item:brume",
+          "name": "Fumigène",
+          "says": "Dedans, tourelles aveugles 5 s",
+          "kind": "sort"
+        },
+        {
+          "art": "item:colle",
+          "name": "Résine",
+          "says": "Rivaux ralentis 2,5 s",
+          "kind": "sort"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Repli",
+          "says": "Au fortin. Un coup l'annule",
+          "kind": "sort"
+        },
+        {
+          "art": "item:etage",
+          "name": "Étage",
+          "says": "Avec un métier : 2 cellules, puis 3",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Dans caisses et coffres",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:force",
+          "name": "Vie nuit",
+          "says": "Pris : +1 cœur, +1 vie la nuit. Perdu : -1 vie",
+          "kind": "tresor"
+        }
+      ],
+      "tours": [
+        {
+          "art": "item:carton",
+          "name": "Acier",
+          "says": "Pour bâtir et réparer. 9 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:lueur",
+          "name": "Cellule",
+          "says": "Métier : 2. Étage : 2, puis 3. 6 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. En cassant",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:coeur",
+          "name": "Fortin",
+          "says": "8 coups par cœur. Sans cœur, plus de retour.",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mur",
+          "name": "Mur",
+          "says": "1 d'acier. Ton équipe passe, pas les rivaux",
+          "kind": "sol"
+        },
+        {
+          "art": "item:tourelle",
+          "name": "Tourelle",
+          "says": "3 d'acier, sur ton mur. 3 au plus",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mine",
+          "name": "Usine",
+          "says": "3 d'acier, sur son coin. Elle en fabrique",
+          "kind": "sol"
+        },
+        {
+          "art": "item:garde",
+          "name": "Gardes",
+          "says": "Contre ton fortin, appelle-les",
+          "kind": "sol"
+        },
+        {
+          "art": "item:rocher",
+          "name": "Caisse",
+          "says": "2 coups : +2 d'acier",
+          "kind": "sol"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "3 coups : le module tombe, prends-le",
+          "kind": "sol"
+        },
+        {
+          "art": "item:socle",
+          "name": "Rond de métier",
+          "says": "2 cellules. Un seul, pour toute la partie",
+          "kind": "sol"
+        },
+        {
+          "art": "item:nuit",
+          "name": "Nuit",
+          "says": "À la fin, une case claire",
+          "kind": "sol"
+        },
+        {
+          "art": "item:belier",
+          "name": "Sapeur",
+          "says": "Casse murs et cœurs 2 fois plus vite",
+          "kind": "role",
+          "group": "Métiers"
+        },
+        {
+          "art": "item:rempart",
+          "name": "Défenseur",
+          "says": "Répare tout, tire plus loin",
+          "kind": "role"
+        },
+        {
+          "art": "item:ombre",
+          "name": "Éclaireur",
+          "says": "+1 case par action, ses tourelles ralentissent",
+          "kind": "role"
+        },
+        {
+          "art": "item:cle",
+          "name": "Piratage",
+          "says": "Tourelle rivale à toi, 3 actions",
+          "kind": "sort",
+          "group": "Modules"
+        },
+        {
+          "art": "item:froisse",
+          "name": "Explosif",
+          "says": "-2 coups au bâti rival proche",
+          "kind": "sort"
+        },
+        {
+          "art": "item:encre",
+          "name": "Pluie acide",
+          "says": "-2 vie aux rivaux du cercle",
+          "kind": "sort"
+        },
+        {
+          "art": "item:brume",
+          "name": "Fumigène",
+          "says": "Tourelles aveugles, 3 actions",
+          "kind": "sort"
+        },
+        {
+          "art": "item:colle",
+          "name": "Résine",
+          "says": "Rivaux ralentis, 3 actions",
+          "kind": "sort"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Repli",
+          "says": "Au fortin. Un coup l'annule",
+          "kind": "sort"
+        }
+      ],
+      "aventure": [
+        {
+          "art": "item:carton",
+          "name": "Acier",
+          "says": "Pour bâtir. +2 par caisse. 30 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:lueur",
+          "name": "Cellule",
+          "says": "Étage : 2, puis 3. 6 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Prise par une IA : à un joueur",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:tourelle",
+          "name": "Mur, tourelle",
+          "says": "Un mur, puis 3 d'acier dessus : elle tire",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mine",
+          "name": "Usine",
+          "says": "3 d'acier, sur son coin. Elle en fabrique",
+          "kind": "sol"
+        },
+        {
+          "art": "item:piege",
+          "name": "Piège",
+          "says": "2 d'acier. -2 vie aux automates",
+          "kind": "sol"
+        },
+        {
+          "art": "item:garde",
+          "name": "Gardes",
+          "says": "Contre le fortin, appelle-les",
+          "kind": "sol"
+        },
+        {
+          "art": "item:coffre",
+          "name": "Coffre",
+          "says": "3 coups : le module tombe, prends-le",
+          "kind": "sol"
+        },
+        {
+          "art": "item:socle",
+          "name": "Rond de métier",
+          "says": "Gratuit. Sapeur, Défenseur ou Éclaireur",
+          "kind": "sol"
+        },
+        {
+          "art": "item:trottin",
+          "name": "Marcheur",
+          "says": "Suit le chemin jusqu'au fortin",
+          "kind": "sol"
+        },
+        {
+          "art": "item:rongemur",
+          "name": "Broyeur",
+          "says": "Broie murs et tourelles",
+          "kind": "sol"
+        },
+        {
+          "art": "item:plumet",
+          "name": "Planeur",
+          "says": "Passe par-dessus les murs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:chipeur",
+          "name": "Voleur",
+          "says": "Prend 4 d'acier. Battu, il le rend",
+          "kind": "sol"
+        },
+        {
+          "art": "item:pavois",
+          "name": "Blindé",
+          "says": "Frappe-le de dos",
+          "kind": "sol"
+        },
+        {
+          "art": "item:eteignoir",
+          "name": "Brouilleur",
+          "says": "Brouille les tourelles : va le frapper",
+          "kind": "sol"
+        },
+        {
+          "art": "item:fouisse",
+          "name": "Foreuse",
+          "says": "Frappe-la quand elle sort",
+          "kind": "sol"
+        },
+        {
+          "art": "item:fronde",
+          "name": "Lanceur",
+          "says": "Casse les tourelles de loin",
+          "kind": "sol"
+        },
+        {
+          "art": "item:boss",
+          "name": "Boss",
+          "says": "Aux niveaux 6, 12, 18 et 24",
+          "kind": "sol"
+        },
+        {
+          "art": "item:repare",
+          "name": "Réparation",
+          "says": "Remet une tourelle à neuf",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:onde",
+          "name": "Onde de choc",
+          "says": "-1 à tous les automates du cercle",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:encre",
+          "name": "Pluie acide",
+          "says": "-2 vie aux automates du cercle",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:nappe",
+          "name": "Lenteur",
+          "says": "Les automates y marchent lentement",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:colle",
+          "name": "Résine",
+          "says": "Ralentit les automates du cercle",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Repli",
+          "says": "Au fortin. Un coup l'annule",
+          "kind": "bonus"
+        }
+      ]
+    },
+    "panels": {
+      "tours": [
+        {
+          "id": "temps",
+          "title": "Préparer, révéler",
+          "rows": [
+            {
+              "name": "Préparer",
+              "says": "3 actions : marche, geste. Ombres pâles : celles des autres",
+              "art": "item:socle"
+            },
+            {
+              "name": "Frapper",
+              "says": "Pousse vers la cible, relâche, repousse",
+              "art": "item:coeur"
+            },
+            {
+              "name": "Révéler",
+              "says": "Tout se joue ensemble. Même case : le plus court chemin passe",
+              "art": "item:tourelle"
+            }
+          ]
+        }
+      ]
+    },
+    "terrain": {
+      "battle": {
+        "layout": "lieu",
+        "parts": [
+          "rochers"
+        ],
+        "size": {
+          "w": "largeur",
+          "h": "hauteur",
+          "base": 9,
+          "step": 2,
+          "min": [
+            17,
+            9
+          ],
+          "max": [
+            21,
+            13
+          ],
+          "auto": [
+            [
+              4,
+              17,
+              11
+            ],
+            [
+              8,
+              19,
+              11
+            ]
+          ],
+          "pillars": null,
+          "floors": {},
+          "floorsN": {},
+          "drawn": [
+            "prairie",
+            "gues",
+            "ile",
+            "ravins",
+            "monts"
+          ]
+        }
+      },
+      "tours": {
+        "layout": "lieu",
+        "parts": [
+          "rochers"
+        ],
+        "size": {
+          "w": "largeur",
+          "h": "hauteur",
+          "base": 9,
+          "step": 2,
+          "min": [
+            17,
+            9
+          ],
+          "max": [
+            21,
+            13
+          ],
+          "auto": [
+            [
+              4,
+              17,
+              11
+            ],
+            [
+              8,
+              19,
+              11
+            ]
+          ],
+          "pillars": null,
+          "floors": {},
+          "floorsN": {},
+          "drawn": [
+            "prairie",
+            "gues",
+            "ile",
+            "ravins",
+            "monts"
+          ]
+        }
+      }
+    },
+    "gold": [
+      {
+        "id": "rocher",
+        "name": "Caisse",
+        "p": 0.24,
+        "art": "item:rocher",
+        "group": "Terrain"
+      },
+      {
+        "id": "coffre",
+        "name": "Coffre",
+        "p": 0.4,
+        "art": "item:coffre",
+        "group": "Terrain"
+      },
+      {
+        "id": "petit",
+        "name": "Marcheur",
+        "p": 0.1,
+        "art": "item:trottin",
+        "group": "Automates"
+      },
+      {
+        "id": "ruse",
+        "name": "Rusés",
+        "p": 0.12,
+        "art": "item:chipeur",
+        "group": "Automates"
+      },
+      {
+        "id": "dur",
+        "name": "Durs",
+        "p": 0.15,
+        "art": "item:fronde",
+        "group": "Automates"
+      },
+      {
+        "id": "fort",
+        "name": "Blindé",
+        "p": 0.18,
+        "art": "item:pavois",
+        "group": "Automates"
+      },
+      {
+        "id": "boss",
+        "name": "Boss",
+        "p": 0.2,
+        "art": "item:boss",
+        "group": "Automates"
+      }
+    ],
+    "mark": "842753-ec1fd3c9"
+  },
+  "cavale-express": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "cavale-express",
+      "title": "Cavale Express",
+      "tagline": "Saute, ramasse les pièces et ne te fais pas rattraper par le train",
+      "controls": "tap",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 180,
+      "genre": "course",
+      "genres": [
+        "course",
+        "reflexe"
+      ],
+      "tags": [
+        "train",
+        "plateforme",
+        "sauts",
+        "pieces",
+        "defilement"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "adventure",
+      "goal": "versus",
+      "style": "synthwave",
+      "music": "course"
+    },
+    "mark": "24364-cb6f4d02"
+  },
+  "chantier-piege": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 6,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "chantier-piege",
+      "title": "Chantier Piégé",
+      "tagline": "Piège le parcours sous les yeux de tous, puis cours au drapeau",
+      "controls": "dpad+a",
+      "players": {
+        "min": 2,
+        "max": 6
+      },
+      "duration": 180,
+      "genre": "strategie",
+      "genres": [
+        "strategie",
+        "reflexe"
+      ],
+      "tags": [
+        "plateforme",
+        "pieges",
+        "chantier",
+        "saut",
+        "course"
+      ],
+      "mode": "mixed",
+      "turnSeconds": 6,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "40036-aac4f46"
+  },
+  "chars-en-furie": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "chars-en-furie",
+      "title": "Chars en furie",
+      "tagline": "Pulvérise les chars adverses : le plus destructeur gagne la manche",
+      "controls": "stick+a",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "chars",
+        "tir",
+        "obus",
+        "bonus"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "42009-a636dbc0"
+  },
+  "coffres-maudits": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "coffres-maudits",
+      "title": "Coffres Maudits",
+      "tagline": "Ouvre les coffres, fuis le crâne et encaisse avant de tout perdre",
+      "controls": "abcd",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 240,
+      "genre": "hasard",
+      "genres": [
+        "hasard",
+        "bluff"
+      ],
+      "tags": [
+        "tresor",
+        "caveau",
+        "gemmes",
+        "complice"
+      ],
+      "mode": "turns",
+      "turnSeconds": 6,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "24569-a684173f"
+  },
+  "colonnes-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "colonnes-neon",
+      "title": "Colonnes Néon",
+      "tagline": "Aligne trois jetons de ta couleur pour les faire éclater",
+      "controls": "lr+a",
+      "players": {
+        "min": 2,
+        "max": 4
+      },
+      "duration": 120,
+      "genre": "strategie",
+      "genres": [
+        "strategie"
+      ],
+      "tags": [
+        "jetons",
+        "alignement",
+        "cascades",
+        "plateau"
+      ],
+      "mode": "turns",
+      "turnSeconds": 8,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "25662-5da3ea68"
+  },
+  "degaine": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "degaine",
+      "title": "Dégaine !",
+      "tagline": "Attends le signal et tire le premier, sans te faire avoir par les leurres",
+      "controls": "tap",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe",
+        "arene"
+      ],
+      "tags": [
+        "western",
+        "duel",
+        "cactus",
+        "pistolet-a-eau",
+        "leurres"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "desert",
+      "music": "tension"
+    },
+    "mark": "31096-244e8308"
+  },
+  "envol-royal": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "envol-royal",
+      "title": "Envol Royal",
+      "tagline": "Tape pour battre des ailes et sois le dernier oiseau en vol",
+      "controls": "tap",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe",
+        "arene"
+      ],
+      "tags": [
+        "oiseaux",
+        "battle-royale",
+        "fantomes",
+        "record",
+        "un-bouton"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "survival",
+      "goal": "versus",
+      "style": "synthwave",
+      "music": "arcade"
+    },
+    "mark": "36678-1f9c173e"
+  },
+  "equipage-panique": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "equipage-panique",
+      "title": "Équipage Paniqué",
+      "tagline": "Crie les ordres de ton écran avant que la coque lâche",
+      "controls": "abcd",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 240,
+      "genre": "cooperation",
+      "genres": [
+        "cooperation",
+        "reflexe"
+      ],
+      "tags": [
+        "vaisseau",
+        "cris",
+        "ordres",
+        "panique",
+        "record"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": true,
+      "format": "survival",
+      "goal": "coop",
+      "style": "cosmos",
+      "music": "arcade"
+    },
+    "mark": "40593-560131e3"
+  },
+  "escalier-express": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "escalier-express",
+      "title": "Escalier Express",
+      "tagline": "Ramasse tes briques et bâtis ton escalier plus vite que les autres",
+      "controls": "stick",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "course",
+      "genres": [
+        "course",
+        "arene"
+      ],
+      "tags": [
+        "briques",
+        "escalier",
+        "chantier",
+        "bousculade"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "course"
+    },
+    "mark": "40825-662f66d3"
+  },
+  "evasion-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "evasion-neon",
+      "title": "Évasion Néon",
+      "tagline": "Passe les quatre niveaux avec ta bande : tout le monde doit sortir",
+      "controls": "lr+a",
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": 600,
+      "genre": "cooperation",
+      "genres": [
+        "cooperation",
+        "course"
+      ],
+      "tags": [
+        "plateforme",
+        "aventure",
+        "evasion",
+        "pieces",
+        "niveaux"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "adventure",
+      "goal": "coop",
+      "style": "synthwave",
+      "music": "aventure"
+    },
+    "mark": "33555-1629588"
+  },
+  "fabrique-a-memes": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "fabrique-a-memes",
+      "title": "Fabrique à Mèmes",
+      "tagline": "Légende une image absurde et fais rire tes amis pour gagner leurs votes",
+      "controls": "lr+a",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": 300,
+      "genre": "libre",
+      "genres": [
+        "libre"
+      ],
+      "tags": [
+        "memes",
+        "humour",
+        "ecriture",
+        "vote"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "fete"
+    },
+    "mark": "30679-4216834"
+  },
+  "foot-ressort": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "foot-ressort",
+      "title": "Foot Ressort",
+      "tagline": "Saute sur ton ressort et marque dans la cage d'en face",
+      "controls": "tap",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "sport",
+      "genres": [
+        "sport",
+        "reflexe"
+      ],
+      "tags": [
+        "foot",
+        "ressort",
+        "equipes",
+        "physique",
+        "stade"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "fete"
+    },
+    "mark": "41727-eab3cf3f"
+  },
+  "foule-folle": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "foule-folle",
+      "title": "Foule Folle",
+      "tagline": "Fais grossir ta foule et avale celles de tes amis",
+      "controls": "stick",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "foule",
+        "portes",
+        "badauds",
+        "megaphone",
+        "fete"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "fete"
+    },
+    "mark": "35823-7752b2ea"
+  },
+  "gloutons-du-dedale": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "gloutons-du-dedale",
+      "title": "Gloutons du Dédale",
+      "tagline": "Croque les graines du potager et pimente-toi pour chasser les gardiens",
+      "controls": "dpad",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 100,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "labyrinthe",
+        "potager",
+        "poursuite",
+        "piment",
+        "graines"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "jungle",
+      "music": "aucune"
+    },
+    "mark": "33667-3dde511c"
+  },
+  "gouffre-glouton": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "gouffre-glouton",
+      "title": "Gouffre Glouton",
+      "tagline": "Avale la ville et les gouffres plus petits que le tien",
+      "controls": "stick",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "strategie"
+      ],
+      "tags": [
+        "gouffre",
+        "ville",
+        "croissance",
+        "glouton"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "arcade"
+    },
+    "mark": "39531-c8951d4d"
+  },
+  "gros-bobards": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "gros-bobards",
+      "title": "Gros Bobards",
+      "tagline": "Invente des bobards crédibles, piège tes amis et démasque la vraie réponse",
+      "controls": "lr+a",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": 300,
+      "genre": "bluff",
+      "genres": [
+        "bluff",
+        "libre"
+      ],
+      "tags": [
+        "quiz",
+        "mensonge",
+        "ecriture",
+        "vote",
+        "culture"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "papier",
+      "music": "mystere"
+    },
+    "mark": "37386-d9e46d62"
+  },
+  "ile-en-panique": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "ile-en-panique",
+      "title": "Île en Panique",
+      "tagline": "Survis aux catastrophes de l'île et pousse les autres dedans",
+      "controls": "stick",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe",
+        "hasard",
+        "arene"
+      ],
+      "tags": [
+        "ile",
+        "catastrophes",
+        "survie",
+        "esquive",
+        "crabes"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "jungle",
+      "music": "plage"
+    },
+    "mark": "55479-33808ff8"
+  },
+  "lave-montante": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "lave-montante",
+      "title": "Lave Montante",
+      "tagline": "Grimpe plus vite que la lave et monte le plus haut",
+      "controls": "lr+a",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 150,
+      "genre": "course",
+      "genres": [
+        "course",
+        "reflexe",
+        "arene"
+      ],
+      "tags": [
+        "lave",
+        "tour",
+        "plateformes",
+        "escalade",
+        "volcan"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "survival",
+      "goal": "versus",
+      "style": "neon",
+      "music": "tension"
+    },
+    "mark": "44229-5435653"
+  },
+  "le-colosse": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "le-colosse",
+      "title": "Le Colosse",
+      "tagline": "Abats le colosse avec ta bande avant qu’il ne vous écrase tous",
+      "controls": "stick+a",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 150,
+      "genre": "cooperation",
+      "genres": [
+        "cooperation",
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "boss",
+        "tir",
+        "esquive",
+        "geant"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "coop",
+      "style": "neon",
+      "music": "epique"
+    },
+    "mark": "27847-4adb49c5"
+  },
+  "menteur-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 6,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "menteur-neon",
+      "title": "Menteur Néon",
+      "tagline": "Annonce ta carte secrète, mens ou démasque les menteurs",
+      "controls": "abcd",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": 180,
+      "genre": "bluff",
+      "genres": [
+        "bluff",
+        "strategie"
+      ],
+      "tags": [
+        "cartes",
+        "mensonge",
+        "deduction"
+      ],
+      "mode": "mixed",
+      "turnSeconds": 10,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "27846-a460a402"
+  },
+  "micro-folies": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "micro-folies",
+      "title": "Micro Folies",
+      "tagline": "Réussis un max de défis éclair, de plus en plus vite",
+      "controls": "stick+a",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 85,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe",
+        "libre"
+      ],
+      "tags": [
+        "micro-defis",
+        "chaos",
+        "cabaret",
+        "eclair",
+        "fete"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "papier",
+      "music": "fete"
+    },
+    "mark": "64540-bea57a4b"
+  },
+  "minorite-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 6,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "minorite-neon",
+      "title": "Minorité Néon",
+      "tagline": "Annonce une couleur, bluffe, puis sois seul sur la tienne",
+      "controls": "abcd",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": 150,
+      "genre": "bluff",
+      "genres": [
+        "bluff",
+        "strategie"
+      ],
+      "tags": [
+        "minorite",
+        "couleurs",
+        "annonces"
+      ],
+      "mode": "mixed",
+      "turnSeconds": 5,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "25127-6af2a3b5"
+  },
+  "mot-sur-le-front": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "mot-sur-le-front",
+      "title": "Mot sur le Front",
+      "tagline": "Devine le mot que tous voient sauf toi, avant la fin du sablier",
+      "controls": "ab",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": 300,
+      "genre": "libre",
+      "genres": [
+        "libre",
+        "cooperation"
+      ],
+      "tags": [
+        "mots",
+        "mime",
+        "devinette",
+        "soiree",
+        "parole"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "fete"
+    },
+    "mark": "31664-87fbfe09"
+  },
+  "neon-boum": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "neon-boum",
+      "title": "Néon Boum",
+      "tagline": "Fais sauter tes amis à la bombe et rafle les bonus",
+      "controls": "dpad+a",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "strategie"
+      ],
+      "tags": [
+        "bombes",
+        "explosions",
+        "labyrinthe",
+        "bonus"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "44033-c9012e9"
+  },
+  "paires-eclair": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "paires-eclair",
+      "title": "Paires Éclair",
+      "tagline": "Retourne deux cartes : trouve les paires, rejoue et rafle les paires dorées",
+      "controls": "dpad+a",
+      "players": {
+        "min": 2,
+        "max": 6
+      },
+      "duration": 120,
+      "genre": "memoire",
+      "genres": [
+        "memoire",
+        "hasard"
+      ],
+      "tags": [
+        "cartes",
+        "paires",
+        "series",
+        "indices"
+      ],
+      "mode": "turns",
+      "turnSeconds": 8,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "27222-b63df085"
+  },
+  "patate-chaude": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "patate-chaude",
+      "title": "Patate Chaude",
+      "tagline": "Refile la patate avant qu'elle saute, mais garde-la assez pour marquer",
+      "controls": "stick+a",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "hasard"
+      ],
+      "tags": [
+        "patate",
+        "explosion",
+        "passe",
+        "surprise",
+        "fete"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "28980-16101e51"
+  },
+  "petanque-cosmique": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "petanque-cosmique",
+      "title": "Pétanque Cosmique",
+      "tagline": "Courbe ta boule entre les planètes et colle-la au but",
+      "controls": "dpad+a",
+      "players": {
+        "min": 2,
+        "max": 6
+      },
+      "duration": 240,
+      "genre": "sport",
+      "genres": [
+        "sport",
+        "strategie"
+      ],
+      "tags": [
+        "petanque",
+        "espace",
+        "gravite",
+        "planetes",
+        "boules"
+      ],
+      "mode": "turns",
+      "turnSeconds": 10,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "29060-dbc3a595"
+  },
+  "pioche-piegee": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 4,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "pioche-piegee",
+      "title": "Pioche Piégée",
+      "tagline": "Pioche sans tomber sur la dynamite et reste le dernier mineur debout",
+      "controls": "dpad+a",
+      "players": {
+        "min": 2,
+        "max": 6
+      },
+      "duration": 150,
+      "genre": "hasard",
+      "genres": [
+        "hasard",
+        "bluff",
+        "strategie"
+      ],
+      "tags": [
+        "cartes",
+        "dynamite",
+        "mine",
+        "fantomes"
+      ],
+      "mode": "turns",
+      "turnSeconds": 10,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "tension"
+    },
+    "mark": "46694-b3da9059"
+  },
+  "plein-gaz": {
+    "shots": 4,
+    "w": 640,
+    "h": 360,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 640,
+      "h": 360
+    },
+    "card": {
+      "slug": "plein-gaz",
+      "title": "Plein Gaz",
+      "tagline": "Un virage de trop, et tout bascule",
+      "controls": "stick+ab",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 130,
+      "genre": "course",
+      "genres": [
+        "course",
+        "arene"
+      ],
+      "tags": [
+        "voitures",
+        "route",
+        "chocs",
+        "derapage",
+        "vue-du-dessus"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune",
+      "variants": [
+        {
+          "id": "battle",
+          "label": "Course",
+          "mode": "realtime",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          },
+          "tagline": "Un virage de trop, et tout bascule"
+        },
+        {
+          "id": "tours",
+          "label": "Au tracé",
+          "mode": "mixed",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          },
+          "tagline": "Trace ton coup, tout roule ensemble"
+        },
+        {
+          "id": "aventure",
+          "label": "Aventure",
+          "mode": "realtime",
+          "format": "adventure",
+          "goal": "coop",
+          "players": {
+            "min": 1,
+            "max": 8
+          },
+          "tagline": "Un contrat, une horloge, une équipe"
+        }
+      ],
+      "save": true,
+      "grades": {
+        "max": 10
+      },
+      "account": {
+        "record": "Meilleur contrat"
+      },
+      "render": "flat",
+      "theme": {
+        "font": {
+          "title": "signal",
+          "text": "systeme"
+        },
+        "colors": {
+          "bg": "#190d1c",
+          "panel": "#402347",
+          "ink": "#fff1dc",
+          "muted": "#bda3b4",
+          "accent": "#ffb53a",
+          "accent2": "#ff6a2b",
+          "good": "#5fe08e",
+          "bad": "#ff3d2e"
+        },
+        "radius": 1,
+        "border": 0,
+        "trait": false,
+        "players": [
+          "#1dd7a8",
+          "#e79fc7",
+          "#007fff",
+          "#fff164",
+          "#e63d33",
+          "#b6a3ff",
+          "#cc47ac",
+          "#afe9ff",
+          "#f08d0e",
+          "#8ebc6c"
+        ],
+        "sides": [
+          "#ffb53a",
+          "#39b8c9"
+        ]
+      }
+    },
+    "art": {
+      "cover": "plein-gaz/art/cover.png",
+      "mode:battle": "plein-gaz/art/mode-battle.png",
+      "mode:tours": "plein-gaz/art/mode-tours.png",
+      "mode:aventure": "plein-gaz/art/mode-aventure.png",
+      "tip:0": "plein-gaz/art/tip-0.png",
+      "tip:1": "plein-gaz/art/tip-1.png",
+      "opt:circuit": "plein-gaz/art/opt-circuit.png",
+      "opt:circuit=anneau": "plein-gaz/art/opt-circuit_anneau.png",
+      "opt:circuit=tremplin": "plein-gaz/art/opt-circuit_tremplin.png",
+      "opt:circuit=epingles": "plein-gaz/art/opt-circuit_epingles.png",
+      "opt:circuit=digue": "plein-gaz/art/opt-circuit_digue.png",
+      "opt:circuit=carriere": "plein-gaz/art/opt-circuit_carriere.png",
+      "opt:route": "plein-gaz/art/opt-route.png",
+      "opt:route=intacte": "plein-gaz/art/opt-route_intacte.png",
+      "opt:route=use": "plein-gaz/art/opt-route_use.png",
+      "opt:route=ruine": "plein-gaz/art/opt-route_ruine.png",
+      "opt:caisses": "plein-gaz/art/opt-caisses.png",
+      "opt:caisses=rares": "plein-gaz/art/opt-caisses_rares.png",
+      "opt:caisses=normal": "plein-gaz/art/opt-caisses_normal.png",
+      "opt:caisses=beaucoup": "plein-gaz/art/opt-caisses_beaucoup.png",
+      "opt:pieces": "plein-gaz/art/opt-pieces.png",
+      "opt:pieces=moteur": "plein-gaz/art/opt-pieces_moteur.png",
+      "opt:pieces=pneus": "plein-gaz/art/opt-pieces_pneus.png",
+      "opt:pieces=parechocs": "plein-gaz/art/opt-pieces_parechocs.png",
+      "opt:pieces=reservoir": "plein-gaz/art/opt-pieces_reservoir.png",
+      "opt:objets": "plein-gaz/art/opt-objets.png",
+      "opt:objets=huile": "plein-gaz/art/opt-objets_huile.png",
+      "opt:objets=grappin": "plein-gaz/art/opt-objets_grappin.png",
+      "opt:objets=mine": "plein-gaz/art/opt-objets_mine.png",
+      "opt:objets=boulet": "plein-gaz/art/opt-objets_boulet.png",
+      "opt:objets=nitro": "plein-gaz/art/opt-objets_nitro.png",
+      "opt:objets=verins": "plein-gaz/art/opt-objets_verins.png",
+      "opt:duree": "plein-gaz/art/opt-duree.png",
+      "opt:duree=courte": "plein-gaz/art/opt-duree_courte.png",
+      "opt:duree=normale": "plein-gaz/art/opt-duree_normale.png",
+      "opt:duree=longue": "plein-gaz/art/opt-duree_longue.png",
+      "opt:contact": "plein-gaz/art/opt-contact.png",
+      "opt:contact=traverse": "plein-gaz/art/opt-contact_traverse.png",
+      "opt:contact=pousse": "plein-gaz/art/opt-contact_pousse.png",
+      "opt:contact=percute": "plein-gaz/art/opt-contact_percute.png",
+      "opt:casse": "plein-gaz/art/opt-casse.png",
+      "opt:casse=rien": "plein-gaz/art/opt-casse_rien.png",
+      "opt:casse=une": "plein-gaz/art/opt-casse_une.png",
+      "opt:casse=deux": "plein-gaz/art/opt-casse_deux.png",
+      "opt:dernier": "plein-gaz/art/opt-dernier.png",
+      "opt:dernier=continue": "plein-gaz/art/opt-dernier_continue.png",
+      "opt:dernier=saute": "plein-gaz/art/opt-dernier_saute.png",
+      "opt:moteur": "plein-gaz/art/opt-moteur.png",
+      "opt:moteur=0": "plein-gaz/art/opt-moteur_0.png",
+      "opt:moteur=1": "plein-gaz/art/opt-moteur_1.png",
+      "opt:moteur=2": "plein-gaz/art/opt-moteur_2.png",
+      "opt:moteur=3": "plein-gaz/art/opt-moteur_3.png",
+      "opt:pneus": "plein-gaz/art/opt-pneus.png",
+      "opt:pneus=0": "plein-gaz/art/opt-pneus_0.png",
+      "opt:pneus=1": "plein-gaz/art/opt-pneus_1.png",
+      "opt:pneus=2": "plein-gaz/art/opt-pneus_2.png",
+      "opt:pneus=3": "plein-gaz/art/opt-pneus_3.png",
+      "opt:parechocs": "plein-gaz/art/opt-parechocs.png",
+      "opt:parechocs=0": "plein-gaz/art/opt-parechocs_0.png",
+      "opt:parechocs=1": "plein-gaz/art/opt-parechocs_1.png",
+      "opt:parechocs=2": "plein-gaz/art/opt-parechocs_2.png",
+      "opt:parechocs=3": "plein-gaz/art/opt-parechocs_3.png",
+      "opt:reservoir": "plein-gaz/art/opt-reservoir.png",
+      "opt:reservoir=0": "plein-gaz/art/opt-reservoir_0.png",
+      "opt:reservoir=1": "plein-gaz/art/opt-reservoir_1.png",
+      "opt:reservoir=2": "plein-gaz/art/opt-reservoir_2.png",
+      "opt:reservoir=3": "plein-gaz/art/opt-reservoir_3.png",
+      "opt:chrono": "plein-gaz/art/opt-chrono.png",
+      "opt:chrono=4": "plein-gaz/art/opt-chrono_4.png",
+      "opt:chrono=8": "plein-gaz/art/opt-chrono_8.png",
+      "opt:chrono=12": "plein-gaz/art/opt-chrono_12.png",
+      "opt:chrono=16": "plein-gaz/art/opt-chrono_16.png",
+      "opt:chrono=20": "plein-gaz/art/opt-chrono_20.png",
+      "opt:chrono=24": "plein-gaz/art/opt-chrono_24.png",
+      "opt:chrono=28": "plein-gaz/art/opt-chrono_28.png",
+      "opt:contrat": "plein-gaz/art/opt-contrat.png",
+      "opt:contrat=1": "plein-gaz/art/opt-contrat_1.png",
+      "opt:contrat=2": "plein-gaz/art/opt-contrat_2.png",
+      "opt:contrat=3": "plein-gaz/art/opt-contrat_3.png",
+      "opt:contrat=4": "plein-gaz/art/opt-contrat_4.png",
+      "opt:contrat=5": "plein-gaz/art/opt-contrat_5.png",
+      "opt:contrat=6": "plein-gaz/art/opt-contrat_6.png",
+      "opt:contrat=7": "plein-gaz/art/opt-contrat_7.png",
+      "opt:contrat=8": "plein-gaz/art/opt-contrat_8.png",
+      "opt:contrat=9": "plein-gaz/art/opt-contrat_9.png",
+      "opt:contrat=10": "plein-gaz/art/opt-contrat_10.png",
+      "opt:contrat=11": "plein-gaz/art/opt-contrat_11.png",
+      "opt:contrat=12": "plein-gaz/art/opt-contrat_12.png",
+      "opt:contrat=13": "plein-gaz/art/opt-contrat_13.png",
+      "opt:contrat=14": "plein-gaz/art/opt-contrat_14.png",
+      "opt:contrat=15": "plein-gaz/art/opt-contrat_15.png",
+      "opt:contrat=16": "plein-gaz/art/opt-contrat_16.png",
+      "opt:contrat=17": "plein-gaz/art/opt-contrat_17.png",
+      "opt:contrat=18": "plein-gaz/art/opt-contrat_18.png",
+      "opt:contrat=19": "plein-gaz/art/opt-contrat_19.png",
+      "opt:contrat=20": "plein-gaz/art/opt-contrat_20.png",
+      "opt:contrat=21": "plein-gaz/art/opt-contrat_21.png",
+      "opt:contrat=22": "plein-gaz/art/opt-contrat_22.png",
+      "opt:contrat=23": "plein-gaz/art/opt-contrat_23.png",
+      "opt:contrat=24": "plein-gaz/art/opt-contrat_24.png",
+      "opt:difficulte": "plein-gaz/art/opt-difficulte.png",
+      "opt:difficulte=facile": "plein-gaz/art/opt-difficulte_facile.png",
+      "opt:difficulte=normale": "plein-gaz/art/opt-difficulte_normale.png",
+      "opt:difficulte=dure": "plein-gaz/art/opt-difficulte_dure.png",
+      "opt:difficulte=terrible": "plein-gaz/art/opt-difficulte_terrible.png",
+      "item:moteur": "plein-gaz/art/item-moteur.png",
+      "item:pneus": "plein-gaz/art/item-pneus.png",
+      "item:parechocs": "plein-gaz/art/item-parechocs.png",
+      "item:reservoir": "plein-gaz/art/item-reservoir.png",
+      "item:huile": "plein-gaz/art/item-huile.png",
+      "item:grappin": "plein-gaz/art/item-grappin.png",
+      "item:mine": "plein-gaz/art/item-mine.png",
+      "item:boulet": "plein-gaz/art/item-boulet.png",
+      "item:nitro": "plein-gaz/art/item-nitro.png",
+      "item:verins": "plein-gaz/art/item-verins.png",
+      "item:caisse": "plein-gaz/art/item-caisse.png",
+      "item:malle": "plein-gaz/art/item-malle.png",
+      "item:trou": "plein-gaz/art/item-trou.png",
+      "item:eau": "plein-gaz/art/item-eau.png",
+      "item:saut": "plein-gaz/art/item-saut.png",
+      "item:derapage": "plein-gaz/art/item-derapage.png",
+      "item:raccourci": "plein-gaz/art/item-raccourci.png",
+      "item:aspiration": "plein-gaz/art/item-aspiration.png",
+      "item:glissiere": "plein-gaz/art/item-glissiere.png",
+      "item:horloge": "plein-gaz/art/item-horloge.png",
+      "item:colis": "plein-gaz/art/item-colis.png",
+      "item:balise": "plein-gaz/art/item-balise.png",
+      "item:mur": "plein-gaz/art/item-mur.png",
+      "item:epave": "plein-gaz/art/item-epave.png",
+      "item:camion": "plein-gaz/art/item-camion.png",
+      "item:plaque": "plein-gaz/art/item-plaque.png",
+      "item:vigile": "plein-gaz/art/item-vigile.png",
+      "item:depanneuse": "plein-gaz/art/item-depanneuse.png",
+      "item:belier": "plein-gaz/art/item-belier.png",
+      "item:herse": "plein-gaz/art/item-herse.png",
+      "item:guetteur": "plein-gaz/art/item-guetteur.png",
+      "item:citerne": "plein-gaz/art/item-citerne.png",
+      "item:verrou": "plein-gaz/art/item-verrou.png",
+      "item:chasseur": "plein-gaz/art/item-chasseur.png",
+      "signe:huissier": "plein-gaz/art/signe-huissier.png",
+      "signe:broyeuse": "plein-gaz/art/signe-broyeuse.png",
+      "signe:lame": "plein-gaz/art/signe-lame.png",
+      "signe:collecteur": "plein-gaz/art/signe-collecteur.png",
+      "signe:place": "plein-gaz/art/signe-place.png",
+      "signe:tour": "plein-gaz/art/signe-tour.png",
+      "signe:dernier": "plein-gaz/art/signe-dernier.png",
+      "signe:arrivee": "plein-gaz/art/signe-arrivee.png",
+      "signe:ferme": "plein-gaz/art/signe-ferme.png",
+      "signe:explose": "plein-gaz/art/signe-explose.png",
+      "signe:trace": "plein-gaz/art/signe-trace.png",
+      "signe:fini": "plein-gaz/art/signe-fini.png",
+      "signe:essai": "plein-gaz/art/signe-essai.png",
+      "signe:elan": "plein-gaz/art/signe-elan.png",
+      "opt:rapidite": "plein-gaz/art/opt-rapidite.png",
+      "opt:rapidite=1": "plein-gaz/art/opt-rapidite_1.png",
+      "opt:rapidite=2": "plein-gaz/art/opt-rapidite_2.png",
+      "opt:rapidite=3": "plein-gaz/art/opt-rapidite_3.png",
+      "opt:rapidite=4": "plein-gaz/art/opt-rapidite_4.png",
+      "opt:rapidite=5": "plein-gaz/art/opt-rapidite_5.png"
+    },
+    "hints": {
+      "circuit": {
+        "anneau": "Large et rapide, pour commencer",
+        "tremplin": "Un saut au-dessus de la route",
+        "epingles": "Des virages serrés, presque sans répit",
+        "digue": "De l'eau presque tout du long",
+        "carriere": "Large, avec des rocs au milieu"
+      },
+      "route": {
+        "intacte": "Ni trou, ni glissière qui cède",
+        "use": "Mines et gros chocs la creusent",
+        "ruine": "Des trous dès le départ"
+      },
+      "caisses": {
+        "rares": "Deux par rangée",
+        "normal": "Trois par rangée",
+        "beaucoup": "Quatre par rangée"
+      },
+      "pieces": {
+        "moteur": "Plus vite en ligne droite",
+        "pneus": "Tourne plus serré, glisse moins",
+        "parechocs": "Encaisse des chocs plus forts",
+        "reservoir": "Turbos et Nitro plus longs"
+      },
+      "objets": {
+        "huile": "Fait glisser celui qui suit",
+        "grappin": "Freine celui de devant",
+        "mine": "Explose sous qui roule dessus",
+        "boulet": "Cogne tout autour de toi",
+        "nitro": "Fonce droit devant",
+        "verins": "Saute par-dessus les autres"
+      },
+      "duree": {
+        "courte": "Vite réglée",
+        "normale": "Le temps de se monter",
+        "longue": "Le temps de tout reperdre"
+      },
+      "contact": {
+        "traverse": "Seuls les objets te touchent",
+        "pousse": "Seul un gros choc coûte",
+        "percute": "Un petit choc coûte déjà"
+      },
+      "difficulte": {
+        "facile": "Plus de temps, moins de machines",
+        "normale": "Le compte est juste",
+        "dure": "Moins de temps, machines plus vives",
+        "terrible": "Peu de temps, plus de machines"
+      },
+      "casse": {
+        "rien": "Aucune pièce ne tombe",
+        "une": "La dernière posée",
+        "deux": "Les deux dernières posées"
+      },
+      "dernier": {
+        "continue": "Personne ne sort en route",
+        "saute": "Le seul qui reste gagne"
+      }
+    },
+    "items": {
+      "base": [
+        {
+          "art": "item:caisse",
+          "name": "Caisse",
+          "says": "Carrée : une pièce. Ronde : un objet",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:malle",
+          "name": "Pièce tombée",
+          "says": "Un gros choc en fait tomber une. À qui la prend",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:moteur",
+          "name": "Moteur",
+          "says": "5 % plus vite. Trois au plus, six pièces en tout",
+          "kind": "bonus",
+          "group": "Pièces d'engin"
+        },
+        {
+          "art": "item:pneus",
+          "name": "Pneus",
+          "says": "Tourne plus serré, glisse moins",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:parechocs",
+          "name": "Pare-chocs",
+          "says": "Encaisse des chocs plus forts",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:reservoir",
+          "name": "Réservoir",
+          "says": "Turbos et Nitro plus longs",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:huile",
+          "name": "Huile",
+          "says": "Qui roule dedans glisse",
+          "kind": "sort",
+          "group": "Objets"
+        },
+        {
+          "art": "item:grappin",
+          "name": "Grappin",
+          "says": "Freine celui de devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:mine",
+          "name": "Mine",
+          "says": "Explose sous qui roule dessus, ton équipe aussi",
+          "kind": "sort"
+        },
+        {
+          "art": "item:boulet",
+          "name": "Boulet",
+          "says": "Tourne autour de toi et cogne",
+          "kind": "sort"
+        },
+        {
+          "art": "item:nitro",
+          "name": "Nitro",
+          "says": "Fonce droit devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:verins",
+          "name": "Vérins",
+          "says": "Saute. Écrase à la retombée",
+          "kind": "sort"
+        },
+        {
+          "art": "item:derapage",
+          "name": "Dérapage",
+          "says": "Relâche en sortie : un turbo part",
+          "kind": "role",
+          "group": "Conduite"
+        },
+        {
+          "art": "item:aspiration",
+          "name": "Aspiration",
+          "says": "Derrière un autre, dans son axe : 18 % plus vite",
+          "kind": "role"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Raccourci",
+          "says": "Plus court, mais très étroit",
+          "kind": "sol",
+          "group": "La route"
+        },
+        {
+          "art": "item:saut",
+          "name": "Saut",
+          "says": "Prends-le vite, sinon tu tombes",
+          "kind": "sol"
+        },
+        {
+          "art": "item:trou",
+          "name": "Trou",
+          "says": "Te ralentit. Coupe le dérapage",
+          "kind": "sol"
+        },
+        {
+          "art": "item:glissiere",
+          "name": "Glissière",
+          "says": "Cède aux gros chocs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:eau",
+          "name": "Eau",
+          "says": "Tu tombes, et reviens à mi-vitesse",
+          "kind": "sol"
+        }
+      ],
+      "battle": [
+        {
+          "art": "item:caisse",
+          "name": "Caisse",
+          "says": "Carrée : une pièce. Ronde : un objet",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:malle",
+          "name": "Pièce tombée",
+          "says": "Un gros choc en fait tomber une. À qui la prend",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:moteur",
+          "name": "Moteur",
+          "says": "5 % plus vite. Trois au plus, six pièces en tout",
+          "kind": "bonus",
+          "group": "Pièces d'engin"
+        },
+        {
+          "art": "item:pneus",
+          "name": "Pneus",
+          "says": "Tourne plus serré, glisse moins",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:parechocs",
+          "name": "Pare-chocs",
+          "says": "Encaisse des chocs plus forts",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:reservoir",
+          "name": "Réservoir",
+          "says": "Turbos et Nitro plus longs",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:huile",
+          "name": "Huile",
+          "says": "Qui roule dedans glisse",
+          "kind": "sort",
+          "group": "Objets"
+        },
+        {
+          "art": "item:grappin",
+          "name": "Grappin",
+          "says": "Freine celui de devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:mine",
+          "name": "Mine",
+          "says": "Explose sous qui roule dessus, ton équipe aussi",
+          "kind": "sort"
+        },
+        {
+          "art": "item:boulet",
+          "name": "Boulet",
+          "says": "Tourne autour de toi et cogne",
+          "kind": "sort"
+        },
+        {
+          "art": "item:nitro",
+          "name": "Nitro",
+          "says": "Fonce droit devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:verins",
+          "name": "Vérins",
+          "says": "Saute. Écrase à la retombée",
+          "kind": "sort"
+        },
+        {
+          "art": "item:derapage",
+          "name": "Dérapage",
+          "says": "Relâche en sortie : un turbo part",
+          "kind": "role",
+          "group": "Conduite"
+        },
+        {
+          "art": "item:aspiration",
+          "name": "Aspiration",
+          "says": "Derrière un autre, dans son axe : 18 % plus vite",
+          "kind": "role"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Raccourci",
+          "says": "Plus court, mais très étroit",
+          "kind": "sol",
+          "group": "La route"
+        },
+        {
+          "art": "item:saut",
+          "name": "Saut",
+          "says": "Prends-le vite, sinon tu tombes",
+          "kind": "sol"
+        },
+        {
+          "art": "item:trou",
+          "name": "Trou",
+          "says": "Te ralentit. Coupe le dérapage",
+          "kind": "sol"
+        },
+        {
+          "art": "item:glissiere",
+          "name": "Glissière",
+          "says": "Cède aux gros chocs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:eau",
+          "name": "Eau",
+          "says": "Tu tombes, et reviens à mi-vitesse",
+          "kind": "sol"
+        }
+      ],
+      "tours": [
+        {
+          "art": "item:caisse",
+          "name": "Caisse",
+          "says": "Carrée : une pièce. Ronde : un objet",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:malle",
+          "name": "Pièce tombée",
+          "says": "Au premier qui passe. Reste deux coups",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:moteur",
+          "name": "Moteur",
+          "says": "Une case d'élan en plus",
+          "kind": "bonus",
+          "group": "Pièces d'engin"
+        },
+        {
+          "art": "item:pneus",
+          "name": "Pneus",
+          "says": "Deux arrivées de plus sur les côtés",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:parechocs",
+          "name": "Pare-chocs",
+          "says": "Encaisse des chocs plus forts",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:reservoir",
+          "name": "Réservoir",
+          "says": "Le turbo dure un coup de plus",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:huile",
+          "name": "Huile",
+          "says": "Qui roule dedans glisse",
+          "kind": "sort",
+          "group": "Objets"
+        },
+        {
+          "art": "item:grappin",
+          "name": "Grappin",
+          "says": "Freine celui de devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:mine",
+          "name": "Mine",
+          "says": "Explose sous qui roule dessus, ton équipe aussi",
+          "kind": "sort"
+        },
+        {
+          "art": "item:boulet",
+          "name": "Boulet",
+          "says": "Tourne autour de toi et cogne",
+          "kind": "sort"
+        },
+        {
+          "art": "item:nitro",
+          "name": "Nitro",
+          "says": "Fonce droit devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:verins",
+          "name": "Vérins",
+          "says": "Saute. Écrase à la retombée",
+          "kind": "sort"
+        },
+        {
+          "art": "item:derapage",
+          "name": "Dérapage",
+          "says": "Deux cases de travers : un turbo au coup suivant",
+          "kind": "role",
+          "group": "Conduite"
+        },
+        {
+          "art": "item:raccourci",
+          "name": "Raccourci",
+          "says": "Plus court, mais très étroit",
+          "kind": "sol",
+          "group": "La route"
+        },
+        {
+          "art": "item:saut",
+          "name": "Saut",
+          "says": "Prends-le vite, sinon tu tombes",
+          "kind": "sol"
+        },
+        {
+          "art": "item:trou",
+          "name": "Trou",
+          "says": "Te ralentit. Coupe le dérapage",
+          "kind": "sol"
+        },
+        {
+          "art": "item:glissiere",
+          "name": "Glissière",
+          "says": "Cède aux gros chocs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:eau",
+          "name": "Eau",
+          "says": "Tu tombes, et repars à l'arrêt",
+          "kind": "sol"
+        }
+      ],
+      "aventure": [
+        {
+          "art": "item:horloge",
+          "name": "Horloge",
+          "says": "Pour tous. Un coup reçu : 4 s de moins",
+          "kind": "sol"
+        },
+        {
+          "art": "item:moteur",
+          "name": "Moteur, réservoir",
+          "says": "Plus de vitesse, des turbos plus longs",
+          "kind": "bonus",
+          "group": "Pièces d'engin"
+        },
+        {
+          "art": "item:pneus",
+          "name": "Pneus, pare-chocs",
+          "says": "Virages plus serrés, chocs mieux encaissés",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:caisse",
+          "name": "Caisse",
+          "says": "Carrée : une pièce. Ronde : un objet",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:huile",
+          "name": "Huile",
+          "says": "Fait glisser la machine derrière toi",
+          "kind": "sort",
+          "group": "Objets"
+        },
+        {
+          "art": "item:grappin",
+          "name": "Grappin",
+          "says": "Freine une machine, tire un engin",
+          "kind": "sort"
+        },
+        {
+          "art": "item:mine",
+          "name": "Mine",
+          "says": "Explose sous qui roule dessus",
+          "kind": "sort"
+        },
+        {
+          "art": "item:boulet",
+          "name": "Boulet",
+          "says": "Tourne autour de toi et cogne",
+          "kind": "sort"
+        },
+        {
+          "art": "item:nitro",
+          "name": "Nitro",
+          "says": "Fonce droit devant",
+          "kind": "sort"
+        },
+        {
+          "art": "item:verins",
+          "name": "Vérins",
+          "says": "Saute. Écrase à la retombée",
+          "kind": "sort"
+        },
+        {
+          "art": "item:colis",
+          "name": "Colis",
+          "says": "Prends-le, dépose-le au quai",
+          "kind": "sol",
+          "group": "Contrats"
+        },
+        {
+          "art": "item:balise",
+          "name": "Balise",
+          "says": "Dérape en la frôlant",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mur",
+          "name": "Mur",
+          "says": "Prends de l'élan, puis cogne",
+          "kind": "sol"
+        },
+        {
+          "art": "item:epave",
+          "name": "Épave",
+          "says": "Pousse-la hors de la route",
+          "kind": "sol"
+        },
+        {
+          "art": "item:camion",
+          "name": "Camion",
+          "says": "Dégagez la route devant lui",
+          "kind": "sol"
+        },
+        {
+          "art": "item:plaque",
+          "name": "Plaque",
+          "says": "Reste dessus : la porte est ouverte",
+          "kind": "sol"
+        },
+        {
+          "art": "item:vigile",
+          "name": "Vigile",
+          "says": "Cogne-le de côté",
+          "kind": "malus",
+          "group": "La Régie"
+        },
+        {
+          "art": "item:depanneuse",
+          "name": "Dépanneuse",
+          "says": "Sors de la ligne, ou dérape",
+          "kind": "malus"
+        },
+        {
+          "art": "item:belier",
+          "name": "Bélier",
+          "says": "Écarte-toi, puis cogne",
+          "kind": "malus"
+        },
+        {
+          "art": "item:herse",
+          "name": "Herse",
+          "says": "Cogne-la, évite ses pointes",
+          "kind": "malus"
+        },
+        {
+          "art": "item:guetteur",
+          "name": "Guetteur",
+          "says": "Sors du rond, cogne-le au sol",
+          "kind": "malus"
+        },
+        {
+          "art": "item:citerne",
+          "name": "Citerne",
+          "says": "Cogne, puis éloigne-toi",
+          "kind": "malus"
+        },
+        {
+          "art": "item:verrou",
+          "name": "Verrou",
+          "says": "Un devant, un derrière",
+          "kind": "malus"
+        },
+        {
+          "art": "item:chasseur",
+          "name": "Chasseur",
+          "says": "Garde la corde",
+          "kind": "malus"
+        }
+      ]
+    },
+    "gold": [
+      {
+        "id": "caisse",
+        "name": "Caisse",
+        "p": 0.1,
+        "art": "item:caisse",
+        "group": "Caisses"
+      },
+      {
+        "id": "blindee",
+        "name": "Blindée",
+        "p": 0.24,
+        "art": "item:caisse",
+        "group": "Caisses"
+      },
+      {
+        "id": "coffre",
+        "name": "Coffre",
+        "p": 0.4,
+        "art": "item:caisse",
+        "group": "Caisses"
+      },
+      {
+        "id": "vigile",
+        "name": "Légères",
+        "p": 0.1,
+        "art": "item:vigile",
+        "group": "Machines"
+      },
+      {
+        "id": "depanneuse",
+        "name": "Moyennes",
+        "p": 0.13,
+        "art": "item:depanneuse",
+        "group": "Machines"
+      },
+      {
+        "id": "belier",
+        "name": "Lourdes",
+        "p": 0.16,
+        "art": "item:belier",
+        "group": "Machines"
+      },
+      {
+        "id": "boss",
+        "name": "Boss",
+        "p": 0.2,
+        "art": "signe:huissier",
+        "group": "Machines"
+      }
+    ],
+    "mark": "504484-9965b0e0"
+  },
+  "pluie-de-meteores": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "pluie-de-meteores",
+      "title": "Pluie de Météores",
+      "tagline": "Esquive la pluie de météores et ranime tes amis touchés",
+      "controls": "stick",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 300,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe",
+        "cooperation"
+      ],
+      "tags": [
+        "meteores",
+        "espace",
+        "esquive",
+        "fantomes",
+        "record"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "survival",
+      "goal": "coop",
+      "style": "cosmos",
+      "music": "tension"
+    },
+    "mark": "29381-d0d746d8"
+  },
+  "pong-party": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "pong-party",
+      "title": "Raquette Party",
+      "tagline": "Défends ton but et marque dans celui des autres : la balle accélère",
+      "controls": "lr",
+      "players": {
+        "min": 2,
+        "max": 4
+      },
+      "duration": 90,
+      "genre": "sport",
+      "genres": [
+        "sport",
+        "reflexe"
+      ],
+      "tags": [
+        "raquette",
+        "balle",
+        "neon",
+        "multi-balles"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "23909-754ad958"
+  },
+  "quiz-fusee": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "quiz-fusee",
+      "title": "Quiz Fusée",
+      "tagline": "Réponds juste et vite pour faire décoller ta fusée",
+      "controls": "abcd",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 180,
+      "genre": "libre",
+      "genres": [
+        "libre",
+        "reflexe"
+      ],
+      "tags": [
+        "quiz",
+        "culture-generale",
+        "questions",
+        "fusees",
+        "rapidite"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "cosmos",
+      "music": "fete"
+    },
+    "mark": "47524-74dace18"
+  },
+  "reflexe-couleur": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "reflexe-couleur",
+      "title": "Réflexe Couleur",
+      "tagline": "Appuie le premier sur la couleur affichée, pas sur le mot écrit",
+      "controls": "abcd",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe"
+      ],
+      "tags": [
+        "couleurs",
+        "pieges",
+        "rapidite",
+        "buzzer"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "18286-1fb53155"
+  },
+  "sac-de-noeuds": {
+    "shots": 4,
+    "w": 640,
+    "h": 360,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 640,
+      "h": 360
+    },
+    "card": {
+      "slug": "sac-de-noeuds",
+      "title": "Sac de Nœuds",
+      "tagline": "Tous en même temps. Le dernier chargé gagne",
+      "controls": "stick+ab",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 140,
+      "genre": "strategie",
+      "genres": [
+        "strategie",
+        "arene",
+        "cooperation"
+      ],
+      "tags": [
+        "electricite",
+        "troupes",
+        "reseau",
+        "ponts",
+        "equipes"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune",
+      "variants": [
+        {
+          "id": "battle",
+          "label": "Bataille",
+          "mode": "realtime",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          },
+          "tagline": "Tous en même temps. Le dernier chargé gagne"
+        },
+        {
+          "id": "tours",
+          "label": "Tour par tour",
+          "mode": "mixed",
+          "format": "round",
+          "goal": "versus",
+          "players": {
+            "min": 2,
+            "max": 8
+          },
+          "tagline": "Trois ordres. Les derniers posés se cachent"
+        },
+        {
+          "id": "aventure",
+          "label": "Aventure",
+          "mode": "realtime",
+          "format": "adventure",
+          "goal": "coop",
+          "players": {
+            "min": 1,
+            "max": 8
+          },
+          "tagline": "Une seule pile pour tous, quatre essais"
+        }
+      ],
+      "save": true,
+      "grades": {
+        "max": 10
+      },
+      "account": {
+        "record": "Meilleur niveau"
+      },
+      "render": "flat",
+      "theme": {
+        "font": {
+          "title": "signal",
+          "text": "systeme"
+        },
+        "colors": {
+          "bg": "#0a0e14",
+          "panel": "#18212b",
+          "ink": "#e8eff5",
+          "muted": "#93a3b3",
+          "accent": "#ffb02e",
+          "accent2": "#ff9a5c",
+          "good": "#5ef0a0",
+          "bad": "#ff6a4a"
+        },
+        "radius": 2,
+        "border": 1,
+        "trait": false,
+        "players": [
+          "#1dd7a8",
+          "#e79fc7",
+          "#007fff",
+          "#fff164",
+          "#e63d33",
+          "#b6a3ff",
+          "#cc47ac",
+          "#afe9ff",
+          "#f08d0e",
+          "#8ebc6c"
+        ],
+        "sides": [
+          "#ffd166",
+          "#8fe3ff"
+        ]
+      }
+    },
+    "art": {
+      "cover": "sac-de-noeuds/art/cover.png",
+      "mode:battle": "sac-de-noeuds/art/mode-battle.png",
+      "mode:tours": "sac-de-noeuds/art/mode-tours.png",
+      "mode:aventure": "sac-de-noeuds/art/mode-aventure.png",
+      "tip:0": "sac-de-noeuds/art/tip-0.png",
+      "tip:1": "sac-de-noeuds/art/tip-1.png",
+      "item:ourson": "sac-de-noeuds/art/item-ourson.png",
+      "item:herisson": "sac-de-noeuds/art/item-herisson.png",
+      "item:souriceau": "sac-de-noeuds/art/item-souriceau.png",
+      "item:belier": "sac-de-noeuds/art/item-belier.png",
+      "item:ver": "sac-de-noeuds/art/item-ver.png",
+      "item:manteau": "sac-de-noeuds/art/item-manteau.png",
+      "item:grelot": "sac-de-noeuds/art/item-grelot.png",
+      "item:de": "sac-de-noeuds/art/item-de.png",
+      "item:epingle": "sac-de-noeuds/art/item-epingle.png",
+      "item:elastique": "sac-de-noeuds/art/item-elastique.png",
+      "item:double": "sac-de-noeuds/art/item-double.png",
+      "item:noeud": "sac-de-noeuds/art/item-noeud.png",
+      "item:pelote": "sac-de-noeuds/art/item-pelote.png",
+      "item:pont": "sac-de-noeuds/art/item-pont.png",
+      "item:ciseaux": "sac-de-noeuds/art/item-ciseaux.png",
+      "item:energie": "sac-de-noeuds/art/item-energie.png",
+      "item:mini": "sac-de-noeuds/art/item-mini.png",
+      "signe:libre": "sac-de-noeuds/art/signe-libre.png",
+      "signe:endormi": "sac-de-noeuds/art/signe-endormi.png",
+      "signe:attaque": "sac-de-noeuds/art/signe-attaque.png",
+      "item:fond1": "sac-de-noeuds/art/item-fond1.png",
+      "signe:fond2": "sac-de-noeuds/art/signe-fond2.png",
+      "signe:fond3": "sac-de-noeuds/art/signe-fond3.png",
+      "signe:choisis": "sac-de-noeuds/art/signe-choisis.png",
+      "signe:essai": "sac-de-noeuds/art/signe-essai.png",
+      "signe:sauvee": "sac-de-noeuds/art/signe-sauvee.png",
+      "item:trou": "sac-de-noeuds/art/item-trou.png",
+      "signe:oeuf": "sac-de-noeuds/art/signe-oeuf.png",
+      "item:triangle": "sac-de-noeuds/art/item-triangle.png",
+      "item:forte-ourson": "sac-de-noeuds/art/item-forte-ourson.png",
+      "signe:forte-ourson": "sac-de-noeuds/art/signe-forte-ourson.png",
+      "signe:forte-herisson": "sac-de-noeuds/art/signe-forte-herisson.png",
+      "signe:forte-souriceau": "sac-de-noeuds/art/signe-forte-souriceau.png",
+      "signe:forte-belier": "sac-de-noeuds/art/signe-forte-belier.png",
+      "signe:forte-ver": "sac-de-noeuds/art/signe-forte-ver.png",
+      "item:paquet": "sac-de-noeuds/art/item-paquet.png",
+      "item:boite": "sac-de-noeuds/art/item-boite.png",
+      "item:piece": "sac-de-noeuds/art/item-piece.png",
+      "signe:mite": "sac-de-noeuds/art/signe-mite.png",
+      "item:grignote": "sac-de-noeuds/art/item-grignote.png",
+      "item:nuee": "sac-de-noeuds/art/item-nuee.png",
+      "signe:croque": "sac-de-noeuds/art/signe-croque.png",
+      "item:fourreau": "sac-de-noeuds/art/item-fourreau.png",
+      "item:cracheuse": "sac-de-noeuds/art/item-cracheuse.png",
+      "signe:pondeuse": "sac-de-noeuds/art/signe-pondeuse.png",
+      "item:poudreuse": "sac-de-noeuds/art/item-poudreuse.png",
+      "signe:coupefil": "sac-de-noeuds/art/signe-coupefil.png",
+      "item:goulue": "sac-de-noeuds/art/item-goulue.png",
+      "signe:bobineuse": "sac-de-noeuds/art/signe-bobineuse.png",
+      "signe:cocon": "sac-de-noeuds/art/signe-cocon.png",
+      "signe:reine": "sac-de-noeuds/art/signe-reine.png",
+      "opt:reseau": "sac-de-noeuds/art/opt-reseau.png",
+      "opt:reseau=rosace": "sac-de-noeuds/art/opt-reseau_rosace.png",
+      "opt:reseau=collier": "sac-de-noeuds/art/opt-reseau_collier.png",
+      "opt:reseau=manege": "sac-de-noeuds/art/opt-reseau_manege.png",
+      "opt:reseau=rives": "sac-de-noeuds/art/opt-reseau_rives.png",
+      "opt:reseau=sens": "sac-de-noeuds/art/opt-reseau_sens.png",
+      "opt:taille": "sac-de-noeuds/art/opt-taille.png",
+      "opt:taille=petit": "sac-de-noeuds/art/opt-taille_petit.png",
+      "opt:taille=normal": "sac-de-noeuds/art/opt-taille_normal.png",
+      "opt:taille=grand": "sac-de-noeuds/art/opt-taille_grand.png",
+      "opt:ponts": "sac-de-noeuds/art/opt-ponts.png",
+      "opt:ponts=aucun": "sac-de-noeuds/art/opt-ponts_aucun.png",
+      "opt:ponts=milieu": "sac-de-noeuds/art/opt-ponts_milieu.png",
+      "opt:ponts=ailleurs": "sac-de-noeuds/art/opt-ponts_ailleurs.png",
+      "opt:ponts=partout": "sac-de-noeuds/art/opt-ponts_partout.png",
+      "opt:noeuds": "sac-de-noeuds/art/opt-noeuds.png",
+      "opt:noeuds=mous": "sac-de-noeuds/art/opt-noeuds_mous.png",
+      "opt:noeuds=souples": "sac-de-noeuds/art/opt-noeuds_souples.png",
+      "opt:noeuds=normaux": "sac-de-noeuds/art/opt-noeuds_normaux.png",
+      "opt:noeuds=fermes": "sac-de-noeuds/art/opt-noeuds_fermes.png",
+      "opt:noeuds=serres": "sac-de-noeuds/art/opt-noeuds_serres.png",
+      "opt:niveau": "sac-de-noeuds/art/opt-niveau.png",
+      "opt:niveau=1": "sac-de-noeuds/art/opt-niveau_1.png",
+      "opt:niveau=2": "sac-de-noeuds/art/opt-niveau_2.png",
+      "opt:niveau=3": "sac-de-noeuds/art/opt-niveau_3.png",
+      "opt:niveau=4": "sac-de-noeuds/art/opt-niveau_4.png",
+      "opt:niveau=5": "sac-de-noeuds/art/opt-niveau_5.png",
+      "opt:niveau=6": "sac-de-noeuds/art/opt-niveau_6.png",
+      "opt:niveau=7": "sac-de-noeuds/art/opt-niveau_7.png",
+      "opt:niveau=8": "sac-de-noeuds/art/opt-niveau_8.png",
+      "opt:niveau=9": "sac-de-noeuds/art/opt-niveau_9.png",
+      "opt:niveau=10": "sac-de-noeuds/art/opt-niveau_10.png",
+      "opt:niveau=11": "sac-de-noeuds/art/opt-niveau_11.png",
+      "opt:niveau=12": "sac-de-noeuds/art/opt-niveau_12.png",
+      "opt:niveau=13": "sac-de-noeuds/art/opt-niveau_13.png",
+      "opt:niveau=14": "sac-de-noeuds/art/opt-niveau_14.png",
+      "opt:niveau=15": "sac-de-noeuds/art/opt-niveau_15.png",
+      "opt:niveau=16": "sac-de-noeuds/art/opt-niveau_16.png",
+      "opt:niveau=17": "sac-de-noeuds/art/opt-niveau_17.png",
+      "opt:niveau=18": "sac-de-noeuds/art/opt-niveau_18.png",
+      "opt:niveau=19": "sac-de-noeuds/art/opt-niveau_19.png",
+      "opt:niveau=20": "sac-de-noeuds/art/opt-niveau_20.png",
+      "opt:niveau=21": "sac-de-noeuds/art/opt-niveau_21.png",
+      "opt:niveau=22": "sac-de-noeuds/art/opt-niveau_22.png",
+      "opt:niveau=23": "sac-de-noeuds/art/opt-niveau_23.png",
+      "opt:niveau=24": "sac-de-noeuds/art/opt-niveau_24.png",
+      "opt:fin": "sac-de-noeuds/art/opt-fin.png",
+      "opt:fin=tot": "sac-de-noeuds/art/opt-fin_tot.png",
+      "opt:fin=normale": "sac-de-noeuds/art/opt-fin_normale.png",
+      "opt:fin=tard": "sac-de-noeuds/art/opt-fin_tard.png",
+      "opt:objets": "sac-de-noeuds/art/opt-objets.png",
+      "opt:objets=aucune": "sac-de-noeuds/art/opt-objets_aucune.png",
+      "opt:objets=rares": "sac-de-noeuds/art/opt-objets_rares.png",
+      "opt:objets=normal": "sac-de-noeuds/art/opt-objets_normal.png",
+      "opt:objets=foison": "sac-de-noeuds/art/opt-objets_foison.png",
+      "opt:troupes": "sac-de-noeuds/art/opt-troupes.png",
+      "opt:troupes=ourson": "sac-de-noeuds/art/opt-troupes_ourson.png",
+      "opt:troupes=herisson": "sac-de-noeuds/art/opt-troupes_herisson.png",
+      "opt:troupes=souriceau": "sac-de-noeuds/art/opt-troupes_souriceau.png",
+      "opt:troupes=belier": "sac-de-noeuds/art/opt-troupes_belier.png",
+      "opt:troupes=ver": "sac-de-noeuds/art/opt-troupes_ver.png",
+      "opt:sortes": "sac-de-noeuds/art/opt-sortes.png",
+      "opt:sortes=manteau": "sac-de-noeuds/art/opt-sortes_manteau.png",
+      "opt:sortes=grelot": "sac-de-noeuds/art/opt-sortes_grelot.png",
+      "opt:sortes=de": "sac-de-noeuds/art/opt-sortes_de.png",
+      "opt:sortes=epingle": "sac-de-noeuds/art/opt-sortes_epingle.png",
+      "opt:sortes=elastique": "sac-de-noeuds/art/opt-sortes_elastique.png",
+      "opt:sortes=double": "sac-de-noeuds/art/opt-sortes_double.png",
+      "opt:vol": "sac-de-noeuds/art/opt-vol.png",
+      "opt:vol=rien": "sac-de-noeuds/art/opt-vol_rien.png",
+      "opt:vol=quart": "sac-de-noeuds/art/opt-vol_quart.png",
+      "opt:vol=moitie": "sac-de-noeuds/art/opt-vol_moitie.png",
+      "opt:vol=troisquarts": "sac-de-noeuds/art/opt-vol_troisquarts.png",
+      "opt:vol=tout": "sac-de-noeuds/art/opt-vol_tout.png",
+      "opt:chrono": "sac-de-noeuds/art/opt-chrono.png",
+      "opt:chrono=4": "sac-de-noeuds/art/opt-chrono_4.png",
+      "opt:chrono=8": "sac-de-noeuds/art/opt-chrono_8.png",
+      "opt:chrono=12": "sac-de-noeuds/art/opt-chrono_12.png",
+      "opt:chrono=16": "sac-de-noeuds/art/opt-chrono_16.png",
+      "opt:chrono=20": "sac-de-noeuds/art/opt-chrono_20.png",
+      "opt:chrono=24": "sac-de-noeuds/art/opt-chrono_24.png",
+      "opt:chrono=28": "sac-de-noeuds/art/opt-chrono_28.png",
+      "opt:difficulte": "sac-de-noeuds/art/opt-difficulte.png",
+      "opt:difficulte=tranquille": "sac-de-noeuds/art/opt-difficulte_tranquille.png",
+      "opt:difficulte=vive": "sac-de-noeuds/art/opt-difficulte_vive.png",
+      "opt:difficulte=rude": "sac-de-noeuds/art/opt-difficulte_rude.png",
+      "opt:difficulte=terrible": "sac-de-noeuds/art/opt-difficulte_terrible.png",
+      "opt:reste": "sac-de-noeuds/art/opt-reste.png",
+      "opt:reste=miette": "sac-de-noeuds/art/opt-reste_miette.png",
+      "opt:reste=noeud": "sac-de-noeuds/art/opt-reste_noeud.png",
+      "opt:reste=demi": "sac-de-noeuds/art/opt-reste_demi.png",
+      "opt:attente": "sac-de-noeuds/art/opt-attente.png",
+      "opt:attente=court": "sac-de-noeuds/art/opt-attente_court.png",
+      "opt:attente=moyen": "sac-de-noeuds/art/opt-attente_moyen.png",
+      "opt:attente=long": "sac-de-noeuds/art/opt-attente_long.png",
+      "opt:pelote": "sac-de-noeuds/art/opt-pelote.png",
+      "opt:pelote=1": "sac-de-noeuds/art/opt-pelote_1.png",
+      "opt:pelote=2": "sac-de-noeuds/art/opt-pelote_2.png",
+      "opt:pelote=3": "sac-de-noeuds/art/opt-pelote_3.png",
+      "opt:pelote=4": "sac-de-noeuds/art/opt-pelote_4.png",
+      "opt:pelote=5": "sac-de-noeuds/art/opt-pelote_5.png",
+      "opt:energie": "sac-de-noeuds/art/opt-energie.png",
+      "opt:energie=1": "sac-de-noeuds/art/opt-energie_1.png",
+      "opt:energie=2": "sac-de-noeuds/art/opt-energie_2.png",
+      "opt:energie=3": "sac-de-noeuds/art/opt-energie_3.png",
+      "opt:energie=4": "sac-de-noeuds/art/opt-energie_4.png",
+      "opt:energie=5": "sac-de-noeuds/art/opt-energie_5.png",
+      "opt:vitesse": "sac-de-noeuds/art/opt-vitesse.png",
+      "opt:vitesse=1": "sac-de-noeuds/art/opt-vitesse_1.png",
+      "opt:vitesse=2": "sac-de-noeuds/art/opt-vitesse_2.png",
+      "opt:vitesse=3": "sac-de-noeuds/art/opt-vitesse_3.png",
+      "opt:vitesse=4": "sac-de-noeuds/art/opt-vitesse_4.png",
+      "opt:vitesse=5": "sac-de-noeuds/art/opt-vitesse_5.png",
+      "opt:mouvements": "sac-de-noeuds/art/opt-mouvements.png",
+      "opt:mouvements=1": "sac-de-noeuds/art/opt-mouvements_1.png",
+      "opt:mouvements=2": "sac-de-noeuds/art/opt-mouvements_2.png",
+      "opt:mouvements=3": "sac-de-noeuds/art/opt-mouvements_3.png",
+      "opt:mouvements=4": "sac-de-noeuds/art/opt-mouvements_4.png",
+      "opt:mouvements=5": "sac-de-noeuds/art/opt-mouvements_5.png",
+      "opt:rapidite": "sac-de-noeuds/art/opt-rapidite.png",
+      "opt:rapidite=1": "sac-de-noeuds/art/opt-rapidite_1.png",
+      "opt:rapidite=2": "sac-de-noeuds/art/opt-rapidite_2.png",
+      "opt:rapidite=3": "sac-de-noeuds/art/opt-rapidite_3.png",
+      "opt:rapidite=4": "sac-de-noeuds/art/opt-rapidite_4.png",
+      "opt:rapidite=5": "sac-de-noeuds/art/opt-rapidite_5.png"
+    },
+    "hints": {
+      "reseau": {
+        "rosace": "Tout passe par le centre",
+        "collier": "Un grand tour, sans centre",
+        "manege": "Le centre tourne, les chemins changent",
+        "rives": "Deux bords et des ponts",
+        "sens": "Les troupes vont dans un sens"
+      },
+      "taille": {
+        "petit": "Fils courts, attaques rapides",
+        "normal": "Le temps de répondre",
+        "grand": "Plus de chemin à marcher"
+      },
+      "ponts": {
+        "aucun": "Aucun fil ne se coupe",
+        "milieu": "Entre les piles et le centre",
+        "ailleurs": "Partout, sauf au milieu",
+        "partout": "Tous, sauf un fil chacun"
+      },
+      "noeuds": {
+        "mous": "2 de charge à enlever",
+        "souples": "3 de charge à enlever",
+        "normaux": "4 de charge à enlever",
+        "fermes": "6 de charge à enlever",
+        "serres": "8 de charge à enlever"
+      },
+      "fin": {
+        "tot": "Il faut attaquer tout de suite",
+        "normale": "Le temps de prendre des nœuds",
+        "tard": "Pour une partie plus longue"
+      },
+      "objets": {
+        "aucune": "Rien que des troupes",
+        "rares": "Un objet se fait attendre",
+        "normal": "Une boîte, plusieurs preneurs",
+        "foison": "Une boîte presque sans arrêt"
+      },
+      "sortes": {
+        "manteau": "+3 de vie",
+        "grelot": "Un tiers plus vite",
+        "de": "Arrête 6 tirs de nœuds",
+        "epingle": "+1 de charge par coup",
+        "elastique": "Ne tombe pas des ponts coupés",
+        "double": "Une autre, à moitié prix"
+      },
+      "troupes": {
+        "ourson": "Encaisse. Bat les Éclaireurs",
+        "herisson": "Tire de loin. Bat les Blindés",
+        "souriceau": "Trois, rapides. Battent le Canon",
+        "belier": "Vide vite nœuds et piles",
+        "ver": "Répare troupes, nœuds et pile"
+      },
+      "vol": {
+        "rien": "On vide, on ne garde rien",
+        "quart": "Un peu de charge en retour",
+        "moitie": "Attaquer recharge ta pile",
+        "troisquarts": "Attaquer rend presque tout",
+        "tout": "Tout ce que tu vides"
+      },
+      "difficulte": {
+        "tranquille": "Moins de parasites, moins solides",
+        "vive": "Autant de parasites que prévu",
+        "rude": "Plus de parasites, plus solides",
+        "terrible": "Encore plus de parasites, très solides"
+      },
+      "reste": {
+        "miette": "À deux joueurs, 6 de charge",
+        "noeud": "À deux joueurs, 12 de charge",
+        "demi": "À deux joueurs, 24 de charge"
+      },
+      "attente": {
+        "court": "2 les fois d'après",
+        "moyen": "4 les fois d'après",
+        "long": "7 les fois d'après"
+      }
+    },
+    "items": {
+      "base": [
+        {
+          "art": "item:triangle",
+          "name": "Qui bat qui",
+          "says": "Sa proie prend 3 fois plus",
+          "kind": "role"
+        },
+        {
+          "art": "item:ourson",
+          "name": "Blindé",
+          "says": "4 énergie. 14 de vie, il encaisse",
+          "kind": "role",
+          "group": "Troupes"
+        },
+        {
+          "art": "item:herisson",
+          "name": "Canon",
+          "says": "4 énergie. Tire de loin, 5 de vie",
+          "kind": "role"
+        },
+        {
+          "art": "item:souriceau",
+          "name": "Éclaireurs",
+          "says": "4 énergie. Trois, 2 de vie chacun",
+          "kind": "role"
+        },
+        {
+          "art": "item:belier",
+          "name": "Foreur",
+          "says": "4 énergie. 4 de charge par coup",
+          "kind": "role"
+        },
+        {
+          "art": "item:ver",
+          "name": "Soudeur",
+          "says": "2 énergie. Répare troupes, nœuds et pile",
+          "kind": "role"
+        },
+        {
+          "art": "item:forte-ourson",
+          "name": "Troupe forte",
+          "says": "La première lâchée 3 fois",
+          "kind": "role"
+        },
+        {
+          "art": "item:pelote",
+          "name": "Pile",
+          "says": "Ta base : sans charge, elle s'éteint",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mini",
+          "name": "Mini-pile",
+          "says": "Pile perdue. Reprends tout à qui t'a vidé",
+          "kind": "sol"
+        },
+        {
+          "art": "item:noeud",
+          "name": "Nœud",
+          "says": "Pris : +2 énergie, il tire. Ton équipe y lâche aussi",
+          "kind": "sol"
+        },
+        {
+          "art": "item:pont",
+          "name": "Pont",
+          "says": "Va dessus : 2 énergie pour le couper",
+          "kind": "sol"
+        },
+        {
+          "art": "item:ciseaux",
+          "name": "Couper",
+          "says": "Pas sous ton équipe. Tomber : -50 % de vie",
+          "kind": "sol"
+        },
+        {
+          "art": "item:fond1",
+          "name": "Surcharge",
+          "says": "Toutes les piles se vident. Le dernier chargé gagne",
+          "kind": "sol"
+        },
+        {
+          "art": "item:energie",
+          "name": "Énergie",
+          "says": "Paie tes troupes. 10 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:boite",
+          "name": "Boîte",
+          "says": "3 coups : à qui en donne le plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:paquet",
+          "name": "Colis",
+          "says": "Prends son nœud",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Dans colis et boîtes",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:manteau",
+          "name": "Plus de vie",
+          "says": "3 de vie en plus",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:grelot",
+          "name": "Plus vite",
+          "says": "Un tiers plus vite",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:de",
+          "name": "Pare-tirs",
+          "says": "Arrête 6 tirs de nœud ou pile",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:epingle",
+          "name": "Court-jus",
+          "says": "1 de charge en plus par coup",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:elastique",
+          "name": "Anti-chute",
+          "says": "Ne tombe pas des ponts coupés",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:double",
+          "name": "En double",
+          "says": "Une autre à moitié prix",
+          "kind": "bonus"
+        }
+      ],
+      "battle": [
+        {
+          "art": "item:triangle",
+          "name": "Qui bat qui",
+          "says": "Sa proie prend 3 fois plus",
+          "kind": "role"
+        },
+        {
+          "art": "item:ourson",
+          "name": "Blindé",
+          "says": "4 énergie. 14 de vie, il encaisse",
+          "kind": "role",
+          "group": "Troupes"
+        },
+        {
+          "art": "item:herisson",
+          "name": "Canon",
+          "says": "4 énergie. Tire de loin, 5 de vie",
+          "kind": "role"
+        },
+        {
+          "art": "item:souriceau",
+          "name": "Éclaireurs",
+          "says": "4 énergie. Trois, 2 de vie chacun",
+          "kind": "role"
+        },
+        {
+          "art": "item:belier",
+          "name": "Foreur",
+          "says": "4 énergie. 4 de charge par coup",
+          "kind": "role"
+        },
+        {
+          "art": "item:ver",
+          "name": "Soudeur",
+          "says": "2 énergie. Répare troupes, nœuds et pile",
+          "kind": "role"
+        },
+        {
+          "art": "item:forte-ourson",
+          "name": "Troupe forte",
+          "says": "La première lâchée 3 fois",
+          "kind": "role"
+        },
+        {
+          "art": "item:pelote",
+          "name": "Pile",
+          "says": "Ta base : sans charge, elle s'éteint",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mini",
+          "name": "Mini-pile",
+          "says": "Pile perdue. Reprends tout à qui t'a vidé",
+          "kind": "sol"
+        },
+        {
+          "art": "item:noeud",
+          "name": "Nœud",
+          "says": "Pris : +2 énergie, il tire. Ton équipe y lâche aussi",
+          "kind": "sol"
+        },
+        {
+          "art": "item:pont",
+          "name": "Pont",
+          "says": "Va dessus : 2 énergie pour le couper",
+          "kind": "sol"
+        },
+        {
+          "art": "item:ciseaux",
+          "name": "Couper",
+          "says": "Pas sous ton équipe. Tomber : -50 % de vie",
+          "kind": "sol"
+        },
+        {
+          "art": "item:fond1",
+          "name": "Surcharge",
+          "says": "Toutes les piles se vident. Le dernier chargé gagne",
+          "kind": "sol"
+        },
+        {
+          "art": "item:energie",
+          "name": "Énergie",
+          "says": "Paie tes troupes. 10 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:boite",
+          "name": "Boîte",
+          "says": "3 coups : à qui en donne le plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:paquet",
+          "name": "Colis",
+          "says": "Prends son nœud",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Dans colis et boîtes",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:manteau",
+          "name": "Plus de vie",
+          "says": "3 de vie en plus",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:grelot",
+          "name": "Plus vite",
+          "says": "Un tiers plus vite",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:de",
+          "name": "Pare-tirs",
+          "says": "Arrête 6 tirs de nœud ou pile",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:epingle",
+          "name": "Court-jus",
+          "says": "1 de charge en plus par coup",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:elastique",
+          "name": "Anti-chute",
+          "says": "Ne tombe pas des ponts coupés",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:double",
+          "name": "En double",
+          "says": "Une autre à moitié prix",
+          "kind": "bonus"
+        }
+      ],
+      "tours": [
+        {
+          "art": "item:triangle",
+          "name": "Qui bat qui",
+          "says": "Sa proie prend 3 fois plus",
+          "kind": "role"
+        },
+        {
+          "art": "item:ourson",
+          "name": "Blindé",
+          "says": "4 énergie. 14 de vie, il encaisse",
+          "kind": "role",
+          "group": "Troupes"
+        },
+        {
+          "art": "item:herisson",
+          "name": "Canon",
+          "says": "4 énergie. Tire de loin, 5 de vie",
+          "kind": "role"
+        },
+        {
+          "art": "item:souriceau",
+          "name": "Éclaireurs",
+          "says": "4 énergie. Trois, 2 de vie chacun",
+          "kind": "role"
+        },
+        {
+          "art": "item:belier",
+          "name": "Foreur",
+          "says": "4 énergie. 4 de charge par coup",
+          "kind": "role"
+        },
+        {
+          "art": "item:ver",
+          "name": "Soudeur",
+          "says": "2 énergie. Répare troupes, nœuds et pile",
+          "kind": "role"
+        },
+        {
+          "art": "item:forte-ourson",
+          "name": "Troupe forte",
+          "says": "La première lâchée 3 fois",
+          "kind": "role"
+        },
+        {
+          "art": "item:pelote",
+          "name": "Pile",
+          "says": "Ta base : sans charge, elle s'éteint",
+          "kind": "sol"
+        },
+        {
+          "art": "item:mini",
+          "name": "Mini-pile",
+          "says": "Pile perdue. Reprends tout à qui t'a vidé",
+          "kind": "sol"
+        },
+        {
+          "art": "item:noeud",
+          "name": "Nœud",
+          "says": "Pris : +2 énergie, il tire. Ton équipe y lâche aussi",
+          "kind": "sol"
+        },
+        {
+          "art": "item:pont",
+          "name": "Pont",
+          "says": "Va dessus : 2 énergie pour le couper",
+          "kind": "sol"
+        },
+        {
+          "art": "item:ciseaux",
+          "name": "Couper",
+          "says": "Pas sous ton équipe. Tomber : -50 % de vie",
+          "kind": "sol"
+        },
+        {
+          "art": "item:fond1",
+          "name": "Surcharge",
+          "says": "Toutes les piles se vident. Le dernier chargé gagne",
+          "kind": "sol"
+        },
+        {
+          "art": "item:energie",
+          "name": "Énergie",
+          "says": "Paie tes troupes. 10 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:boite",
+          "name": "Boîte",
+          "says": "3 coups : à qui en donne le plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:paquet",
+          "name": "Colis",
+          "says": "Prends son nœud",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Dans colis et boîtes",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:manteau",
+          "name": "Plus de vie",
+          "says": "3 de vie en plus",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:grelot",
+          "name": "Plus vite",
+          "says": "Un tiers plus vite",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:de",
+          "name": "Pare-tirs",
+          "says": "Arrête 6 tirs de nœud ou pile",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:epingle",
+          "name": "Court-jus",
+          "says": "1 de charge en plus par coup",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:elastique",
+          "name": "Anti-chute",
+          "says": "Ne tombe pas des ponts coupés",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:double",
+          "name": "En double",
+          "says": "Une autre à moitié prix",
+          "kind": "bonus"
+        }
+      ],
+      "aventure": [
+        {
+          "art": "item:triangle",
+          "name": "Qui bat qui",
+          "says": "3 fois plus à sa proie. 3e lâchée : forte",
+          "kind": "role"
+        },
+        {
+          "art": "item:energie",
+          "name": "Énergie",
+          "says": "Paie tes troupes. 10 au plus",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:piece",
+          "name": "Pièce d'or",
+          "says": "Pour ton compte. Prise par une IA : à un joueur",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:ourson",
+          "name": "Blindé",
+          "says": "4 énergie. 14 de vie, il encaisse",
+          "kind": "role",
+          "group": "Troupes"
+        },
+        {
+          "art": "item:herisson",
+          "name": "Canon",
+          "says": "4 énergie. Tire de loin",
+          "kind": "role"
+        },
+        {
+          "art": "item:souriceau",
+          "name": "Éclaireurs",
+          "says": "4 énergie. Trois, très rapides",
+          "kind": "role"
+        },
+        {
+          "art": "item:belier",
+          "name": "Foreur",
+          "says": "4 énergie. Casse nœuds et coques",
+          "kind": "role"
+        },
+        {
+          "art": "item:ver",
+          "name": "Soudeur",
+          "says": "2 énergie. Répare troupes, nœuds et pile",
+          "kind": "role"
+        },
+        {
+          "art": "item:pelote",
+          "name": "Pile",
+          "says": "À vous tous. Perdue 4 fois, c'est fini",
+          "kind": "sol"
+        },
+        {
+          "art": "item:noeud",
+          "name": "Nœud",
+          "says": "Pris, il tire. Énergie plus rapide",
+          "kind": "sol"
+        },
+        {
+          "art": "item:pont",
+          "name": "Pont",
+          "says": "Va dessus : 2 énergie pour le couper",
+          "kind": "sol"
+        },
+        {
+          "art": "item:boite",
+          "name": "Boîte",
+          "says": "3 coups de troupe : un objet",
+          "kind": "tresor"
+        },
+        {
+          "art": "item:manteau",
+          "name": "Plus de vie",
+          "says": "3 de vie en plus",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:grelot",
+          "name": "Plus vite",
+          "says": "Un tiers plus vite",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:epingle",
+          "name": "Court-jus",
+          "says": "1 de vie en moins aux parasites, par coup",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:elastique",
+          "name": "Anti-chute",
+          "says": "Ne tombe pas des ponts coupés",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:double",
+          "name": "En double",
+          "says": "Une autre à moitié prix",
+          "kind": "bonus"
+        },
+        {
+          "art": "item:trou",
+          "name": "Trou",
+          "says": "Les parasites en sortent. Trop lents, ils s'emballent",
+          "kind": "sol"
+        },
+        {
+          "art": "item:grignote",
+          "name": "Rongeuse et Porteuse",
+          "says": "Envoie un Blindé",
+          "kind": "sol"
+        },
+        {
+          "art": "item:nuee",
+          "name": "Volantes, Broyeuse",
+          "says": "Envoie un Canon",
+          "kind": "sol"
+        },
+        {
+          "art": "item:fourreau",
+          "name": "Carapace",
+          "says": "Sa coque : envoie un Foreur",
+          "kind": "sol"
+        },
+        {
+          "art": "item:cracheuse",
+          "name": "Cracheuse, Coupe-fil",
+          "says": "Envoie des Éclaireurs",
+          "kind": "sol"
+        },
+        {
+          "art": "item:poudreuse",
+          "name": "Brouilleuse",
+          "says": "Brouille un nœud. Passe dessus",
+          "kind": "sol"
+        },
+        {
+          "art": "item:goulue",
+          "name": "Les boss",
+          "says": "Niveaux 6, 12, 18 et 24",
+          "kind": "sol"
+        }
+      ]
+    },
+    "gold": [
+      {
+        "id": "paquet",
+        "name": "Colis",
+        "p": 0.1,
+        "art": "item:paquet",
+        "group": "Caisses"
+      },
+      {
+        "id": "boite",
+        "name": "Boîte",
+        "p": 0.4,
+        "art": "item:boite",
+        "group": "Caisses"
+      },
+      {
+        "id": "petite",
+        "name": "Rongeuse",
+        "p": 0.1,
+        "art": "item:grignote",
+        "group": "Parasites"
+      },
+      {
+        "id": "volante",
+        "name": "Volantes",
+        "p": 0.12,
+        "art": "item:nuee",
+        "group": "Parasites"
+      },
+      {
+        "id": "dure",
+        "name": "Dures",
+        "p": 0.15,
+        "art": "item:fourreau",
+        "group": "Parasites"
+      },
+      {
+        "id": "forte",
+        "name": "Fortes",
+        "p": 0.18,
+        "art": "item:fourreau",
+        "group": "Parasites"
+      },
+      {
+        "id": "boss",
+        "name": "Boss",
+        "p": 0.2,
+        "art": "item:goulue",
+        "group": "Parasites"
+      }
+    ],
+    "mark": "712540-af86c3a"
+  },
+  "serpents-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "serpents-neon",
+      "title": "Serpents Néon",
+      "tagline": "Mange des pommes et piège les autres serpents contre ton corps",
+      "controls": "dpad",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "serpents",
+        "pommes",
+        "grille",
+        "retro"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "35191-36462023"
+  },
+  "sprint-pouce": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "sprint-pouce",
+      "title": "Sprint Pouce",
+      "tagline": "Tape pour courir, fige-toi au feu rouge : premier arrivé, plus de points",
+      "controls": "tap",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "course",
+      "genres": [
+        "course",
+        "reflexe"
+      ],
+      "tags": [
+        "sprint",
+        "feu-rouge",
+        "athletisme",
+        "stade"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "20455-99f2983f"
+  },
+  "stop-ou-fonce": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "stop-ou-fonce",
+      "title": "Stop ou Fonce",
+      "tagline": "Fonce quand ça passe, freine pile devant les machines",
+      "controls": "tap",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 210,
+      "genre": "course",
+      "genres": [
+        "course",
+        "reflexe"
+      ],
+      "tags": [
+        "usine",
+        "robots",
+        "pieges",
+        "feu-rouge",
+        "aller-retour"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "adventure",
+      "goal": "versus",
+      "style": "neon",
+      "music": "fete"
+    },
+    "mark": "34819-18f8f46e"
+  },
+  "sumo-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "sumo-neon",
+      "title": "Sumo Néon",
+      "tagline": "Pousse tes amis hors du ring : le dernier qui les touche marque le point",
+      "controls": "stick+a",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "sport"
+      ],
+      "tags": [
+        "sumo",
+        "lutte",
+        "ring",
+        "poussee"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "25265-2d7531f2"
+  },
+  "tempo-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "tempo-neon",
+      "title": "Tempo Néon",
+      "tagline": "Frappe chaque note pile en rythme et garde ta série plus longtemps que tes amis",
+      "controls": "abcd",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": 90,
+      "genre": "reflexe",
+      "genres": [
+        "reflexe",
+        "sport"
+      ],
+      "tags": [
+        "rythme",
+        "musique",
+        "notes",
+        "tempo",
+        "serie"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "18626-8424836e"
+  },
+  "territoire-neon": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "territoire-neon",
+      "title": "Territoire Néon",
+      "tagline": "Trace des boucles et peins le plus grand territoire",
+      "controls": "dpad",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": 120,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "strategie"
+      ],
+      "tags": [
+        "territoire",
+        "peinture",
+        "boucles",
+        "grille",
+        "retro"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "arcade"
+    },
+    "mark": "43785-97ce37ef"
+  },
+  "tir-a-la-corde": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "tir-a-la-corde",
+      "title": "Tir à la corde",
+      "tagline": "Appuie pour tirer, lâche au STOP : ramène le ruban dans ton camp",
+      "controls": "tap",
+      "players": {
+        "min": 2,
+        "max": 2000,
+        "teams": 2
+      },
+      "duration": 90,
+      "genre": "sport",
+      "genres": [
+        "sport",
+        "cooperation"
+      ],
+      "tags": [
+        "equipes",
+        "foule",
+        "corde",
+        "kermesse"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "aucune"
+    },
+    "mark": "16585-a7a69dfc"
+  },
+  "toits-branlants": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "toits-branlants",
+      "title": "Toits Branlants",
+      "tagline": "Fais tomber tes amis du toit à coups de boule de neige",
+      "controls": "ab",
+      "players": {
+        "min": 2,
+        "max": 4
+      },
+      "duration": 90,
+      "genre": "arene",
+      "genres": [
+        "arene",
+        "reflexe"
+      ],
+      "tags": [
+        "neige",
+        "toits",
+        "physique",
+        "duel",
+        "mouette"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "glace",
+      "music": "fete"
+    },
+    "mark": "37767-3ab8faba"
+  },
+  "tours-de-garde": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "tours-de-garde",
+      "title": "Tours de Garde",
+      "tagline": "Envoie tes lucioles allumer les tours de tes amis",
+      "controls": "stick+a",
+      "players": {
+        "min": 2,
+        "max": 6
+      },
+      "duration": 120,
+      "genre": "strategie",
+      "genres": [
+        "strategie",
+        "arene"
+      ],
+      "tags": [
+        "tours",
+        "lanternes",
+        "lucioles",
+        "conquete"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": false,
+      "format": "round",
+      "goal": "versus",
+      "style": "neon",
+      "music": "epique"
+    },
+    "mark": "33698-a4739292"
+  },
+  "traitre-a-bord": {
+    "shots": 4,
+    "clip": {
+      "frames": 24,
+      "fps": 15,
+      "cols": 6,
+      "rows": 4,
+      "w": 320,
+      "h": 180
+    },
+    "card": {
+      "slug": "traitre-a-bord",
+      "title": "Traître à Bord",
+      "tagline": "Répare le navire ou gèle tes amis sans te faire prendre",
+      "controls": "stick+a",
+      "players": {
+        "min": 4,
+        "max": 8
+      },
+      "duration": 180,
+      "genre": "bluff",
+      "genres": [
+        "bluff",
+        "strategie"
+      ],
+      "tags": [
+        "traitre",
+        "navire",
+        "givre",
+        "deduction",
+        "vote"
+      ],
+      "mode": "realtime",
+      "turnSeconds": null,
+      "phoneScreen": true,
+      "format": "round",
+      "goal": "versus",
+      "style": "glace",
+      "music": "mystere"
+    },
+    "mark": "44339-3728f7fc"
+  }
+}

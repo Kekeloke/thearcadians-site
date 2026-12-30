@@ -1,0 +1,185 @@
+/* Détail des gains d'un parieur (gains.js, D-571, PROTOCOL §128), à l'écran et au téléphone. Couleurs et polices du jeu, par les
+   variables de la page (--text, --card, --bg, --line, --green, --yellow, --font-t). */
+.gains { position: absolute; inset: 0; z-index: 40; display: grid; grid-template-rows: minmax(0, 1fr); place-items: center; padding: 24px; box-sizing: border-box; background: rgb(0 0 0 / 0.78); }
+.gains__box {
+  display: flex; flex-direction: column; gap: 20px; box-sizing: border-box; width: min(100%, 1720px); max-height: 100%; padding: 26px 36px 28px;
+  border: 3px solid var(--line, #8c86c4); border-radius: calc(var(--radius, 12px) + 8px); background: var(--card, var(--bg, #1c1945)); color: var(--text, #fff);
+}
+.gains__head { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.gains__title { margin: 0; color: inherit; font: 800 60px/1.1 var(--font-t, var(--font-ui, sans-serif)); }
+.gains .gains__close { flex: none; min-height: 60px; padding: 0 32px; font-size: 30px; }
+.gains__gold { display: inline-flex; align-items: center; justify-content: flex-end; gap: 0.25em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.gains__gold > :last-child { flex: none; width: 1em; height: 1em; }
+.gains__gold > :last-child svg { display: block; width: 100%; height: 100%; }
+.gains__face { display: grid; flex: none; place-items: center; width: var(--gains-face, 52px); height: var(--gains-face, 52px); }
+.gains__face > * { width: 100%; height: 100%; }
+.gains__name { min-width: 0; overflow-wrap: anywhere; text-align: left; }
+.gains__people { display: flex; flex-wrap: wrap; gap: 10px; }
+.gains__who, .gains__place {
+  display: flex; align-items: center; gap: 12px; min-height: 60px; margin: 0; padding: 4px 18px 4px 10px; border: 3px solid var(--line, #8c86c4); border-radius: var(--radius, 12px);
+  background: var(--bg, #141233); color: var(--text, #fff); font: 700 28px/1.1 var(--font-text, sans-serif); cursor: pointer; touch-action: manipulation; -webkit-appearance: none; appearance: none;
+}
+.gains__who[aria-pressed='true'], .gains__place[aria-pressed='true'] { border-color: var(--yellow, #ffd700); background: color-mix(in srgb, var(--yellow, #ffd700) 20%, var(--bg, #141233)); }
+.gains__who:focus-visible, .gains__place:focus-visible { outline: 4px solid var(--ring, var(--yellow, #ffd700)); outline-offset: 2px; }
+.gains__body { display: grid; grid-template-columns: minmax(360px, 0.8fr) 2fr; gap: 28px; min-height: 0; overflow: auto; }
+.gains__places { display: flex; flex-direction: column; gap: 8px; }
+.gains__place { justify-content: space-between; padding: 4px 18px; }
+.gains__rank { flex: none; min-width: 2.2em; text-align: left; font-weight: 800; }
+.gains__range { font: 800 32px/1.1 var(--font-t, var(--font-ui, sans-serif)); }
+.gains__cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.gains__cases[data-same='true'] { grid-template-columns: minmax(0, 1fr); }
+.gains__case { --k: var(--line, #8c86c4); min-width: 0; padding: 14px 18px 16px; border: 3px solid var(--k); border-radius: var(--radius, 12px); background: var(--bg, #141233); }
+.gains__case[data-tone='high'] { --k: var(--green, #39ff14); }
+.gains__case-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; margin: 0 0 10px; color: inherit; font: 800 34px/1.1 var(--font-t, var(--font-ui, sans-serif)); }
+.gains__order { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.gains__line { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 3px 10px; border-radius: calc(var(--radius, 12px) * 0.7); font: 600 28px/1.1 var(--font-text, sans-serif); }
+.gains__line.is-him { background: color-mix(in srgb, var(--yellow, #ffd700) 26%, transparent); font-weight: 800; }
+.gains__free { display: flex; align-items: center; gap: 10px; margin: 0; font: 700 28px/1.2 var(--font-text, sans-serif); }
+.gains__free[hidden] { display: none; }
+
+/* D-581 : à peu de parieurs, le détail grandit d'un bloc pour emplir l'écran. La colonne des places cède alors sa largeur aux pseudos. */
+.gains__box:is([data-n='2'], [data-n='3'], [data-n='4'], [data-n='5'], [data-n='6']) .gains__body { grid-template-columns: minmax(250px, 0.5fr) 2fr; gap: 18px; }
+.gains__box:is([data-n='2'], [data-n='3'], [data-n='4'], [data-n='5'], [data-n='6']) .gains__line { gap: 8px; padding: 3px 6px; }
+.gains__box:is([data-n='2'], [data-n='3'], [data-n='4'], [data-n='5'], [data-n='6']) .gains__line .gains__rank { min-width: 1.6em; }
+.gains__box[data-n='2'] :is(.gains__people, .gains__body) { zoom: 1.6; }
+.gains__box:is([data-n='3'], [data-n='4']) :is(.gains__people, .gains__body) { zoom: 1.35; }
+.gains__box:is([data-n='5'], [data-n='6']) :is(.gains__people, .gains__body) { zoom: 1.15; }
+:is(.pad, [data-fit='flow']) .gains__box :is(.gains__people, .gains__body) { zoom: 1; }
+:is(.pad, [data-fit='flow']) .gains__box[data-n='2'] :is(.gains__people, .gains__body) { zoom: 1.25; }
+
+/* Le graphe des paris (D-576), refait en grand (NOTE 2026-12-27, 2.14.9, D-581) : les parieurs en cercle, un trait par paire. Moins ils
+   sont, plus ils sont grands (data-n) : à deux, chacun tient un quart de la fenêtre. --w et --h : place d'une carte, dont le champ garde la
+   moitié en marge, la carte se posant à cheval sur son bord ; --in : largeur du texte, --name et --gold : ses tailles les plus grandes, --sum
+   celle d'une somme. Un pseudo long rétrécit d'après son nombre de signes (--len) au lieu de se couper. */
+.gains .gains__flip { flex: none; min-height: 60px; padding: 0 24px; font-size: 28px; }
+.gains__title { margin-right: auto; }
+.gains [hidden] { display: none !important; }
+.gains__box[data-view='graphe'] { gap: 14px; width: min(100%, 1720px); height: 100%; }
+.gains__graph { --w: 360px; --h: 116px; --in: 214px; --name: 36px; --gold: 44px; --least: 28px; --sum: 34px; --face: 98px; --fat-max: 12px; position: relative; flex: 1 1 auto; min-height: 0; }
+.gains__graph:is([data-n='5'], [data-n='6']) { --w: 390px; --h: 156px; --in: 206px; --name: 42px; --gold: 56px; --sum: 40px; --face: 130px; }
+.gains__graph:is([data-n='3'], [data-n='4']) {--w: 400px; --h: 280px; --in: 360px; --name: 46px; --gold: 64px; --sum: 54px; --face: 140px; --fat-max: 16px; }
+.gains__graph[data-n='4'] { --h: 250px; --name: 44px; --gold: 60px; --sum: 54px; --face: 122px; }
+.gains__graph[data-n='2'] { --w: 480px; --h: 520px; --in: 430px; --name: 66px; --gold: 96px; --sum: 92px; --face: 280px; --fat-max: 20px; }
+.gains__field { position: absolute; inset: calc(var(--h) / 2) calc(var(--w) / 2); max-width: 1240px; margin-inline: auto; }
+.gains__field > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.gains__field line { stroke: color-mix(in srgb, var(--text, #fff) 34%, var(--card, #1c1945)); stroke-width: calc(2px + (var(--fat-max) - 2px) * var(--fat, 1) * 0.7); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.gains__field line.is-his { stroke: var(--yellow, #ffd700); stroke-width: calc(4px + (var(--fat-max) - 4px) * var(--fat, 1)); }
+.gains__node, .gains__edge { position: absolute; transform: translate(-50%, -50%); }
+.gains__node {
+  --gains-face: var(--face); display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: center; align-items: center; gap: 2px 14px; box-sizing: border-box; width: var(--w); min-height: var(--h); margin: 0; padding: 8px 14px 8px 12px;
+  border: 4px solid color-mix(in srgb, var(--gains-me, var(--line, #8c86c4)) 80%, transparent); border-radius: calc(var(--radius, 12px) + 12px); color: var(--text, #fff); cursor: pointer; touch-action: manipulation; -webkit-appearance: none; appearance: none;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--gains-me, var(--line, #8c86c4)) 38%, var(--bg, #141233)), var(--bg, #141233) 78%), var(--bg, #141233); /* le fond plein : --line est translucide au téléphone, le trait se voyait au travers */
+}
+.gains__node > .gains__face { grid-row: 1 / 3; border-radius: 50%; background: color-mix(in srgb, var(--gains-me, var(--line, #8c86c4)) 26%, transparent); }
+.gains__node > .gains__face > * { width: 88%; height: 88%; }
+.gains__node > .gains__face:empty { display: none; }
+.gains__node > .gains__name { align-self: end; font: 800 clamp(var(--least), calc(var(--in) / var(--len, 8) / 0.74), var(--name))/1.1 var(--font-text, sans-serif); }
+.gains__node > .gains__node-gold { align-self: start; justify-self: start; font: 800 clamp(var(--least), calc(var(--in) / var(--digits, 5) / 0.6), var(--gold))/1.1 var(--font-t, var(--font-ui, sans-serif)); }
+.gains__graph:is([data-n='2'], [data-n='3'], [data-n='4']) .gains__node { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+.gains__graph:is([data-n='2'], [data-n='3'], [data-n='4']) .gains__node > .gains__face { grid-row: auto; }
+.gains__graph:is([data-n='2'], [data-n='3'], [data-n='4']) .gains__node > .gains__name { text-align: center; }
+.gains__graph:is([data-n='2'], [data-n='3'], [data-n='4']) .gains__node > .gains__node-gold { justify-self: center; }
+/* Le joueur choisi : jaune comme ses traits, avec un second filet qui le détache des autres couleurs. */
+.gains__node[aria-pressed='true'] { border-color: var(--yellow, #ffd700); box-shadow: 0 0 0 6px color-mix(in srgb, var(--yellow, #ffd700) 32%, transparent); }
+.gains__node:focus-visible { outline: 4px solid var(--ring, var(--yellow, #ffd700)); outline-offset: 5px; }
+.gains__edge { padding: 0.08em 0.4em; border: 3px solid color-mix(in srgb, var(--text, #fff) 34%, var(--card, #1c1945)); border-radius: 999px; background: var(--card, #1c1945); color: var(--text, #fff); font: 800 max(var(--least), calc(var(--sum) * 0.76))/1.15 var(--font-t, var(--font-ui, sans-serif)); pointer-events: none; }
+.gains__edge.is-his { z-index: 1; border-width: 4px; border-color: var(--yellow, #ffd700); background: var(--bg, #141233); font-size: var(--sum); }
+.gains__legend { flex: none; margin: 0; font: 600 32px/1.25 var(--font-text, sans-serif); text-align: center; text-wrap: balance; }
+.gains__legend > span { display: block; }
+.gains__box[data-view='graphe'] > .gains__free { flex: none; justify-content: center; font-size: 34px; }
+
+/* Téléphone, et écran qui héberge depuis un téléphone (toile en colonne) : tout l'écran, une seule colonne, les places en grille. */
+:is(.pad, [data-fit='flow']) .gains { position: fixed; padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) var(--bas, 64px) max(8px, env(safe-area-inset-left)); touch-action: pan-y; }
+:is(.pad, [data-fit='flow']) .gains__box { gap: 12px; height: 100%; padding: 12px 10px; border-width: 2px; --gains-face: 26px; }
+:is(.pad, [data-fit='flow']) .gains__title { font-size: 26px; }
+:is(.pad, [data-fit='flow']) .gains .gains__close, :is(.pad, [data-fit='flow']) .gains__close { min-height: 48px; padding: 0 20px; font-size: 20px; }
+:is(.pad, [data-fit='flow']) .gains__people { flex: none; gap: 6px; }
+:is(.pad, [data-fit='flow']) :is(.gains__who, .gains__place) { gap: 6px; min-height: 44px; padding: 2px 10px 2px 6px; border-width: 2px; font-size: 16px; }
+:is(.pad, [data-fit='flow']) .gains__body { display: flex; flex: 1 1 auto; flex-direction: column; gap: 14px; overscroll-behavior: contain; touch-action: pan-y; }
+:is(.pad, [data-fit='flow']) .gains__places { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; }
+:is(.pad, [data-fit='flow']) .gains__range { font-size: 18px; }
+:is(.pad, [data-fit='flow']) .gains__cases { gap: 8px; }
+:is(.pad, [data-fit='flow']) .gains__case { padding: 8px 6px 10px; border-width: 2px; }
+:is(.pad, [data-fit='flow']) .gains__case-title { margin-bottom: 6px; padding: 0 4px; font-size: 19px; }
+:is(.pad, [data-fit='flow']) .gains__line { gap: 5px; padding: 3px 4px; font-size: 16px; }
+:is(.pad, [data-fit='flow']) .gains__line .gains__rank { min-width: 1.7em; }
+:is(.pad, [data-fit='flow']) .gains__free { flex: none; font-size: 17px; }
+/* D-571 : le détail des gains au téléphone. Un joueur sur deux lignes, son pari sous son nom, pour que huit tiennent en quatre rangées ;
+   une fourchette de six chiffres passe à la ligne au tiret, jamais au milieu d'un nombre. */
+:is(.pad, [data-fit='flow']) .gains .gains__people { display: grid; grid-template-columns: repeat(auto-fill, minmax(138px, 1fr)); }
+:is(.pad, [data-fit='flow']) .gains .gains__who { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 8px; padding: 3px 8px; }
+:is(.pad, [data-fit='flow']) .gains .gains__who > .gains__face { grid-row: 1 / 3; }
+:is(.pad, [data-fit='flow']) .gains .gains__who-gold { justify-self: start; }
+:is(.pad, [data-fit='flow']) .gains .gains__place > .gains__range { min-width: 0; font: 800 17px/1.15 var(--font-text); white-space: normal; text-align: right; }
+:is(.pad, [data-fit='flow']) .gains .gains__place .gains__rank { min-width: 1.7em; }
+:is(.pad, [data-fit='flow']) .gains .gains__case-title { font-size: 17px; }
+/* Les deux arrivées restent côte à côte, pour se comparer : chaque joueur y tient sur deux lignes, sinon son pseudo se lisait une lettre par ligne. */
+@media (max-width: 800px) {
+  :is(.pad, [data-fit='flow']) .gains .gains__cases:not([data-same='true']) .gains__line { grid-template-columns: auto minmax(0, 1fr); gap: 1px 6px; min-height: 44px; }
+  :is(.pad, [data-fit='flow']) .gains .gains__cases:not([data-same='true']) .gains__line > .gains__name { grid-row: 1; grid-column: 2; }
+  :is(.pad, [data-fit='flow']) .gains .gains__cases:not([data-same='true']) .gains__line > .gains__face { grid-row: 2; grid-column: 1; }
+  :is(.pad, [data-fit='flow']) .gains .gains__cases:not([data-same='true']) .gains__line > .gains__gold { grid-row: 2; grid-column: 2; }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  /* Couché, les joueurs à gauche, leurs gains à droite : l'un sur l'autre, il ne restait que deux lignes à lire. */
+  :is(.pad, [data-fit='flow']) .gains .gains__box { display: grid; grid-template-columns: 336px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; gap: 8px 14px; }
+  :is(.pad, [data-fit='flow']) .gains .gains__people { grid-column: 1; grid-auto-rows: max-content; align-content: start; min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; }
+  :is(.pad, [data-fit='flow']) .gains .gains__free { grid-column: 1; }
+  :is(.pad, [data-fit='flow']) .gains .gains__body { grid-column: 2; grid-row: 1 / -1; }
+  :is(.pad, [data-fit='flow']) .gains .gains__places { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+  /* D-581 : un pseudo ne se plie plus au milieu ; à deux arrivées côte à côte, le Skin de la ligne lui laisse sa place. */
+  :is(.pad, [data-fit='flow']) .gains .gains__who > .gains__name { font-size: 14px; }
+  :is(.pad, [data-fit='flow']) .gains .gains__cases:not([data-same='true']) .gains__line { grid-template-columns: auto minmax(0, 1fr) auto; font-size: 15px; }
+  :is(.pad, [data-fit='flow']) .gains .gains__cases:not([data-same='true']) .gains__line > .gains__face { display: none; }
+}
+/* Le graphe au téléphone (D-581) : mêmes tailles par nombre de parieurs ; debout, deux joueurs l'un sur l'autre (gains.js, upright). */
+:is(.pad, [data-fit='flow']) .gains .gains__head { gap: 8px; }
+:is(.pad, [data-fit='flow']) .gains .gains__flip { min-height: 48px; padding: 0 14px; font-size: 17px; }
+:is(.pad, [data-fit='flow']) .gains__box[data-view='graphe'] { gap: 10px; }
+:is(.pad, [data-fit='flow']) .gains__box[data-view='graphe'] .gains__title { font-size: 28px; }
+:is(.pad, [data-fit='flow']) .gains__graph { --w: 118px; --h: 86px; --in: 104px; --name: 17px; --gold: 21px; --least: 14px; --sum: 19px; --face: 34px; --fat-max: 7px; }
+:is(.pad, [data-fit='flow']) .gains__graph:is([data-n='5'], [data-n='6']) { --w: 120px; --h: 98px; --in: 106px; --name: 19px; --gold: 24px; --sum: 21px; --face: 46px; }
+:is(.pad, [data-fit='flow']) .gains__graph:is([data-n='3'], [data-n='4']) { --w: 136px; --h: 142px; --in: 122px; --name: 22px; --gold: 29px; --sum: 26px; --face: 72px; --fat-max: 9px; }
+:is(.pad, [data-fit='flow']) .gains__graph[data-n='2'] { --w: 260px; --h: 214px; --in: 230px; --name: 34px; --gold: 46px; --sum: 46px; --face: 112px; --fat-max: 12px; }
+:is(.pad, [data-fit='flow']) .gains__node { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 1px; padding: 4px; border-width: 2px; border-radius: 14px; }
+:is(.pad, [data-fit='flow']) .gains__node > .gains__face { grid-row: auto; }
+:is(.pad, [data-fit='flow']) .gains__node > .gains__name { text-align: center; }
+:is(.pad, [data-fit='flow']) .gains__node > .gains__node-gold { justify-self: center; }
+:is(.pad, [data-fit='flow']) .gains__node[aria-pressed='true'] { box-shadow: 0 0 0 3px color-mix(in srgb, var(--yellow, #ffd700) 40%, transparent); }
+:is(.pad, [data-fit='flow']) .gains__edge { border-width: 2px; }
+:is(.pad, [data-fit='flow']) .gains__field line { stroke-width: calc(1px + (var(--fat-max) - 1px) * var(--fat, 1) * 0.6); }
+:is(.pad, [data-fit='flow']) .gains__field line.is-his { stroke-width: calc(2px + (var(--fat-max) - 2px) * var(--fat, 1)); }
+:is(.pad, [data-fit='flow']) .gains__legend { font-size: 16px; }
+:is(.pad, [data-fit='flow']) .gains__box[data-view='graphe'] > .gains__free { font-size: 18px; }
+/* Petit téléphone debout : à cinq et plus, le pseudo et la mise suffisent, le Skin cède la place aux traits. */
+@media (orientation: portrait) and (max-height: 700px) {
+  :is(.pad, [data-fit='flow']) .gains__graph { --w: 104px; --h: 50px; --in: 92px; --name: 15px; --gold: 18px; --least: 13px; --sum: 16px; --face: 0px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:is([data-n='5'], [data-n='6']) { --w: 108px; --h: 56px; --in: 96px; --name: 17px; --gold: 21px; --sum: 18px; --face: 0px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:is([data-n='3'], [data-n='4']) { --w: 122px; --h: 98px; --in: 108px; --name: 18px; --gold: 23px; --sum: 21px; --face: 42px; }
+  :is(.pad, [data-fit='flow']) .gains__graph[data-n='2'] { --w: 210px; --h: 116px; --in: 186px; --name: 24px; --gold: 31px; --sum: 32px; --face: 46px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:not([data-n='2'], [data-n='3'], [data-n='4']) .gains__node > .gains__face { display: none; }
+  :is(.pad, [data-fit='flow']) .gains .gains__box[data-view='graphe'] { gap: 8px; }
+  :is(.pad, [data-fit='flow']) .gains__box[data-view='graphe'] .gains__title { font-size: 24px; }
+  :is(.pad, [data-fit='flow']) .gains__box[data-view='graphe'] > .gains__free { font-size: 16px; }
+  :is(.pad, [data-fit='flow']) .gains__legend { font-size: 14px; line-height: 1.15; }
+}
+/* Couché, la hauteur manque : le Skin passe à gauche du pseudo, sauf à deux. */
+@media (orientation: landscape) and (max-height: 600px) {
+  :is(.pad, [data-fit='flow']) .gains .gains__box[data-view='graphe'] { display: flex; gap: 4px; }
+  :is(.pad, [data-fit='flow']) .gains__graph { --w: 158px; --h: 46px; --in: 104px; --name: 16px; --gold: 18px; --least: 13px; --sum: 17px; --face: 36px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:is([data-n='5'], [data-n='6']) { --w: 172px; --h: 52px; --in: 112px; --name: 17px; --gold: 20px; --sum: 19px; --face: 42px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:is([data-n='3'], [data-n='4']) { --w: 210px; --h: 68px; --in: 134px; --name: 21px; --gold: 26px; --sum: 26px; --face: 56px; }
+  :is(.pad, [data-fit='flow']) .gains__graph[data-n='2'] { --w: 230px; --h: 176px; --in: 206px; --name: 28px; --gold: 38px; --sum: 42px; --face: 84px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:not([data-n='2']) .gains__node { grid-template-columns: auto minmax(0, 1fr); justify-items: start; gap: 0 6px; padding: 2px 5px; }
+  :is(.pad, [data-fit='flow']) .gains__graph:not([data-n='2']) .gains__node > .gains__face { grid-row: 1 / 3; }
+  :is(.pad, [data-fit='flow']) .gains__graph:not([data-n='2']) .gains__node > .gains__name { text-align: left; }
+  :is(.pad, [data-fit='flow']) .gains__graph:not([data-n='2']) .gains__node > .gains__node-gold { justify-self: start; }
+  :is(.pad, [data-fit='flow']) .gains__legend { font-size: 14px; line-height: 1.15; }
+  :is(.pad, [data-fit='flow']) .gains__box[data-view='graphe'] > .gains__free { font-size: 15px; }
+}
+/* Le plus petit téléphone couché, à sept ou huit : la règle cède sa place, sinon les cartes se touchent. */
+@media (orientation: landscape) and (max-height: 380px) {
+  :is(.pad, [data-fit='flow']) .gains__box[data-view='graphe']:is([data-n='7'], [data-n='8']) > .gains__legend { display: none; }
+}
+/* La croix de l'écran (44 px, posée au coin) ne couvre pas « Fermer ». */
+[data-fit='flow'] .gains { padding-top: 52px; }

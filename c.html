@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3zU7rh3k+JoE80YIJmmEl4gFH69xzvzWhFrUiq+/H4M=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://bomberman-online-7p0q.onrender.com; connect-src 'self' https://bomberman-online-7p0q.onrender.com wss://bomberman-online-7p0q.onrender.com https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script src="/js/frame-guard.js?v=4eeec69b12"></script>
+  <!-- interactive-widget (Chrome sur Android) : le clavier rétrécit la page au lieu de la recouvrir, si bien que le
+       bouton Rejoindre reste atteignable en faisant défiler. Safari l'ignore ; la touche « Aller » du clavier y rejoint. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <!-- seo:debut -->
+  <title>Manette | Arcadian</title>
+  <meta name="description" content="Manette Arcadian : ton téléphone devient la manette du jeu affiché sur le grand écran.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.svg?v=270f20ca94" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/icon-48.png?v=c5b12c76ff" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/icons/icon-32.png?v=56a7f9e428" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icons/icon-16.png?v=917b1bc6c7" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png?v=ce469f2b71" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest?v=e4c29efaa3">
+  <meta name="theme-color" content="#141233">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-title" content="The Arcadians">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Arcadian">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Rejoins le groupe sur Arcadian">
+  <meta property="og:description" content="Ouvre ce lien sur ton téléphone : il devient ta manette. Rien à installer, pas de compte.">
+  <meta property="og:image" content="https://thearcadians.io/assets/og/site-2026-12-27.png?v=2d8c41aa0e">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arcadian : jeux rétro multijoueur sur grand écran, les téléphones servent de manettes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rejoins le groupe sur Arcadian">
+  <meta name="twitter:description" content="Ouvre ce lien sur ton téléphone : il devient ta manette. Rien à installer, pas de compte.">
+  <meta name="twitter:image" content="https://thearcadians.io/assets/og/site-2026-12-27.png?v=2d8c41aa0e">
+  <meta name="twitter:image:alt" content="Arcadian : jeux rétro multijoueur sur grand écran, les téléphones servent de manettes">
+  <!-- seo:fin -->
+  <script src="/sdk/langues/langue.js?v=90ecf99221"></script>
+  <script src="/sdk/langues/charge.js?v=f9ac8543b9" data-paquets="commun"></script>
+  <script src="/sdk/langues/compte.js?v=2505117e0d"></script>
+  <!-- NOTE 2026-12 : hors du bloc seo (refait par make-pages) ; retire l'icône d'Arcadian pour un jeu qui a la sienne. -->
+  <script src="/js/game-icon.js?v=eeaecd6b14"></script>
+  <!-- NOTE 2026-12-19 (2.13.1, « je croyais que tu avais enlevé le pixel art partout ») : la manette est à Arcadian tant
+       qu'aucun petit jeu pixel n'est choisi, donc sur la charte du site (base.css). L'habillage Rétro (retro.css) n'est
+       ajouté par controller.js (applyLook) qu'une fois un jeu pixel choisi, à la place de base.css. -->
+  <link rel="stylesheet" href="/sdk/controller/bas.css?v=73bdc5fd1d">
+  <link rel="stylesheet" href="/css/base.css?v=92c6abfb19" data-look="arcadian">
+  <link rel="stylesheet" href="/sdk/controller/controller.css?v=bdf0b30e93">
+  <!-- Carrousel des persos (PROTOCOL §28.12), après la feuille de la manette dont il lit les variables. -->
+  <link rel="stylesheet" href="/sdk/controller/cast-carousel.css?v=3bad8b913e">
+  <!-- NOTE 2026-12 (2.13.1, S12, PROTOCOL §44) : carte d'un groupe de la liste et fenêtre du code (ArcadianGroupCard,
+       branchée par controller.js), aux variables du site. -->
+  <link rel="stylesheet" href="/sdk/controller/group-card.css?v=ed281f5094">
+  <!-- 2.14.0 (D-401, PROTOCOL §88) : connexion du joueur, le même formulaire que sur l'ordinateur. -->
+  <link rel="stylesheet" href="/sdk/controller/sign-in.css?v=e5af60cd5a">
+  <!-- 2.13.3 (E12, PROTOCOL §67) : fenêtre des chances d'une caisse, la même que sur l'écran. -->
+  <link rel="stylesheet" href="/sdk/host/odds.css?v=443564e6e8">
+  <link rel="stylesheet" href="/sdk/host/gains.css?v=522f5e67fc">
+  <!-- 2.14.0 (D-409, PROTOCOL §90) : ligne « Affiché sur ton ordinateur » et panneaux d'un jeu. -->
+  <link rel="stylesheet" href="/sdk/controller/panels.css?v=3a54aa050a">
+  <!-- 2.14.0 (D-407, PROTOCOL §91) : feuille « Inviter » de l'hôte, le QR code et le lien de l'écran (§58). -->
+  <link rel="stylesheet" href="/sdk/host/lien-qr.css?v=45bdeab01c">
+  <!-- 2.14.5 (D-494, PROTOCOL §100) : feuille « Mon compte », ouverte par le Skin en haut à droite. -->
+  <link rel="stylesheet" href="/sdk/controller/mon-compte.css?v=82dee9688f">
+  <!-- 2.14.5 (D-494, PROTOCOL §106) : or reçu d'un joueur du groupe. -->
+  <link rel="stylesheet" href="/sdk/controller/don.css?v=fb12c1f589">
+  <!-- 2.14.6 (D-536, PROTOCOL §117) : « Scanner le QR code », la caméra du téléphone. -->
+  <link rel="stylesheet" href="/sdk/controller/scanner.css?v=35c2a33487">
+  <!-- 2.14.6 (D-531, PROTOCOL §113) : ce que voit, avant la partie, un joueur qui n'est pas l'hôte. -->
+  <link rel="stylesheet" href="/sdk/controller/watch.css?v=eaf8816543">
+  <link rel="stylesheet" href="/sdk/langues/bouton.css?v=86bd3b2e5b">
+  <meta name="arcadian-empreintes" content="/css/retro.css?v=280e1e5260 /sdk/controller/qr-lecture.js?v=c5c12b6468">
+</head>
+<body class="pad-page">
+  <main id="pad" class="pad" aria-live="polite"></main>
+  <!-- NOTE 2026-12 (CH6) : avant tout autre script ; sur un navigateur trop ancien, il écrit le message dans #pad et
+       controller.js ne monte rien (ArcadianTooOld). -->
+  <script src="/sdk/controller/garde.js?v=426ee1b8eb"></script>
+  <noscript><p class="pad-noscript">La manette a besoin de JavaScript pour fonctionner.</p></noscript>
+  <script src="/js/config.js?v=7cc6063d26"></script>
+  <script src="/sdk/kernel/catalogue.js?v=be66164b38"></script>
+  <!-- api.js ne sert ici qu'à lire la session du site (pseudo du joueur connecté) et l'adresse
+       de l'API (url). La sauvegarde du joueur (§17.5) a son propre jeton et ses propres appels, dans controller.js, qui
+       charge Google Identity Services à la demande (politique CSP de c.html dans web/.htaccess). -->
+  <script src="/js/api.js?v=fbe1563a00"></script>
+  <script src="/sdk/net/relay-client.js?v=7d123cac8d"></script>
+  <!-- 2.13.3 : réglages de l'hôte gardés avec son compte (PROTOCOL §70). -->
+  <script src="/sdk/net/host-prefs.js?v=2ba9e23a9b"></script>
+  <script src="/sdk/net/device-id.js?v=192d6fbc3d"></script>
+  <!-- Lien direct avec l'écran (PROTOCOL §14) : utilisé seulement si l'écran l'a allumé pour la salle (joined.direct). -->
+  <script src="/sdk/net/direct-link.js?v=98b76bf5b2"></script>
+  <!-- Le noyau ne sert ici qu'à redessiner l'écran privé (ArcadianKernel.paintPhone) : aucun jeu ne tourne sur la manette. -->
+  <script src="/sdk/kernel/skins.js?v=f014c08601"></script>
+  <script src="/sdk/kernel/kernel.js?v=adba2d9546"></script>
+  <script src="/sdk/controller/pad.js?v=738e1110fa"></script>
+  <!-- Schémas de la fiche du jeu entre deux manches ; sans eux, la fiche reste en texte. -->
+  <script src="/js/filter-art.js?v=c9d8d1b76f"></script>
+  <!-- Étape Persos et feuille « Mon perso » : CastCarousel, monté par controller.js. -->
+  <script src="/sdk/controller/cast-carousel.js?v=9a7c25f90d"></script>
+  <!-- Le lecteur (qr-lecture.js) n'est demandé qu'au toucher du bouton. -->
+  <script src="/sdk/controller/scanner.js?v=0e47beae56"></script>
+  <script src="/sdk/controller/group-card.js?v=b8702e887d"></script>
+  <script src="/sdk/controller/sign-in.js?v=b20b1b3e3e"></script>
+  <script src="/sdk/host/odds.js?v=7d5d6ccc5f"></script>
+  <script src="/sdk/host/gains.js?v=4cf8d33cfa"></script>
+  <script src="/sdk/host/qr.js?v=46e3c44f31"></script>
+  <script src="/sdk/host/lien-qr.js?v=5d39e20b00"></script>
+  <script src="/sdk/kernel/panels.js?v=7982f34091"></script>
+  <!-- « Mon compte » : ses Skins dessinés par skin-canvas.js (bibliothèque skins.js, plus haut) ; montée par controller.js. -->
+  <script src="/js/skin-canvas.js?v=959f6e385e"></script>
+  <script src="/js/or-dessins.js?v=39df2f1cc1"></script>
+  <!-- 2.16.0 (D-614, PROTOCOL §142) : menu de langue, au bandeau, au Menu et dans « Mon compte ». -->
+  <script src="/sdk/langues/bouton.js?v=3f56402a26"></script>
+  <script src="/sdk/controller/mon-compte-suite.js?v=f9aa533973"></script>
+  <script src="/sdk/controller/don.js?v=fe0ff198a4"></script>
+  <script src="/sdk/controller/mon-compte.js?v=6c09043caf"></script>
+  <script src="/sdk/controller/controller.js?v=b800d58373"></script>
+  <script>ArcadianController.mount(document.getElementById('pad'));</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* Tout sur une page (une-page.js, D-584, SPEC Y43, PROTOCOL §135) : dispositions essayées avant de réduire le texte.
+   Une longue aide coule en colonnes, comme un journal : deux blocs côte à côte laissaient la moitié de la page vide, et le
+   texte tombait à 15 px pour des règles que trois colonnes montrent à 24. */
+[data-one]:not([data-one='trop']) { overflow: hidden; }
+.host .panel .panel__body[data-page] { display: block; columns: 3; column-gap: 32px; }
+.host .panel .panel__body[data-page='c'] { columns: 4; column-gap: 26px; }
+.host .panel .panel__body[data-page='d'] { columns: 2; column-gap: 44px; }
+.host .panel__body[data-page] :is(.panel__set, .panel__items, .panel__players, .panel__list) { display: block; }
+.host .panel__body[data-page] > * { margin-bottom: 16px; }
+.host .panel__body[data-page] .panel__set .panel__set { margin-bottom: 14px; }
+.host .panel__body[data-page] .panel__label { margin-bottom: 6px; break-after: avoid; }
+.host .panel__body[data-page] :is(.panel__item, .panel__player, .panel__list > li, .panel__pair, .panel__title-won, .panel__art) { break-inside: avoid; }
+.host .panel__body[data-page] :is(.panel__item, .panel__player) { margin-bottom: 8px; padding: 5px 12px; }
+.host .panel__body[data-page] .panel__list > li { margin-bottom: 4px; line-height: 1.22; }
+.host .panel__body[data-page] .panel__item-art { width: 56px; height: 56px; }
+.host .panel__body[data-page] .panel__item-text { line-height: 1.15; }

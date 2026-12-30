@@ -1,0 +1,36 @@
+# Arcadian
+
+> Arcadian est un site de jeux rétro multijoueur : le jeu s’affiche sur un grand écran, chaque joueur scanne un QR code et son téléphone devient sa manette, sans rien installer.
+
+Jouer est gratuit, sans application ni compte au téléphone (seul l’hôte se connecte, sur son ordinateur) : le site s’ouvre dans le navigateur de l’écran (télé, ordinateur, vidéoprojecteur), et chaque téléphone ouvre une simple page web. Le téléphone est la manette ; sur l’ordinateur qui affiche le jeu, un joueur peut aussi jouer au clavier. Il faut un ordinateur pour afficher le jeu et le QR code. Chaque jeu choisit son rythme : temps réel (tout le monde joue en même temps) ou tour par tour (un joueur à la fois, avec un chrono pour jouer son tour). Chaque joueur garde sa couleur et son pseudo à l’écran pendant toute la partie : on sait toujours qui est qui. Le site est en français.
+
+Le téléphone fait deux choses : il sert de manette (joystick ou croix, et des boutons, selon le jeu), et il montre la partie à qui regarde, quand le groupe est complet par exemple.
+
+État du service : les jeux du catalogue sont des jeux officiels, écrits par l’équipe The Arcadian avec une IA dans le cadre du SDK Arcadian, puis validés automatiquement. Les joueurs ne créent pas de jeux sur le site ; un joueur, un groupe d’amis, une entreprise, une école ou une association peut demander un jeu sur mesure à l’équipe, sans frais ni engagement. Comptes et progression sont gardés durablement ; pendant la préversion, l’éditeur peut encore remettre à zéro l’or trouvé en jouant, les grades et les historiques, jamais un achat payé ni l’or qu’il a donné.
+
+<!-- produit par scripts/make-pages.js, ne pas éditer -->
+
+4 jeux officiels (plusieurs rythmes : 4) ; tous jouables avec des IA que l’hôte ajoute.
+
+## Pages du site
+
+- [Accueil](https://thearcadians.io/): Lance un jeu rétro sur ta télé ou ton ordinateur : chacun scanne le QR code et son téléphone devient sa manette. Gratuit, sans appli, sans compte au téléphone.
+- [Jeux](https://thearcadians.io/games.html): Chacun pour soi ou tous ensemble : choisis un jeu pour ta soirée, affiche-le sur un écran et joue à plusieurs, chaque téléphone servant de manette.
+- [Jeux de soirée](https://thearcadians.io/jeux-de-soiree.html): Des jeux à plusieurs pour animer une soirée entre amis : le jeu sur la télé, un QR code, et chaque téléphone devient une manette. Gratuit, sans appli.
+- [Comment ça marche](https://thearcadians.io/comment-ca-marche.html): Ouvre un jeu sur ta télé ou ton ordinateur, fais scanner le QR code : chaque téléphone devient une manette. Une partie expliquée pas à pas.
+- [Questions fréquentes](https://thearcadians.io/faq.html): Faut-il une appli, une télé, un compte ? Combien de joueurs, quel prix, quelles données ? Les réponses courtes sur Arcadian et le téléphone-manette.
+- [Jeu sur mesure](https://thearcadians.io/sur-mesure.html): Un anniversaire, un séminaire, une classe ? Demande à l’équipe The Arcadian un jeu multijoueur fait pour toi : le jeu sur un écran, les téléphones en manettes.
+- [À propos](https://thearcadians.io/a-propos.html): Arcadian réunit des jeux rétro multijoueur sur grand écran, le téléphone pour manette : ce qui existe aujourd’hui, comment les jeux sont faits, la suite.
+- [Mentions légales](https://thearcadians.io/legal.html): Mentions légales, conditions d’utilisation et politique de confidentialité d’Arcadian : jouer est gratuit, tes données au strict nécessaire.
+
+## Jeux à plusieurs rythmes
+
+- [Boom Royal](https://thearcadians.io/jeux/boom-royal.html): Pose tes bombes, reste le dernier debout. De 1 à 8 joueurs, croix + 2 boutons (Plateau) ; croix + 1 bouton (Arcade, Aventure, Donjon), tour par tour (20 s pour jouer son tour), environ 6 min la partie (Plateau) ; temps réel, environ 2 min la partie (Arcade) ; temps réel, environ 15 min l’aventure (Aventure) ; temps réel, environ 7 min l’aventure (Donjon). Format : partie (plateau, arcade) ; aventure, 18 salles (aventure) ; aventure, 20 salles (donjon). But : chacun pour soi (plateau, arcade) ; ensemble (aventure, donjon). Étiquettes : arène, stratégie, plateau. Mots-clés : bombes, grille, palais, tour par tour, coop.
+- [Carton Plein](https://thearcadians.io/jeux/carton-plein.html): Qui garde ta base pendant que tu casses la leur ? De 1 à 8 joueurs, joystick + 2 boutons, temps réel, environ 3 min la partie (Bataille) ; mixte (20 s pour jouer son tour), environ 5 min la partie (Tour par tour) ; temps réel, environ 60 min l’aventure (Aventure). Format : partie (bataille, tour par tour) ; aventure, 24 niveaux (aventure). But : chacun pour soi (bataille, tour par tour) ; ensemble (aventure). Étiquettes : stratégie, arène, coopération. Mots-clés : base, construction, nuit, tourelles, équipes.
+- [Plein Gaz](https://thearcadians.io/jeux/plein-gaz.html): Un virage de trop, et tout bascule. De 1 à 8 joueurs, joystick + 2 boutons, temps réel, environ 2 min la partie (Course) ; mixte (12 s pour jouer son tour), environ 4 min la partie (Au tracé) ; temps réel, environ 60 min l’aventure (Aventure). Format : partie (course, au tracé) ; aventure, 24 contrats (aventure). But : chacun pour soi (course, au tracé) ; ensemble (aventure). Étiquettes : course, arène. Mots-clés : voitures, route, chocs, dérapage, vue du dessus.
+- [Sac de Nœuds](https://thearcadians.io/jeux/sac-de-noeuds.html): Tous en même temps. Le dernier chargé gagne. De 1 à 8 joueurs, joystick + 2 boutons, temps réel, environ 3 min la partie (Bataille) ; mixte (20 s pour jouer son tour), environ 4 min la partie (Tour par tour) ; temps réel, environ 60 min l’aventure (Aventure). Format : partie (bataille, tour par tour) ; aventure, 24 niveaux (aventure). But : chacun pour soi (bataille, tour par tour) ; ensemble (aventure). Étiquettes : stratégie, arène, coopération. Mots-clés : électricité, troupes, réseau, ponts, équipes.
+
+## Optional
+
+- [Tout savoir sur Arcadian](https://thearcadians.io/llms-full.txt): version longue de ce résumé (déroulement d’une partie, manettes, garanties du SDK, questions fréquentes, ce qui n’existe pas encore).
+- [Plan du site](https://thearcadians.io/sitemap.xml): toutes les adresses indexables du site.

@@ -1,0 +1,27 @@
+/* Arcadian : retour d'un paiement parti d'une manette (web/achat.html, 2.14.5, D-494). Variables et classes de base.css
+   seulement. Tout tient sur un écran de téléphone, debout comme couché, sans défiler ; le bouton reste au-dessus de la bande
+   du bas, que les téléphones gardent pour leurs gestes. */
+.achat { box-sizing: border-box; display: grid; align-content: center; justify-items: center; gap: 20px; width: min(100% - 2 * var(--gutter), 460px);
+  min-height: 100vh; min-height: 100dvh; margin-inline: auto; padding-block: 20px var(--bas); text-align: center; }
+/* En fond, pas en image : la page ne charge pas chrome.js, qui redemande une image perdue et poserait ses bandeaux. */
+.achat__logo { width: 160px; aspect-ratio: 200 / 32; background: url('/assets/brand/logo.svg') center / contain no-repeat; }
+.achat__box { box-sizing: border-box; display: grid; justify-items: center; gap: 12px; width: 100%; }
+.achat__coin { width: 72px; height: 72px; }
+.achat__title { margin: 0; font: 800 1.5rem/1.2 var(--font-display); letter-spacing: -0.02em; text-wrap: balance; }
+.achat__gold { margin: 0; color: var(--warning); font: 800 2.25rem/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.achat__text { margin: 0; color: var(--muted); font-size: 1.0625rem; text-wrap: balance; overflow-wrap: anywhere; }
+.achat__gold[hidden], .achat__text:empty { display: none; }
+.achat__back { width: 100%; }
+/* La pièce attend avec le joueur ; elle ne bouge plus dès que le serveur a répondu. */
+.achat__box[data-state='wait'] .achat__coin { animation: achat-wait 1.4s ease-in-out infinite; }
+.achat__box[data-state='none'] .achat__coin { opacity: 0.45; }
+@keyframes achat-wait { 50% { transform: scale(0.88); opacity: 0.6; } }
+@media (prefers-reduced-motion: reduce) { .achat__box[data-state='wait'] .achat__coin { animation: none; } }
+@media (max-height: 480px) {
+  .achat { gap: 12px; width: min(100% - 2 * var(--gutter), 620px); padding-block: 10px var(--bas); }
+  .achat__logo { width: 120px; }
+  .achat__box { gap: 6px; padding: 12px 20px; }
+  .achat__coin { width: 44px; height: 44px; }
+  .achat__title { font-size: 1.25rem; }
+  .achat__gold { font-size: 1.75rem; }
+}

@@ -1,0 +1,9 @@
+/* Arcadian — réglages de l'écran hôte : une page du Menu (2.14.6, D-529, PROTOCOL §111, RECETTES RC-113).
+   NOTE 2026-12-26 : ce panneau portait aussi ses propres actions (« Reprendre », « Quitter »), sous un second bouton
+   « Menu » : DEPRECATED 2026-12, elles sont dans la fenêtre du Menu (sortie.css, .host-exit). Feuille à part, chargée par
+   play.html après shell.css, dont elle reprend les variables du panneau (--ts-p, --p-text, --p-note). */
+
+.host-menu .host-setup__box { align-content: start; max-height: 100%; overflow-y: auto; }
+.host-menu__body { display: grid; gap: calc(24px * var(--ts-p, 1)); }
+.host-stage .host-menu__back.btn--lg { flex: none; min-height: calc(88px * var(--ts-p, 1)); padding-inline: 56px; font-size: var(--p-text, 28px); }
+.host-menu .host-menu__back:focus-visible { outline: 5px solid var(--ring); outline-offset: 4px; }
